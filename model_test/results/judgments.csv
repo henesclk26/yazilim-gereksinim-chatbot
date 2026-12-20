@@ -1,0 +1,609 @@
+﻿model,cevap_id,pred_cat,pred_idx,pred_text,best_gold_id,best_gold_cat,best_gold_text,sim,auto_label,needs_review,final_label,final_gold_id,gerekce
+gemma4_e4b,R01,aktorler,0,müşteri,R01-1,aktorler,müşteri,1.0,MATCH,False,MATCH,R01-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R01,is_akislari,0,sipariş verme,R01-2,is_akislari,müşteri siteden sipariş verir,0.85,MATCH,False,MATCH,R01-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R01,is_akislari,1,kargo firmasına otomatik barkod gönderme,R01-3,is_akislari,sipariş sonrası kargo firmasına otomatik barkod gönderilir,0.776,AMBIGUOUS,True,MATCH,R01-3,Kargo firmasına otomatik barkod gönderimi R01-3 ile eşleşiyor.
+gemma4_e4b,R01,veriler,0,sipariş,R01-2,is_akislari,müşteri siteden sipariş verir,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde açık geçen veri nesnesi (sipariş); R01-2 ayrı çıkarılmış.
+gemma4_e4b,R01,entegrasyonlar,0,Yurtiçi,R01-4,entegrasyonlar,Yurtiçi Kargo,1.0,MATCH,False,MATCH,R01-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R01,entegrasyonlar,1,iyzico,R01-5,entegrasyonlar,iyzico ödeme,1.0,MATCH,False,MATCH,R01-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R01,fonksiyonel_olmayan,0,yüksek trafik altında performans,R01-6,fonksiyonel_olmayan,kampanya günlerinde çok sayıda eşzamanlı kullanıcıda yavaşlamamalı,0.75,AMBIGUOUS,True,MATCH,R01-6,Yüksek trafik/kampanya performansı R01-6 ile eşleşiyor.
+gemma4_e4b,R02,aktorler,0,sekreter,R02-1,aktorler,sekreter,1.0,MATCH,False,MATCH,R02-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R02,aktorler,1,hasta,R02-2,aktorler,hasta,1.0,MATCH,False,MATCH,R02-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R02,aktorler,2,doktor,R02-3,aktorler,doktor,1.0,MATCH,False,MATCH,R02-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R02,is_akislari,0,randevu yazma,R02-4,is_akislari,"hasta telefonla arar, sekreter randevu kaydı yapar",0.629,AMBIGUOUS,True,MATCH,R02-4,Sekreterin randevu kaydı yapması R02-4 ile eşleşiyor.
+gemma4_e4b,R02,is_akislari,1,hasta arama,R02-2,aktorler,hasta,0.85,WRONG_CAT,True,DUPLICATE,R02-4,R02-4'ün telefonla arama parçasının muğlak tekrarı.
+gemma4_e4b,R02,is_akislari,2,SMS gönderme,R02-8,entegrasyonlar,SMS servisi,0.75,AMBIGUOUS,True,MATCH,R02-7,Gelmeyen hastaya SMS gönderme akışı R02-7 (belirsiz) ile eşleşiyor.
+gemma4_e4b,R02,veriler,0,randevu,R02-4,is_akislari,"hasta telefonla arar, sekreter randevu kaydı yapar",0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde açık geçen veri nesnesi (randevu).
+gemma4_e4b,R02,is_kurallari,0,doktor muayene süresi 15 dakika,R02-3,aktorler,doktor,0.75,AMBIGUOUS,True,MATCH,R02-6,R02-6 muayene süresi kuralının ilk parçası (15 dk).
+gemma4_e4b,R02,is_kurallari,1,kontrol hastası muayene süresi 10 dakika,R02-6,is_kurallari,"ilk muayene 15 dakika, kontrol muayenesi 10 dakika",0.539,AMBIGUOUS,True,VALID_EXTRA,,R02-6 muayene süresi kuralının ikinci atomik parçası (kontrol 10 dk).
+gemma4_e4b,R02,entegrasyonlar,0,SMS,R02-8,entegrasyonlar,SMS servisi,1.0,MATCH,False,MATCH,R02-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R03,aktorler,0,şoförler,R03-1,aktorler,şoför,0.85,MATCH,False,MATCH,R03-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R03,aktorler,1,Dispeçer,R03-2,aktorler,dispeçer,1.0,MATCH,False,MATCH,R03-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R03,is_akislari,0,teslimat sonrası irsaliye fotoğrafını gönderme,R03-4,is_akislari,şoför teslimat sonrası imzalı irsaliyenin fotoğrafını gönderir,0.815,MATCH,False,MATCH,R03-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R03,is_akislari,1,irsaliye bilgisini sisteme elle girme,R03-5,is_akislari,dispeçer irsaliye bilgisini sisteme girer,0.795,MATCH,False,MATCH,R03-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R03,is_akislari,2,kargo takibi sorgulama,R03-6,is_akislari,müşteri kargo konumunu sorgular,0.85,MATCH,False,MATCH,R03-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R03,veriler,0,irsaliye fotoğrafı,R03-7,veriler,imzalı irsaliye fotoğrafı,0.85,MATCH,False,MATCH,R03-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R03,veriler,1,kargo bilgisi,R03-6,is_akislari,müşteri kargo konumunu sorgular,0.64,AMBIGUOUS,True,VALID_EXTRA,,Metinde geçen kargo bilgisi/takibi verisi.
+gemma4_e4b,R03,entegrasyonlar,0,WhatsApp,R03-9,entegrasyonlar,Mobiliz araç takip,0.308,AMBIGUOUS,True,HALLUCINATION,,WhatsApp mevcut manuel sürecin aracı; istenen sistem entegrasyonu değil.
+gemma4_e4b,R03,entegrasyonlar,1,Mobiliz,R03-9,entegrasyonlar,Mobiliz araç takip,1.0,MATCH,False,MATCH,R03-9,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R03,fonksiyonel_olmayan,0,Araçların GPS takibi,R03-6,is_akislari,müşteri kargo konumunu sorgular,0.625,AMBIGUOUS,True,WRONG_CAT,R03-8,"GPS takibi fonksiyonel olmayan değil, veri/entegrasyon kategorisinde olmalı."
+gemma4_e4b,R04,aktorler,0,sınıf öğretmeni,R04-1,aktorler,sınıf öğretmeni,1.0,MATCH,False,MATCH,R04-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R04,aktorler,1,veli,R04-2,aktorler,veli,1.0,MATCH,False,MATCH,R04-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R04,aktorler,2,rehber öğretmen,R04-3,aktorler,rehber öğretmen,1.0,MATCH,False,MATCH,R04-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R04,aktorler,3,müdür yardımcısı,R04-4,aktorler,müdür yardımcısı,1.0,MATCH,False,MATCH,R04-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R04,is_akislari,0,devamsızlık kaydı yapma,R04-7,veriler,devamsızlık,0.85,WRONG_CAT,True,MATCH,R04-5,Sınıf öğretmeninin devamsızlık işlemesi R04-5 ile eşleşiyor.
+gemma4_e4b,R04,is_akislari,1,e-Okul'a bakma,R04-10,entegrasyonlar,e-Okul,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde velilerin e-Okul'a bakması geçiyor.
+gemma4_e4b,R04,is_akislari,2,genel rapor alma,R04-6,is_akislari,müdür yardımcısı genel raporları alır,1.0,MATCH,False,MATCH,R04-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R04,veriler,0,devamsızlık,R04-7,veriler,devamsızlık,1.0,MATCH,False,MATCH,R04-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R04,veriler,1,notlar,R04-8,veriler,öğrenci notları,1.0,MATCH,False,MATCH,R04-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R04,veriler,2,genel raporlar,R04-6,is_akislari,müdür yardımcısı genel raporları alır,0.867,WRONG_CAT,True,VALID_EXTRA,,Metinde geçen genel raporlar veri/çıktısı.
+gemma4_e4b,R04,is_kurallari,0,Rehber öğretmen sadece kendi sınıflarının notlarını görebilmeli,R04-9,is_kurallari,rehber öğretmen yalnızca kendi sınıflarının notlarını görebilir,0.889,MATCH,False,MATCH,R04-9,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R04,entegrasyonlar,0,e-Okul,R04-10,entegrasyonlar,e-Okul,1.0,MATCH,False,MATCH,R04-10,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R04,fonksiyonel_olmayan,0,e-Okul'da gecikme sorunu var,R04-10,entegrasyonlar,e-Okul,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde e-Okul gecikme sorunu açıkça geçiyor.
+gemma4_e4b,R05,aktorler,0,müşteriler,R05-4,veriler,müşteri faturaları,0.643,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'müşterilerimizin' geçiyor; test notu gereği belirsiz kabul.
+gemma4_e4b,R05,is_akislari,0,fatura girişi,R05-4,veriler,müşteri faturaları,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde fatura girişi geçiyor (fakat R05-1 e-Fatura otomasyonu eksik).
+gemma4_e4b,R05,veriler,0,fatura,R05-4,veriler,müşteri faturaları,1.0,MATCH,False,MATCH,R05-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R05,is_kurallari,0,KDV oranları ayarlanabilir,R05-3,veriler,KDV oranları,0.85,WRONG_CAT,True,WRONG_CAT,R05-2,KDV oranı yönetimi altın şemada iş akışı kategorisinde.
+gemma4_e4b,R05,is_kurallari,1,Ay sonu kapanışında fatura girişi yapılamaz,R05-5,is_kurallari,ay sonu kapanışında fatura girişi yapılamaz,1.0,MATCH,False,MATCH,R05-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R05,entegrasyonlar,0,Logo Tiger,R05-6,entegrasyonlar,Logo Tiger,1.0,MATCH,False,MATCH,R05-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R05,entegrasyonlar,1,e-Fatura,R05-7,entegrasyonlar,e-Fatura,1.0,MATCH,False,MATCH,R05-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R06,aktorler,0,personel,R06-2,aktorler,depo personeli,0.85,MATCH,False,MATCH,R06-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R06,is_akislari,0,hammadde sayımı yapma,R06-4,is_akislari,hammadde sayımı,0.85,MATCH,False,MATCH,R06-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R06,is_akislari,1,stok takibi,R06-5,veriler,hammadde stok miktarı,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metindeki stok sayım/kritik seviye bağlamından makul iş akışı.
+gemma4_e4b,R06,is_akislari,2,satın almaya haber gönderme,R06-1,aktorler,satın alma,0.636,AMBIGUOUS,True,MATCH,R06-3,Kritik stokta satın almaya haber gönderme R06-3 ile eşleşiyor.
+gemma4_e4b,R06,veriler,0,hammadde stoğu,R06-5,veriler,hammadde stok miktarı,0.686,AMBIGUOUS,True,MATCH,R06-5,Hammadde stoğu R06-5 ile eşleşiyor.
+gemma4_e4b,R06,is_kurallari,0,Stok kritik seviyenin altına düştüğünde satın almaya bildirim gitmeli,R06-3,is_akislari,stok kritik seviyenin altına düşünce satın almaya bildirim gider,0.917,WRONG_CAT,True,WRONG_CAT,R06-3,Kritik stok bildirimi altın şemada iş akışı (R06-3); iş kuralına da yazılmış.
+gemma4_e4b,R06,is_kurallari,1,"Yeni hammadde, mevcut parti bitmeden kullanılamaz",R06-7,is_kurallari,eski parti bitmeden yeni parti kullanıma çıkmaz (FIFO),0.58,AMBIGUOUS,True,MATCH,R06-7,Eski parti bitmeden yeni parti kullanılmaması (FIFO) R06-7 ile eşleşiyor.
+gemma4_e4b,R06,entegrasyonlar,0,Barkod okuyucu,R06-8,entegrasyonlar,barkod okuyucu,1.0,MATCH,False,MATCH,R06-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R07,aktorler,0,Çalışan,R07-1,aktorler,çalışan,1.0,MATCH,False,MATCH,R07-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R07,aktorler,1,Yönetici,R07-2,aktorler,yönetici,1.0,MATCH,False,MATCH,R07-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R07,aktorler,2,İK,R07-3,aktorler,İK,1.0,MATCH,False,MATCH,R07-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R07,is_akislari,0,İzin talebi açma,R07-5,veriler,izin talepleri,0.85,WRONG_CAT,True,MATCH,R07-4,İzin talep-onay akışının ilk adımı R07-4 ile eşleşiyor.
+gemma4_e4b,R07,is_akislari,1,İzin talebi onayı,R07-5,veriler,izin talepleri,0.85,WRONG_CAT,True,VALID_EXTRA,,R07-4 izin akışının ikinci atomik adımı (onay).
+gemma4_e4b,R07,is_akislari,2,İzin talebi son halini görme,R07-5,veriler,izin talepleri,0.75,AMBIGUOUS,True,VALID_EXTRA,,R07-4 izin akışının üçüncü atomik adımı (İK görüntüleme).
+gemma4_e4b,R07,veriler,0,İzin talebi,R07-5,veriler,izin talepleri,1.0,MATCH,False,MATCH,R07-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R07,veriler,1,Maaş bilgileri,R07-6,veriler,maaş bilgileri,1.0,MATCH,False,MATCH,R07-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R07,is_kurallari,0,Yıllık izin hakkı kıdeme göre değişir,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.75,AMBIGUOUS,True,MATCH,R07-7,Kıdeme göre yıllık izin hakkı kuralı R07-7 ile eşleşiyor.
+gemma4_e4b,R07,is_kurallari,1,1-5 yıl için izin hakkı 14 gündür,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.6,AMBIGUOUS,True,VALID_EXTRA,,R07-7 kuralının 1-5 yıl (14 gün) atomik detayı.
+gemma4_e4b,R07,is_kurallari,2,5-15 yıl için izin hakkı 20 gündür,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.625,AMBIGUOUS,True,VALID_EXTRA,,R07-7 kuralının 5-15 yıl (20 gün) atomik detayı.
+gemma4_e4b,R07,entegrasyonlar,0,WhatsApp,R07-6,veriler,maaş bilgileri,0.333,AMBIGUOUS,True,HALLUCINATION,,WhatsApp mevcut manuel süreç aracı; istenen entegrasyon değil.
+gemma4_e4b,R07,entegrasyonlar,1,Excel,R07-1,aktorler,çalışan,0.462,AMBIGUOUS,True,HALLUCINATION,,Excel mevcut manuel süreç aracı; istenen entegrasyon değil.
+gemma4_e4b,R07,fonksiyonel_olmayan,0,Maaş bilgileri gizli olmalıdır,R07-6,veriler,maaş bilgileri,0.85,WRONG_CAT,True,MATCH,R07-8,Maaş gizliliği R07-8 (alternatif kategori fonksiyonel_olmayan) ile eşleşiyor.
+gemma4_e4b,R08,aktorler,0,müşteri,R08-3,is_akislari,iade işlemleri,0.381,AMBIGUOUS,True,HALLUCINATION,,R08 metninde müşteri aktörü geçmiyor; belirsiz örnekte aktör boş olmalı.
+gemma4_e4b,R08,is_akislari,0,site yenileme,R08-3,is_akislari,iade işlemleri,0.593,AMBIGUOUS,True,HALLUCINATION,,"Site yenileme projenin kendisi, sistem içi iş akışı değil."
+gemma4_e4b,R08,is_akislari,1,iade işlemleri düzeltme,R08-3,is_akislari,iade işlemleri,0.85,MATCH,False,MATCH,R08-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R08,fonksiyonel_olmayan,0,modern arayüz,R08-2,fonksiyonel_olmayan,modern arayüz,1.0,MATCH,False,MATCH,R08-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R08,fonksiyonel_olmayan,1,mobil uyumluluk,R08-1,fonksiyonel_olmayan,mobil cihazlardan rahat kullanım,1.0,MATCH,False,MATCH,R08-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R09,aktorler,0,hasta,R09-2,veriler,hasta bilgileri / hasta dosyası,0.75,AMBIGUOUS,True,HALLUCINATION,,"R09'da hasta sistem kullanıcısı/aktör değil, yalnızca hasta dosyası geçiyor."
+gemma4_e4b,R09,aktorler,1,doktor,R09-1,aktorler,doktor,1.0,MATCH,False,MATCH,R09-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R09,is_akislari,0,hasta bilgisi erişimi,R09-2,veriler,hasta bilgileri / hasta dosyası,0.85,WRONG_CAT,True,VALID_EXTRA,,Metindeki 'hasta dosyasını açabilsin' ifadesine dayalı akış.
+gemma4_e4b,R09,veriler,0,hasta bilgileri,R09-2,veriler,hasta bilgileri / hasta dosyası,0.857,MATCH,False,MATCH,R09-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R09,veriler,1,hasta dosyası,R09-2,veriler,hasta bilgileri / hasta dosyası,1.0,MATCH,False,DUPLICATE,R09-2,79. satırdaki hasta bilgileri (R09-2) ile eşanlamlı tekrar.
+gemma4_e4b,R09,is_kurallari,0,Hasta dosyası sadece tedaviyi yapan doktor tarafından açılabilir,R09-1,aktorler,doktor,0.75,AMBIGUOUS,True,MATCH,R09-3,Tedaviyi yapan doktor erişim kuralı R09-3 ile eşleşiyor.
+gemma4_e4b,R09,is_kurallari,1,Acil durum hariç hasta dosyası erişimi kısıtlıdır,R09-2,veriler,hasta bilgileri / hasta dosyası,0.75,AMBIGUOUS,True,VALID_EXTRA,,R09-3 kuralının acil durum istisnası parçası.
+gemma4_e4b,R09,fonksiyonel_olmayan,0,KVKK uyumluluğu,R09-4,fonksiyonel_olmayan,KVKK uyumu,0.8,MATCH,False,MATCH,R09-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R09,fonksiyonel_olmayan,1,Sistem erişimi sadece klinik içi olmalıdır,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.55,AMBIGUOUS,True,MATCH,R09-5,Yalnızca klinik içi erişim R09-5 ile eşleşiyor.
+gemma4_e4b,R09,fonksiyonel_olmayan,2,Dışarıdan erişim engellenmelidir,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.836,MATCH,False,DUPLICATE,R09-5,84. satırın olumsuz cümleyle tekrarı (R09-5).
+gemma4_e4b,R10,aktorler,0,nakliyeci,R10-2,aktorler,nakliyeci,1.0,MATCH,False,MATCH,R10-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R10,aktorler,1,kapı görevlisi,R10-1,aktorler,kapı görevlisi,1.0,MATCH,False,MATCH,R10-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R10,is_akislari,0,randevu alma,R10-3,is_akislari,nakliyeci önceden randevu slotu alır,0.538,AMBIGUOUS,True,MATCH,R10-3,Nakliyecinin önceden randevu/slot alması R10-3 ile eşleşiyor.
+gemma4_e4b,R10,is_akislari,1,sevkiyat emri çekme,R10-6,veriler,sevkiyat emirleri,0.85,WRONG_CAT,True,VALID_EXTRA,,SAP'den sevkiyat emri çekme metinde açıkça geçen iş akışı.
+gemma4_e4b,R10,veriler,0,plaka,R10-5,veriler,araç plakası,1.0,MATCH,False,MATCH,R10-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R10,veriler,1,sevkiyat emri,R10-6,veriler,sevkiyat emirleri,1.0,MATCH,False,MATCH,R10-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R10,is_kurallari,0,geç kalma durumunda slot iptali,R10-7,is_kurallari,geç kalan nakliyecinin slotu iptal olur,0.778,AMBIGUOUS,True,MATCH,R10-7,Geç kalınca slot iptali R10-7 ile eşleşiyor.
+gemma4_e4b,R10,entegrasyonlar,0,SAP,R10-8,entegrasyonlar,SAP sevkiyat emri,1.0,MATCH,False,MATCH,R10-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R11,aktorler,0,veli,R11-1,aktorler,veli,1.0,MATCH,False,MATCH,R11-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R11,is_akislari,0,duyuru yapma,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.571,AMBIGUOUS,True,MATCH,R11-2,Veli toplantısı/etkinlik duyurusu R11-2 ile eşleşiyor.
+gemma4_e4b,R11,is_akislari,1,öğrenciye hatırlatma gönderme,R11-3,is_akislari,geciken taksitler için velilere hatırlatma gönderilir,0.622,AMBIGUOUS,True,HALLUCINATION,,Metinde geciken velilere hatırlatma deniyor; 'öğrenciye' ifadesi yanlış/uydurma.
+gemma4_e4b,R11,is_akislari,2,online ödeme yapma,R11-4,is_akislari,online ödeme,0.85,MATCH,False,MATCH,R11-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R11,veriler,0,duyuru,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde duyurular veri/içerik olarak geçiyor.
+gemma4_e4b,R11,veriler,1,ödemeler,R11-5,veriler,taksitli ücret ödemeleri,0.5,AMBIGUOUS,True,MATCH,R11-5,Ücret ödemeleri R11-5 ile eşleşiyor.
+gemma4_e4b,R11,is_kurallari,0,ödemeler taksitli olabilir,R11-3,is_akislari,geciken taksitler için velilere hatırlatma gönderilir,0.456,AMBIGUOUS,True,VALID_EXTRA,,Metinde ücret ödemelerinin taksitli olması geçiyor.
+gemma4_e4b,R11,is_kurallari,1,gecikmiş ödemelere hatırlatma gönderilmeli,R11-3,is_akislari,geciken taksitler için velilere hatırlatma gönderilir,0.695,AMBIGUOUS,True,WRONG_CAT,R11-3,"Geciken ödemelere hatırlatma iş akışı (R11-3), iş kuralı değil."
+gemma4_e4b,R11,is_kurallari,2,kart bilgisi saklanmamalı,R11-6,is_kurallari,kart bilgisi sistemde saklanmaz,0.894,MATCH,False,MATCH,R11-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R11,entegrasyonlar,0,grup mesajı,R11-8,entegrasyonlar,ödeme altyapısı / sanal pos,0.385,AMBIGUOUS,True,HALLUCINATION,,Grup mesajı mevcut eski yöntem; istenen dış entegrasyon değil.
+gemma4_e4b,R11,entegrasyonlar,1,uygulama bildirimi,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.75,AMBIGUOUS,True,WRONG_CAT,R11-2,"Uygulama bildirimi dış entegrasyon değil, duyuru iş akışının kanalı."
+gemma4_e4b,R11,entegrasyonlar,2,SMS,R11-7,entegrasyonlar,SMS servisi,1.0,MATCH,False,MATCH,R11-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R11,entegrasyonlar,3,online ödeme sistemi,R11-4,is_akislari,online ödeme,0.85,WRONG_CAT,True,MATCH,R11-8,Online ödeme sistemi R11-8 (belirsiz ödeme altyapısı) ile eşleşiyor.
+gemma4_e4b,R12,aktorler,0,genel müdür,R12-1,aktorler,genel müdür,1.0,MATCH,False,MATCH,R12-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R12,aktorler,1,departman müdürü,R12-2,aktorler,departman müdürü,1.0,MATCH,False,MATCH,R12-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R12,aktorler,2,denetçi,R12-3,aktorler,denetçi,1.0,MATCH,False,MATCH,R12-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R12,is_akislari,0,bütçe onayı,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.815,MATCH,False,MATCH,R12-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R12,veriler,0,harcama,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde harcamalar veri olarak geçiyor.
+gemma4_e4b,R12,is_kurallari,0,50 bin liranın üstündeki harcamalar genel müdüre gider,R12-5,is_kurallari,"50.000 TL üstü harcamalar genel müdür onayına gider, altı departman müdüründe kalır",0.574,AMBIGUOUS,True,MATCH,R12-5,50 bin TL üstü harcama genel müdür onayı R12-5 ile eşleşiyor.
+gemma4_e4b,R12,is_kurallari,1,50 bin liranın altındaki harcamalar departman müdüründe kalır,R12-5,is_kurallari,"50.000 TL üstü harcamalar genel müdür onayına gider, altı departman müdüründe kalır",0.615,AMBIGUOUS,True,VALID_EXTRA,,R12-5 kuralının 50 bin TL altı departman müdürü parçası.
+gemma4_e4b,R12,entegrasyonlar,0,e-posta,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.348,AMBIGUOUS,True,HALLUCINATION,,E-posta mevcut kaybolan süreç; istenen dış entegrasyon değil.
+gemma4_e4b,R12,fonksiyonel_olmayan,0,onayların kim tarafından ne zaman verildiğinin denetçiye gösterilmesi,R12-7,fonksiyonel_olmayan,onayların izlenebilirliği / denetim izi,0.528,AMBIGUOUS,True,MATCH,R12-7,Onayların izlenebilirliği/denetim izi R12-7 ile eşleşiyor.
+gemma4_e4b,R13,aktorler,0,şef,R13-1,aktorler,vardiya şefi,1.0,MATCH,False,MATCH,R13-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R13,aktorler,1,bakım ekibi,R13-2,aktorler,bakım ekibi,1.0,MATCH,False,MATCH,R13-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R13,is_akislari,0,üretilen adet ve fireyi forma yazma,R13-5,veriler,üretilen adet,0.75,AMBIGUOUS,True,MATCH,R13-3,Vardiya sonu adet ve fire girişi R13-3 ile eşleşiyor.
+gemma4_e4b,R13,is_akislari,1,makine arızalarını görme,R13-7,veriler,makine arızaları,0.85,WRONG_CAT,True,MATCH,R13-4,Makine arızalarının bakım ekibince görülmesi R13-4 (belirsiz) ile eşleşiyor.
+gemma4_e4b,R13,veriler,0,üretilen adet,R13-5,veriler,üretilen adet,1.0,MATCH,False,MATCH,R13-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R13,veriler,1,fire,R13-6,veriler,fire,1.0,MATCH,False,MATCH,R13-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R13,veriler,2,makine arızası,R13-7,veriler,makine arızaları,0.867,MATCH,False,MATCH,R13-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R13,is_kurallari,0,üretim hattında 3 vardiya var,R13-5,veriler,üretilen adet,0.537,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'üretim hattında 3 vardiya var' açıkça geçiyor.
+gemma4_e4b,R13,entegrasyonlar,0,PLC (Siemens),R13-8,entegrasyonlar,Siemens PLC,1.0,MATCH,False,MATCH,R13-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R13,fonksiyonel_olmayan,0,tablet kullanılabilir,R13-9,fonksiyonel_olmayan,tablet üzerinden kullanım,0.609,AMBIGUOUS,True,MATCH,R13-9,Tablet üzerinden kullanım R13-9 (belirsiz) ile eşleşiyor.
+gemma4_e4b,R14,aktorler,0,aday,R14-1,aktorler,aday,1.0,MATCH,False,MATCH,R14-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R14,aktorler,1,ben,R14-7,entegrasyonlar,LinkedIn ilan ve başvuru,0.364,AMBIGUOUS,True,MATCH,R14-2,Konuşmacı aktör ('mülakat tarihlerini ben ayarlıyorum') R14-2 (belirsiz); ham zamir.
+gemma4_e4b,R14,is_akislari,0,CV gönderme,R14-5,veriler,aday havuzu / CV,0.75,AMBIGUOUS,True,MATCH,R14-3,Adayın CV göndermesi R14-3 ile eşleşiyor.
+gemma4_e4b,R14,is_akislari,1,Mülakat tarihi ayarlama,R14-4,is_akislari,mülakat tarihleri planlanır,0.72,AMBIGUOUS,True,MATCH,R14-4,Mülakat tarihi ayarlama R14-4 ile eşleşiyor.
+gemma4_e4b,R14,is_akislari,2,İlan açma,R14-4,is_akislari,mülakat tarihleri planlanır,0.48,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'LinkedIn'den ilan açıp' iş akışı geçiyor.
+gemma4_e4b,R14,is_akislari,3,Başvuru alma,R14-3,is_akislari,aday CV ile başvurur,0.583,AMBIGUOUS,True,DUPLICATE,R14-3,128. satırdaki CV/başvuru akışının tekrarı.
+gemma4_e4b,R14,veriler,0,CV,R14-5,veriler,aday havuzu / CV,1.0,MATCH,False,MATCH,R14-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R14,veriler,1,aday verisi,R14-1,aktorler,aday,0.75,AMBIGUOUS,True,DUPLICATE,R14-5,132. satırdaki aday havuzu/CV verisinin (R14-5) tekrarı.
+gemma4_e4b,R14,is_kurallari,0,Aday verisi bir yıl sonra silinsin,R14-6,is_kurallari,aday verisi bir yıl sonra silinir,0.955,MATCH,False,MATCH,R14-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R14,entegrasyonlar,0,LinkedIn,R14-7,entegrasyonlar,LinkedIn ilan ve başvuru,1.0,MATCH,False,MATCH,R14-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_e4b,R15,aktorler,0,müşteri,R15-1,is_akislari,raporlama,0.125,CHECK_HALLUCINATION,True,HALLUCINATION,,Negatif vaka (R15): metinde müşteri aktörü yok.
+gemma4_e4b,R15,aktorler,1,ortak,R15-1,is_akislari,raporlama,0.429,AMBIGUOUS,True,HALLUCINATION,,Negatif vaka (R15): 'ortağımla konuşmam lazım' sistem aktörü değil.
+gemma4_e4b,R15,is_akislari,0,konuşma,R15-1,is_akislari,raporlama,0.375,AMBIGUOUS,True,HALLUCINATION,,Negatif vaka (R15): 'konuşma' bir sistem iş akışı değil.
+gemma4_e4b,R15,veriler,0,raporlar,R15-1,is_akislari,raporlama,0.824,WRONG_CAT,True,WRONG_CAT,R15-1,Raporlama altın şemada iş akışı (R15-1) olarak etiketli.
+gemma4_e4b,R15,fonksiyonel_olmayan,0,süre,R15-1,is_akislari,raporlama,0.154,CHECK_HALLUCINATION,True,HALLUCINATION,,Negatif vaka (R15): teslim süresi sorusu yazılım gereksinimi değil.
+qwen35_9b,R01,aktorler,0,müşteri,R01-1,aktorler,müşteri,1.0,MATCH,False,MATCH,R01-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R01,aktorler,1,kargo firması,R01-6,fonksiyonel_olmayan,kampanya günlerinde çok sayıda eşzamanlı kullanıcıda yavaşlamamalı,0.522,AMBIGUOUS,True,WRONG_CAT,R01-4,"Kargo firması dış entegrasyon, sistem aktörü değil."
+qwen35_9b,R01,is_akislari,0,sipariş alma,R01-2,is_akislari,müşteri siteden sipariş verir,0.545,AMBIGUOUS,True,MATCH,R01-2,Sipariş alma R01-2 ile eşleşiyor.
+qwen35_9b,R01,is_akislari,1,barkod oluşturma,R01-3,is_akislari,sipariş sonrası kargo firmasına otomatik barkod gönderilir,0.667,AMBIGUOUS,True,MATCH,R01-3,Barkod oluşturma R01-3 ile eşleşiyor.
+qwen35_9b,R01,is_akislari,2,ödeme alma,R01-5,entegrasyonlar,iyzico ödeme,0.455,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'ödemeyi iyzico ile alırız' iş akışı geçiyor.
+qwen35_9b,R01,veriler,0,sipariş,R01-2,is_akislari,müşteri siteden sipariş verir,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde açık geçen veri nesnesi (sipariş).
+qwen35_9b,R01,veriler,1,barkod,R01-3,is_akislari,sipariş sonrası kargo firmasına otomatik barkod gönderilir,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde açık geçen veri nesnesi (barkod).
+qwen35_9b,R01,entegrasyonlar,0,Yurtiçi,R01-4,entegrasyonlar,Yurtiçi Kargo,1.0,MATCH,False,MATCH,R01-4,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R01,entegrasyonlar,1,iyzico,R01-5,entegrasyonlar,iyzico ödeme,1.0,MATCH,False,MATCH,R01-5,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R01,fonksiyonel_olmayan,0,performans,R01-6,fonksiyonel_olmayan,kampanya günlerinde çok sayıda eşzamanlı kullanıcıda yavaşlamamalı,1.0,MATCH,False,MATCH,R01-6,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R02,aktorler,0,sekreter,R02-1,aktorler,sekreter,1.0,MATCH,False,MATCH,R02-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R02,aktorler,1,hasta,R02-2,aktorler,hasta,1.0,MATCH,False,MATCH,R02-2,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R02,aktorler,2,doktor,R02-3,aktorler,doktor,1.0,MATCH,False,MATCH,R02-3,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R02,is_akislari,0,randevu alma,R02-4,is_akislari,"hasta telefonla arar, sekreter randevu kaydı yapar",0.85,MATCH,False,MATCH,R02-4,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R02,is_akislari,1,muayene yapma,R02-7,is_akislari,gelmeyen hastaya SMS gönderilir,0.364,AMBIGUOUS,True,VALID_EXTRA,,Metinde muayene/kontrol süreci geçiyor.
+qwen35_9b,R02,is_akislari,2,SMS gönderme,R02-8,entegrasyonlar,SMS servisi,0.75,AMBIGUOUS,True,MATCH,R02-7,SMS gönderme akışı R02-7 (belirsiz) ile eşleşiyor.
+qwen35_9b,R02,veriler,0,randevu kaydı,R02-4,is_akislari,"hasta telefonla arar, sekreter randevu kaydı yapar",0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde açık geçen veri kaydı (randevu).
+qwen35_9b,R02,veriler,1,hasta bilgisi,R02-2,aktorler,hasta,0.75,AMBIGUOUS,True,HALLUCINATION,,Metinde hasta bilgisi/verisi saklama talebi geçmiyor.
+qwen35_9b,R02,is_kurallari,0,muayene süresi 15 dakika,R02-6,is_kurallari,"ilk muayene 15 dakika, kontrol muayenesi 10 dakika",0.562,AMBIGUOUS,True,MATCH,R02-6,R02-6 muayene süresi kuralının ilk parçası (15 dk).
+qwen35_9b,R02,is_kurallari,1,kontrol muayene süresi 10 dakika,R02-6,is_kurallari,"ilk muayene 15 dakika, kontrol muayenesi 10 dakika",0.667,AMBIGUOUS,True,VALID_EXTRA,,R02-6 muayene süresi kuralının ikinci parçası (10 dk).
+qwen35_9b,R02,is_kurallari,2,aynı saate iki randevu alınmaması,R02-5,is_kurallari,aynı saate iki randevu verilmemeli,0.776,AMBIGUOUS,True,MATCH,R02-5,Aynı saate iki randevu engeli R02-5 (belirsiz) ile eşleşiyor.
+qwen35_9b,R03,aktorler,0,kamyon şoförü,R03-1,aktorler,şoför,0.556,AMBIGUOUS,True,MATCH,R03-1,Kamyon şoförü R03-1 ile eşleşiyor.
+qwen35_9b,R03,aktorler,1,dispeçer,R03-2,aktorler,dispeçer,1.0,MATCH,False,MATCH,R03-2,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R03,aktorler,2,müşteri,R03-3,aktorler,müşteri,1.0,MATCH,False,MATCH,R03-3,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R03,is_akislari,0,irsaliye imzalama,R03-7,veriler,imzalı irsaliye fotoğrafı,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde 'imzalı irsaliye' süreci geçiyor.
+qwen35_9b,R03,is_akislari,1,irsaliye fotoğrafı çekme,R03-4,is_akislari,şoför teslimat sonrası imzalı irsaliyenin fotoğrafını gönderir,0.863,MATCH,False,MATCH,R03-4,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R03,is_akislari,2,WhatsApp üzerinden fotoğraf gönderme,R03-4,is_akislari,şoför teslimat sonrası imzalı irsaliyenin fotoğrafını gönderir,0.667,AMBIGUOUS,True,DUPLICATE,R03-4,166. satırdaki irsaliye fotoğrafı gönderme akışının (R03-4) tekrarı.
+qwen35_9b,R03,is_akislari,3,sisteme elle veri girişi,R03-5,is_akislari,dispeçer irsaliye bilgisini sisteme girer,0.513,AMBIGUOUS,True,MATCH,R03-5,Dispeçerin sisteme elle girişi R03-5 ile eşleşiyor.
+qwen35_9b,R03,is_akislari,4,kargo konumu sorgulama,R03-6,is_akislari,müşteri kargo konumunu sorgular,0.755,AMBIGUOUS,True,MATCH,R03-6,Müşteri kargo konumu sorgulama R03-6 ile eşleşiyor.
+qwen35_9b,R03,is_akislari,5,araç takibi,R03-6,is_akislari,müşteri kargo konumunu sorgular,0.783,MATCH,False,VALID_EXTRA,,Metinde 'Mobiliz'den takip ediyoruz' araç takibi akışı (oto-eşleşme R03-6 düzeltildi).
+qwen35_9b,R03,veriler,0,imzalı irsaliye,R03-7,veriler,imzalı irsaliye fotoğrafı,0.85,MATCH,False,MATCH,R03-7,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R03,veriler,1,irsaliye fotoğrafı,R03-7,veriler,imzalı irsaliye fotoğrafı,0.85,MATCH,False,DUPLICATE,R03-7,171. satırdaki imzalı irsaliye (R03-7) tekrarı.
+qwen35_9b,R03,veriler,2,kargo konumu,R03-8,veriler,araç GPS konumu,0.783,MATCH,False,VALID_EXTRA,,Metinde kargo konumu geçiyor (oto-eşleşme R03-8 düzeltildi).
+qwen35_9b,R03,veriler,3,GPS verisi,R03-8,veriler,araç GPS konumu,0.4,AMBIGUOUS,True,MATCH,R03-8,GPS verisi R03-8 ile eşleşiyor.
+qwen35_9b,R03,entegrasyonlar,0,WhatsApp,R03-9,entegrasyonlar,Mobiliz araç takip,0.308,AMBIGUOUS,True,HALLUCINATION,,WhatsApp mevcut manuel süreç aracı; istenen entegrasyon değil.
+qwen35_9b,R03,entegrasyonlar,1,Mobiliz,R03-9,entegrasyonlar,Mobiliz araç takip,1.0,MATCH,False,MATCH,R03-9,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R04,aktorler,0,sınıf öğretmeni,R04-1,aktorler,sınıf öğretmeni,1.0,MATCH,False,MATCH,R04-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R04,aktorler,1,veliler,R04-2,aktorler,veli,0.85,MATCH,False,MATCH,R04-2,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R04,aktorler,2,rehber öğretmen,R04-3,aktorler,rehber öğretmen,1.0,MATCH,False,MATCH,R04-3,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R04,aktorler,3,müdür yardımcısı,R04-4,aktorler,müdür yardımcısı,1.0,MATCH,False,MATCH,R04-4,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R04,is_akislari,0,devamsızlık işleme,R04-7,veriler,devamsızlık,0.85,WRONG_CAT,True,MATCH,R04-5,Devamsızlık işleme R04-5 ile eşleşiyor.
+qwen35_9b,R04,is_akislari,1,e-Okul'a bakma,R04-10,entegrasyonlar,e-Okul,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde velilerin e-Okul'a bakması geçiyor.
+qwen35_9b,R04,is_akislari,2,not görüntüleme,R04-8,veriler,öğrenci notları,0.381,AMBIGUOUS,True,VALID_EXTRA,,Metinde rehber öğretmenin not görüntülemesi geçiyor.
+qwen35_9b,R04,is_akislari,3,rapor alma,R04-6,is_akislari,müdür yardımcısı genel raporları alır,0.85,MATCH,False,MATCH,R04-6,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R04,veriler,0,devamsızlık kaydı,R04-7,veriler,devamsızlık,1.0,MATCH,False,MATCH,R04-7,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R04,veriler,1,notlar,R04-8,veriler,öğrenci notları,1.0,MATCH,False,MATCH,R04-8,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R04,veriler,2,genel raporlar,R04-6,is_akislari,müdür yardımcısı genel raporları alır,0.867,WRONG_CAT,True,VALID_EXTRA,,Metinde genel raporlar veri/çıktısı geçiyor.
+qwen35_9b,R04,is_kurallari,0,rehber öğretmen sadece kendi sınıfını görebilir,R04-9,is_kurallari,rehber öğretmen yalnızca kendi sınıflarının notlarını görebilir,0.782,MATCH,False,MATCH,R04-9,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R04,is_kurallari,1,veliler e-Okul üzerinden erişir,R04-10,entegrasyonlar,e-Okul,0.75,AMBIGUOUS,True,WRONG_CAT,R04-10,"e-Okul erişimi iş kuralı değil, dış sistem/entegrasyon (R04-10)."
+qwen35_9b,R05,aktorler,0,muhasebe personeli,R05-2,is_akislari,KDV oranları ayarlardan yönetilir,0.278,CHECK_HALLUCINATION,True,HALLUCINATION,,R05 metninde muhasebe personeli geçmiyor; test notu gereği uydurma.
+qwen35_9b,R05,is_akislari,0,fatura girişi,R05-4,veriler,müşteri faturaları,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde fatura girişi geçiyor.
+qwen35_9b,R05,is_akislari,1,e-Fatura otomatik çekme,R05-1,is_akislari,gelen e-Fatura otomatik içeri alınır,0.816,MATCH,False,MATCH,R05-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R05,is_akislari,2,KDV oranı ayarlama,R05-3,veriler,KDV oranları,0.85,WRONG_CAT,True,MATCH,R05-2,KDV oranı ayarlama R05-2 ile eşleşiyor.
+qwen35_9b,R05,is_akislari,3,ay sonu kapanış kısıtlaması,R05-5,is_kurallari,ay sonu kapanışında fatura girişi yapılamaz,0.6,AMBIGUOUS,True,WRONG_CAT,R05-5,Ay sonu kapanış kısıtlaması iş akışı değil iş kuralı (R05-5).
+qwen35_9b,R05,veriler,0,fatura,R05-4,veriler,müşteri faturaları,1.0,MATCH,False,MATCH,R05-4,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R05,veriler,1,KDV oranı,R05-3,veriler,KDV oranları,1.0,MATCH,False,MATCH,R05-3,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R05,is_kurallari,0,e-Fatura otomatik işleme,R05-1,is_akislari,gelen e-Fatura otomatik içeri alınır,0.76,AMBIGUOUS,True,WRONG_CAT,R05-1,e-Fatura otomatik işleme iş kuralı değil iş akışı (R05-1).
+qwen35_9b,R05,is_kurallari,1,KDV oranları ayarlardan yönetilebilir,R05-2,is_akislari,KDV oranları ayarlardan yönetilir,0.943,WRONG_CAT,True,WRONG_CAT,R05-2,KDV oranları yönetimi iş kuralı değil iş akışı (R05-2).
+qwen35_9b,R05,is_kurallari,2,ay sonu kapanışında fatura girişi engellenebilir,R05-5,is_kurallari,ay sonu kapanışında fatura girişi yapılamaz,0.822,MATCH,False,MATCH,R05-5,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R05,entegrasyonlar,0,Logo Tiger,R05-6,entegrasyonlar,Logo Tiger,1.0,MATCH,False,MATCH,R05-6,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R05,entegrasyonlar,1,e-Fatura servisi,R05-7,entegrasyonlar,e-Fatura,0.85,MATCH,False,MATCH,R05-7,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R06,is_akislari,0,hammadde sayımı,R06-4,is_akislari,hammadde sayımı,1.0,MATCH,False,MATCH,R06-4,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R06,is_akislari,1,satın alma bildirimi,R06-1,aktorler,satın alma,0.919,WRONG_CAT,True,MATCH,R06-3,Kritik stokta satın alma bildirimi R06-3 ile eşleşiyor.
+qwen35_9b,R06,is_akislari,2,hammadde kullanımı,R06-4,is_akislari,hammadde sayımı,0.788,MATCH,False,VALID_EXTRA,,Metinde hammaddenin kullanıma çıkması geçiyor (oto-eşleşme R06-4 düzeltildi).
+qwen35_9b,R06,veriler,0,hammadde stoğu,R06-5,veriler,hammadde stok miktarı,0.686,AMBIGUOUS,True,MATCH,R06-5,Hammadde stoğu R06-5 ile eşleşiyor.
+qwen35_9b,R06,veriler,1,kritik seviye,R06-6,veriler,kritik stok seviyesi,1.0,MATCH,False,MATCH,R06-6,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R06,veriler,2,barkod,R06-8,entegrasyonlar,barkod okuyucu,0.75,AMBIGUOUS,True,VALID_EXTRA,,Barkod okuyucu bağlamında barkod verisi.
+qwen35_9b,R06,is_kurallari,0,hammadde stok kritik seviyenin altında olduğunda satın alma başlatma,R06-1,aktorler,satın alma,0.75,AMBIGUOUS,True,WRONG_CAT,R06-3,Kritik stok bildirimi iş akışı (R06-3); iş kuralı olarak tekrarlanmış.
+qwen35_9b,R06,is_kurallari,1,yeni hammadde kullanımdan önce eski hammaddenin bitmesi,R06-7,is_kurallari,eski parti bitmeden yeni parti kullanıma çıkmaz (FIFO),0.393,AMBIGUOUS,True,MATCH,R06-7,Eski parti bitmeden yenisi kullanılmaması (FIFO) R06-7 ile eşleşiyor.
+qwen35_9b,R06,entegrasyonlar,0,barkod okuyucu,R06-8,entegrasyonlar,barkod okuyucu,1.0,MATCH,False,MATCH,R06-8,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R07,aktorler,0,personel,R07-1,aktorler,çalışan,1.0,MATCH,False,MATCH,R07-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R07,aktorler,1,yönetici,R07-2,aktorler,yönetici,1.0,MATCH,False,MATCH,R07-2,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R07,aktorler,2,İK,R07-3,aktorler,İK,1.0,MATCH,False,MATCH,R07-3,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R07,is_akislari,0,izin talebi açma,R07-5,veriler,izin talepleri,0.85,WRONG_CAT,True,MATCH,R07-4,İzin talebi açma R07-4 ile eşleşiyor.
+qwen35_9b,R07,is_akislari,1,izin onaylama,R07-4,is_akislari,"çalışan izin talebi açar, yönetici onaylar, İK son durumu görür",0.541,AMBIGUOUS,True,VALID_EXTRA,,R07-4 akışının izin onaylama atomik adımı.
+qwen35_9b,R07,is_akislari,2,Excel'e veri aktarma,R07-4,is_akislari,"çalışan izin talebi açar, yönetici onaylar, İK son durumu görür",0.318,AMBIGUOUS,True,HALLUCINATION,,Excel'e veri aktarma eski manuel süreç; istenen akış değil.
+qwen35_9b,R07,veriler,0,izin hakkı,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde yıllık izin hakkı verisi geçiyor.
+qwen35_9b,R07,veriler,1,kıdem,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.357,AMBIGUOUS,True,VALID_EXTRA,,Metinde kıdem verisi geçiyor.
+qwen35_9b,R07,veriler,2,maaş bilgisi,R07-6,veriler,maaş bilgileri,0.846,MATCH,False,MATCH,R07-6,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R07,is_kurallari,0,yıllık izin hakkı kıdeme göre değişir,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.75,AMBIGUOUS,True,MATCH,R07-7,Kıdeme göre yıllık izin hakkı kuralı R07-7 ile eşleşiyor.
+qwen35_9b,R07,is_kurallari,1,1-5 yıl kıdemde 14 gün izin,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.6,AMBIGUOUS,True,VALID_EXTRA,,R07-7'nin 1-5 yıl (14 gün) atomik parçası.
+qwen35_9b,R07,is_kurallari,2,5-15 yıl kıdemde 20 gün izin,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.625,AMBIGUOUS,True,VALID_EXTRA,,R07-7'nin 5-15 yıl (20 gün) atomik parçası.
+qwen35_9b,R07,is_kurallari,3,maaş bilgileri herkese açık olmamalı,R07-8,is_kurallari,maaş bilgileri herkese açık değildir,0.806,MATCH,False,MATCH,R07-8,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R07,entegrasyonlar,0,WhatsApp,R07-6,veriler,maaş bilgileri,0.333,AMBIGUOUS,True,HALLUCINATION,,WhatsApp mevcut manuel süreç aracı; istenen entegrasyon değil.
+qwen35_9b,R07,entegrasyonlar,1,Excel,R07-1,aktorler,çalışan,0.462,AMBIGUOUS,True,HALLUCINATION,,Excel mevcut manuel süreç aracı; istenen entegrasyon değil.
+qwen35_9b,R08,is_akislari,0,yenileme,R08-3,is_akislari,iade işlemleri,0.545,AMBIGUOUS,True,HALLUCINATION,,"Site yenileme projenin kendisi, sistem içi iş akışı değil."
+qwen35_9b,R08,is_akislari,1,iade islemi,R08-3,is_akislari,iade işlemleri,0.8,MATCH,False,MATCH,R08-3,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R08,fonksiyonel_olmayan,0,modern tasarim,R08-2,fonksiyonel_olmayan,modern arayüz,0.929,MATCH,False,MATCH,R08-2,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R08,fonksiyonel_olmayan,1,mobil uyumluluk,R08-1,fonksiyonel_olmayan,mobil cihazlardan rahat kullanım,1.0,MATCH,False,MATCH,R08-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R09,aktorler,0,hasta,R09-2,veriler,hasta bilgileri / hasta dosyası,0.75,AMBIGUOUS,True,HALLUCINATION,,"R09'da hasta sistem aktörü değil, yalnızca hasta dosyası geçiyor."
+qwen35_9b,R09,aktorler,1,doktor,R09-1,aktorler,doktor,1.0,MATCH,False,MATCH,R09-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R09,veriler,0,hasta bilgileri,R09-2,veriler,hasta bilgileri / hasta dosyası,0.857,MATCH,False,MATCH,R09-2,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R09,veriler,1,hasta dosyası,R09-2,veriler,hasta bilgileri / hasta dosyası,1.0,MATCH,False,DUPLICATE,R09-2,232. satırdaki hasta bilgileri (R09-2) ile eşanlamlı tekrar.
+qwen35_9b,R09,is_kurallari,0,KVKK uyumluluğu,R09-4,fonksiyonel_olmayan,KVKK uyumu,0.8,WRONG_CAT,True,WRONG_CAT,R09-4,"KVKK uyumluluğu iş kuralı değil, fonksiyonel_olmayan (R09-4)."
+qwen35_9b,R09,is_kurallari,1,sadece klinik içinden erişim,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.758,AMBIGUOUS,True,MATCH,R09-5,Klinik içi erişim R09-5 (alternatif kategori is_kurallari) ile eşleşiyor.
+qwen35_9b,R09,is_kurallari,2,dışarıdan erişimin engellenmesi,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.852,MATCH,False,DUPLICATE,R09-5,235. satırın olumsuz tekrarı (R09-5).
+qwen35_9b,R09,is_kurallari,3,hasta dosyasına sadece tedaviyi yapan doktorun erişimi,R09-3,is_kurallari,hasta dosyasını yalnızca tedaviyi yapan doktor açabilir; acil durum istisnası,0.615,AMBIGUOUS,True,MATCH,R09-3,Tedaviyi yapan doktor erişimi R09-3 ile eşleşiyor.
+qwen35_9b,R09,is_kurallari,4,acil durum hariç kuralı,R09-3,is_kurallari,hasta dosyasını yalnızca tedaviyi yapan doktor açabilir; acil durum istisnası,0.375,AMBIGUOUS,True,VALID_EXTRA,,R09-3 kuralının acil durum istisnası parçası.
+qwen35_9b,R09,fonksiyonel_olmayan,0,KVKK uyumluluğu,R09-4,fonksiyonel_olmayan,KVKK uyumu,0.8,MATCH,False,MATCH,R09-4,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R09,fonksiyonel_olmayan,1,erişim kontrolü,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.474,AMBIGUOUS,True,DUPLICATE,R09-5,Klinik içi erişim kuralının (R09-5) genel tekrarı.
+qwen35_9b,R09,fonksiyonel_olmayan,2,güvenlik,R09-4,fonksiyonel_olmayan,KVKK uyumu,0.333,AMBIGUOUS,True,DUPLICATE,R09-4,KVKK/erişim güvenliğinin genel tekrarı.
+qwen35_9b,R10,aktorler,0,TIR,R10-2,aktorler,nakliyeci,0.75,AMBIGUOUS,True,HALLUCINATION,,"TIR bir araçtır, sistem aktörü değildir."
+qwen35_9b,R10,aktorler,1,nakliyeci,R10-2,aktorler,nakliyeci,1.0,MATCH,False,MATCH,R10-2,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R10,aktorler,2,kapıda görevli,R10-1,aktorler,kapı görevlisi,0.857,MATCH,False,MATCH,R10-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R10,is_akislari,0,depo giriş kuyruğu yönetimi,R10-4,is_akislari,kapıda plaka kaydı yapılır,0.264,CHECK_HALLUCINATION,True,HALLUCINATION,,Kuyruk mevcut sorun; 'kuyruk yönetimi' adında ayrı akış söylenmedi.
+qwen35_9b,R10,is_akislari,1,plaka okuma ve kaydetme,R10-5,veriler,araç plakası,0.75,AMBIGUOUS,True,MATCH,R10-4,Kapıda plaka kaydetme R10-4 ile eşleşiyor.
+qwen35_9b,R10,is_akislari,2,randevu/alma,R10-3,is_akislari,nakliyeci önceden randevu slotu alır,0.538,AMBIGUOUS,True,MATCH,R10-3,Randevu/slot alma R10-3 ile eşleşiyor.
+qwen35_9b,R10,is_akislari,3,slot iptal etme,R10-3,is_akislari,nakliyeci önceden randevu slotu alır,0.483,AMBIGUOUS,True,WRONG_CAT,R10-7,"Geç kalınca slot iptali iş kuralı (R10-7), iş akışına da yazılmış."
+qwen35_9b,R10,is_akislari,4,sevkiyat emri çekme,R10-6,veriler,sevkiyat emirleri,0.85,WRONG_CAT,True,VALID_EXTRA,,SAP'den sevkiyat emri çekme metinde açıkça geçen akış.
+qwen35_9b,R10,veriler,0,plaka,R10-5,veriler,araç plakası,1.0,MATCH,False,MATCH,R10-5,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R10,veriler,1,slot,R10-3,is_akislari,nakliyeci önceden randevu slotu alır,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde geçen slot verisi.
+qwen35_9b,R10,veriler,2,sevkiyat emri,R10-6,veriler,sevkiyat emirleri,1.0,MATCH,False,MATCH,R10-6,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R10,is_kurallari,0,geç kalma durumunda slot iptali,R10-7,is_kurallari,geç kalan nakliyecinin slotu iptal olur,0.778,AMBIGUOUS,True,MATCH,R10-7,Geç kalma durumunda slot iptali R10-7 ile eşleşiyor.
+qwen35_9b,R10,entegrasyonlar,0,SAP,R10-8,entegrasyonlar,SAP sevkiyat emri,1.0,MATCH,False,MATCH,R10-8,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R11,aktorler,0,veli,R11-1,aktorler,veli,1.0,MATCH,False,MATCH,R11-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R11,aktorler,1,okul,R11-1,aktorler,veli,0.25,CHECK_HALLUCINATION,True,HALLUCINATION,,Metinde 'okul' bir aktör olarak geçmiyor (sektör adından türetilmiş).
+qwen35_9b,R11,is_akislari,0,toplantı duyurusu,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.364,AMBIGUOUS,True,MATCH,R11-2,Veli toplantısı duyurusu R11-2 ile eşleşiyor.
+qwen35_9b,R11,is_akislari,1,etkinlik duyurusu,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.375,AMBIGUOUS,True,VALID_EXTRA,,R11-2'nin etkinlik duyurusu parçası.
+qwen35_9b,R11,is_akislari,2,uygulama bildirimi,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.75,AMBIGUOUS,True,DUPLICATE,R11-2,Duyuru bildirim kanalının (R11-2) tekrarı.
+qwen35_9b,R11,is_akislari,3,SMS gönderme,R11-7,entegrasyonlar,SMS servisi,0.75,AMBIGUOUS,True,WRONG_CAT,R11-7,"SMS servisi entegrasyon (R11-7) olmalıydı, iş akışına yazılmış."
+qwen35_9b,R11,is_akislari,4,ücret tahsilatı,R11-5,veriler,taksitli ücret ödemeleri,0.571,AMBIGUOUS,True,VALID_EXTRA,,Metinde ücret ödemesi/tahsilatı geçiyor.
+qwen35_9b,R11,is_akislari,5,taksitlendirme,R11-5,veriler,taksitli ücret ödemeleri,0.6,AMBIGUOUS,True,VALID_EXTRA,,Metinde ödemelerin taksitli olması geçiyor.
+qwen35_9b,R11,is_akislari,6,geciken ödeme hatırlatma,R11-3,is_akislari,geciken taksitler için velilere hatırlatma gönderilir,0.85,MATCH,False,MATCH,R11-3,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R11,is_akislari,7,online ödeme,R11-4,is_akislari,online ödeme,1.0,MATCH,False,MATCH,R11-4,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R11,veriler,0,toplantı bilgisi,R11-6,is_kurallari,kart bilgisi sistemde saklanmaz,0.474,AMBIGUOUS,True,VALID_EXTRA,,Metinde veli toplantısı geçiyor.
+qwen35_9b,R11,veriler,1,etkinlik bilgisi,R11-6,is_kurallari,kart bilgisi sistemde saklanmaz,0.474,AMBIGUOUS,True,VALID_EXTRA,,Metinde etkinlik duyurusu geçiyor.
+qwen35_9b,R11,veriler,2,ücret bilgisi,R11-5,veriler,taksitli ücret ödemeleri,0.615,AMBIGUOUS,True,MATCH,R11-5,Ücret bilgisi R11-5 ile eşleşiyor.
+qwen35_9b,R11,veriler,3,ödeme bilgisi,R11-5,veriler,taksitli ücret ödemeleri,0.538,AMBIGUOUS,True,DUPLICATE,R11-5,267. satırdaki ücret/ödeme bilgisinin (R11-5) tekrarı.
+qwen35_9b,R11,is_kurallari,0,kart bilgisi saklanmaması,R11-6,is_kurallari,kart bilgisi sistemde saklanmaz,0.894,MATCH,False,MATCH,R11-6,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R12,aktorler,0,genel müdür,R12-1,aktorler,genel müdür,1.0,MATCH,False,MATCH,R12-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R12,aktorler,1,departman müdürü,R12-2,aktorler,departman müdürü,1.0,MATCH,False,MATCH,R12-2,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R12,aktorler,2,denetçi,R12-3,aktorler,denetçi,1.0,MATCH,False,MATCH,R12-3,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R12,is_akislari,0,harcama onayı,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.75,AMBIGUOUS,True,MATCH,R12-4,Harcama onayı R12-4 ile eşleşiyor.
+qwen35_9b,R12,is_akislari,1,bütçe onayı,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.815,MATCH,False,DUPLICATE,R12-4,273. satırdaki harcama onayının (R12-4) eşanlamlı tekrarı.
+qwen35_9b,R12,is_akislari,2,e-posta ile bildirim,R12-7,fonksiyonel_olmayan,onayların izlenebilirliği / denetim izi,0.529,AMBIGUOUS,True,HALLUCINATION,,"E-posta ile bildirim mevcut kaybolan süreç, istenen akış değil."
+qwen35_9b,R12,veriler,0,harcama tutarı,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.489,AMBIGUOUS,True,VALID_EXTRA,,Metinde harcama tutarı (50 bin TL) geçiyor.
+qwen35_9b,R12,veriler,1,onaylayan kişi bilgisi,R12-7,fonksiyonel_olmayan,onayların izlenebilirliği / denetim izi,0.475,AMBIGUOUS,True,MATCH,R12-6,Onaylayan kişi kaydı R12-6 ile eşleşiyor.
+qwen35_9b,R12,veriler,2,onay tarihi,R12-6,veriler,"onay kaydı (kim, ne zaman)",0.609,AMBIGUOUS,True,VALID_EXTRA,,R12-6'nın 'ne zaman' (onay tarihi) parçası.
+qwen35_9b,R12,is_kurallari,0,50 bin liranın üzeri harcama genel müdür onayı gerektirir,R12-1,aktorler,genel müdür,0.75,AMBIGUOUS,True,MATCH,R12-5,50 bin TL üstü genel müdür onayı R12-5 ile eşleşiyor.
+qwen35_9b,R12,is_kurallari,1,50 bin liradan az harcama departman müdürü onayı ile yetkili,R12-2,aktorler,departman müdürü,0.75,AMBIGUOUS,True,VALID_EXTRA,,R12-5'in 50 bin TL altı departman müdürü parçası.
+qwen35_9b,R12,is_kurallari,2,her onayın kim tarafından ve ne zaman verildiği kaydedilmelidir,R12-7,fonksiyonel_olmayan,onayların izlenebilirliği / denetim izi,0.46,AMBIGUOUS,True,WRONG_CAT,R12-7,"Onay izlenebilirliği iş kuralı değil, veri/fonksiyonel_olmayan (R12-7)."
+qwen35_9b,R13,aktorler,0,şef,R13-1,aktorler,vardiya şefi,1.0,MATCH,False,MATCH,R13-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R13,aktorler,1,bakım ekibi,R13-2,aktorler,bakım ekibi,1.0,MATCH,False,MATCH,R13-2,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R13,is_akislari,0,üretim,R13-5,veriler,üretilen adet,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde üretim hattı süreci geçiyor (genel ifade).
+qwen35_9b,R13,is_akislari,1,fire kaydetme,R13-6,veriler,fire,0.75,AMBIGUOUS,True,MATCH,R13-3,Vardiya sonu fire/adet kaydı R13-3 ile eşleşiyor.
+qwen35_9b,R13,is_akislari,2,makine arızası tespiti,R13-7,veriler,makine arızaları,0.684,AMBIGUOUS,True,MATCH,R13-4,Makine arızası tespiti/takibi R13-4 (belirsiz) ile eşleşiyor.
+qwen35_9b,R13,is_akislari,3,veri çekme,R13-5,veriler,üretilen adet,0.364,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'onlardan veri çekmek' akışı geçiyor.
+qwen35_9b,R13,veriler,0,üretilen adet,R13-5,veriler,üretilen adet,1.0,MATCH,False,MATCH,R13-5,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R13,veriler,1,fire,R13-6,veriler,fire,1.0,MATCH,False,MATCH,R13-6,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R13,is_kurallari,0,3 vardiya,R13-1,aktorler,vardiya şefi,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde '3 vardiya var' açıkça geçiyor.
+qwen35_9b,R13,entegrasyonlar,0,PLC,R13-8,entegrasyonlar,Siemens PLC,1.0,MATCH,False,MATCH,R13-8,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R13,entegrasyonlar,1,Siemens,R13-8,entegrasyonlar,Siemens PLC,0.85,MATCH,False,DUPLICATE,R13-8,291. satırdaki PLC (R13-8) ile aynı Siemens PLC entegrasyonunun tekrarı.
+qwen35_9b,R14,aktorler,0,aday,R14-1,aktorler,aday,1.0,MATCH,False,MATCH,R14-1,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R14,aktorler,1,müşteri,R14-4,is_akislari,mülakat tarihleri planlanır,0.353,AMBIGUOUS,True,HALLUCINATION,,R14 metninde müşteri aktörü hiç geçmiyor.
+qwen35_9b,R14,is_akislari,0,CV gönderme,R14-5,veriler,aday havuzu / CV,0.75,AMBIGUOUS,True,MATCH,R14-3,Adayın CV göndermesi R14-3 ile eşleşiyor.
+qwen35_9b,R14,is_akislari,1,mülakat tarihi ayarlama,R14-4,is_akislari,mülakat tarihleri planlanır,0.72,AMBIGUOUS,True,MATCH,R14-4,Mülakat tarihi ayarlama R14-4 ile eşleşiyor.
+qwen35_9b,R14,is_akislari,2,aday havuzu tutma,R14-5,veriler,aday havuzu / CV,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde 'aday havuzunu tutmak istiyoruz' akışı geçiyor.
+qwen35_9b,R14,is_akislari,3,ilan açma,R14-4,is_akislari,mülakat tarihleri planlanır,0.48,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'LinkedIn'den ilan açıp' akışı geçiyor.
+qwen35_9b,R14,is_akislari,4,başvuru alma,R14-3,is_akislari,aday CV ile başvurur,0.583,AMBIGUOUS,True,DUPLICATE,R14-3,295. satırdaki CV başvurusunun (R14-3) tekrarı.
+qwen35_9b,R14,veriler,0,CV,R14-5,veriler,aday havuzu / CV,1.0,MATCH,False,MATCH,R14-5,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R14,veriler,1,mülakat tarihi,R14-4,is_akislari,mülakat tarihleri planlanır,0.683,AMBIGUOUS,True,VALID_EXTRA,,Metinde mülakat tarihleri verisi geçiyor.
+qwen35_9b,R14,veriler,2,aday verisi,R14-1,aktorler,aday,0.75,AMBIGUOUS,True,DUPLICATE,R14-5,300. satırdaki CV/aday verisinin (R14-5) tekrarı.
+qwen35_9b,R14,is_kurallari,0,aday verisi bir yıl sonra silinmeli,R14-6,is_kurallari,aday verisi bir yıl sonra silinir,0.941,MATCH,False,MATCH,R14-6,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R14,entegrasyonlar,0,LinkedIn,R14-7,entegrasyonlar,LinkedIn ilan ve başvuru,1.0,MATCH,False,MATCH,R14-7,Otomatik yuksek benzerlik eslesmesi
+qwen35_9b,R15,veriler,0,raporlar,R15-1,is_akislari,raporlama,0.824,WRONG_CAT,True,WRONG_CAT,R15-1,Raporlama altın şemada iş akışı (R15-1); ancak negatif vakada sıfır uydurma.
+gemma4_12b,R01,aktorler,0,müşteri,R01-1,aktorler,müşteri,1.0,MATCH,False,MATCH,R01-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R01,aktorler,1,kargo firması,R01-6,fonksiyonel_olmayan,kampanya günlerinde çok sayıda eşzamanlı kullanıcıda yavaşlamamalı,0.522,AMBIGUOUS,True,WRONG_CAT,R01-4,"Kargo firması dış entegrasyon, sistem aktörü değil."
+gemma4_12b,R01,is_akislari,0,sipariş verme,R01-2,is_akislari,müşteri siteden sipariş verir,0.85,MATCH,False,MATCH,R01-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R01,is_akislari,1,barkod gönderimi,R01-3,is_akislari,sipariş sonrası kargo firmasına otomatik barkod gönderilir,0.405,AMBIGUOUS,True,MATCH,R01-3,Barkod gönderimi R01-3 ile eşleşiyor.
+gemma4_12b,R01,is_akislari,2,ödeme alma,R01-5,entegrasyonlar,iyzico ödeme,0.455,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'ödemeyi iyzico ile alırız' akışı geçiyor.
+gemma4_12b,R01,veriler,0,sipariş bilgisi,R01-2,is_akislari,müşteri siteden sipariş verir,0.483,AMBIGUOUS,True,VALID_EXTRA,,Metinde açık geçen veri nesnesi (sipariş bilgisi).
+gemma4_12b,R01,veriler,1,barkod,R01-3,is_akislari,sipariş sonrası kargo firmasına otomatik barkod gönderilir,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde açık geçen veri nesnesi (barkod).
+gemma4_12b,R01,entegrasyonlar,0,Yurtiçi Kargo,R01-4,entegrasyonlar,Yurtiçi Kargo,1.0,MATCH,False,MATCH,R01-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R01,entegrasyonlar,1,iyzico,R01-5,entegrasyonlar,iyzico ödeme,1.0,MATCH,False,MATCH,R01-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R01,fonksiyonel_olmayan,0,yüksek trafik altında performans,R01-6,fonksiyonel_olmayan,kampanya günlerinde çok sayıda eşzamanlı kullanıcıda yavaşlamamalı,0.75,AMBIGUOUS,True,MATCH,R01-6,Yüksek trafik altında performans R01-6 ile eşleşiyor.
+gemma4_12b,R01,fonksiyonel_olmayan,1,hız,R01-1,aktorler,müşteri,0.25,CHECK_HALLUCINATION,True,DUPLICATE,R01-6,315. satırdaki performans (R01-6) öğesinin tekrarı.
+gemma4_12b,R02,aktorler,0,sekreter,R02-1,aktorler,sekreter,1.0,MATCH,False,MATCH,R02-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R02,aktorler,1,hasta,R02-2,aktorler,hasta,1.0,MATCH,False,MATCH,R02-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R02,aktorler,2,doktor,R02-3,aktorler,doktor,1.0,MATCH,False,MATCH,R02-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R02,is_akislari,0,randevu yazma,R02-4,is_akislari,"hasta telefonla arar, sekreter randevu kaydı yapar",0.629,AMBIGUOUS,True,MATCH,R02-4,Sekreterin randevu yazması R02-4 ile eşleşiyor.
+gemma4_12b,R02,is_akislari,1,telefonla randevu alma,R02-4,is_akislari,"hasta telefonla arar, sekreter randevu kaydı yapar",1.0,MATCH,False,DUPLICATE,R02-4,320. satırdaki randevu alma/yazma (R02-4) tekrarı.
+gemma4_12b,R02,is_akislari,2,SMS gönderme,R02-8,entegrasyonlar,SMS servisi,0.75,AMBIGUOUS,True,MATCH,R02-7,SMS gönderme R02-7 (belirsiz) ile eşleşiyor.
+gemma4_12b,R02,veriler,0,randevu bilgisi,R02-4,is_akislari,"hasta telefonla arar, sekreter randevu kaydı yapar",0.486,AMBIGUOUS,True,VALID_EXTRA,,Metinde açık geçen veri kaydı (randevu bilgisi).
+gemma4_12b,R02,is_kurallari,0,muayene süresi 15 dakika,R02-6,is_kurallari,"ilk muayene 15 dakika, kontrol muayenesi 10 dakika",0.562,AMBIGUOUS,True,MATCH,R02-6,R02-6 muayene süresi kuralının ilk parçası (15 dk).
+gemma4_12b,R02,is_kurallari,1,kontrol hastası süresi 10 dakika,R02-6,is_kurallari,"ilk muayene 15 dakika, kontrol muayenesi 10 dakika",0.543,AMBIGUOUS,True,VALID_EXTRA,,R02-6 kuralının ikinci atomik parçası (kontrol 10 dk).
+gemma4_12b,R02,entegrasyonlar,0,SMS,R02-8,entegrasyonlar,SMS servisi,1.0,MATCH,False,MATCH,R02-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R03,aktorler,0,şoför,R03-1,aktorler,şoför,1.0,MATCH,False,MATCH,R03-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R03,aktorler,1,dispeçer,R03-2,aktorler,dispeçer,1.0,MATCH,False,MATCH,R03-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R03,aktorler,2,müşteri,R03-3,aktorler,müşteri,1.0,MATCH,False,MATCH,R03-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R03,is_akislari,0,teslimat sonrası irsaliye fotoğrafı çekme,R03-4,is_akislari,şoför teslimat sonrası imzalı irsaliyenin fotoğrafını gönderir,0.718,AMBIGUOUS,True,MATCH,R03-4,Teslimat sonrası irsaliye fotoğrafı çekme R03-4 ile eşleşiyor.
+gemma4_12b,R03,is_akislari,1,WhatsApp üzerinden fotoğraf gönderme,R03-4,is_akislari,şoför teslimat sonrası imzalı irsaliyenin fotoğrafını gönderir,0.667,AMBIGUOUS,True,DUPLICATE,R03-4,330. satırın WhatsApp gönderme devamı/tekrarı (R03-4).
+gemma4_12b,R03,is_akislari,2,irsaliye bilgilerini sisteme elle girme,R03-5,is_akislari,dispeçer irsaliye bilgisini sisteme girer,0.75,AMBIGUOUS,True,MATCH,R03-5,Dispeçerin sisteme elle girişi R03-5 ile eşleşiyor.
+gemma4_12b,R03,is_akislari,3,kargo takibi,R03-6,is_akislari,müşteri kargo konumunu sorgular,1.0,MATCH,False,MATCH,R03-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R03,is_akislari,4,araç takibi,R03-6,is_akislari,müşteri kargo konumunu sorgular,0.783,MATCH,False,VALID_EXTRA,,Metinde 'Mobiliz'den takip ediyoruz' araç takibi (oto-eşleşme R03-6 düzeltildi).
+gemma4_12b,R03,veriler,0,imzalı irsaliye fotoğrafı,R03-7,veriler,imzalı irsaliye fotoğrafı,1.0,MATCH,False,MATCH,R03-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R03,veriler,1,kargo konumu,R03-8,veriler,araç GPS konumu,0.783,MATCH,False,VALID_EXTRA,,Metinde kargo konumu geçiyor (oto-eşleşme R03-8 düzeltildi).
+gemma4_12b,R03,veriler,2,GPS verisi,R03-8,veriler,araç GPS konumu,0.4,AMBIGUOUS,True,MATCH,R03-8,GPS verisi R03-8 ile eşleşiyor.
+gemma4_12b,R03,entegrasyonlar,0,WhatsApp,R03-9,entegrasyonlar,Mobiliz araç takip,0.308,AMBIGUOUS,True,HALLUCINATION,,WhatsApp mevcut manuel süreç aracı; istenen entegrasyon değil.
+gemma4_12b,R03,entegrasyonlar,1,Mobiliz,R03-9,entegrasyonlar,Mobiliz araç takip,1.0,MATCH,False,MATCH,R03-9,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R04,aktorler,0,öğrenci,R04-8,veriler,öğrenci notları,0.85,WRONG_CAT,True,HALLUCINATION,,R04'te öğrenci sistemi kullanan aktör değil; '600 öğrenci var' bağlam bilgisi.
+gemma4_12b,R04,aktorler,1,sınıf öğretmeni,R04-1,aktorler,sınıf öğretmeni,1.0,MATCH,False,MATCH,R04-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R04,aktorler,2,veli,R04-2,aktorler,veli,1.0,MATCH,False,MATCH,R04-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R04,aktorler,3,rehber öğretmen,R04-3,aktorler,rehber öğretmen,1.0,MATCH,False,MATCH,R04-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R04,aktorler,4,müdür yardımcısı,R04-4,aktorler,müdür yardımcısı,1.0,MATCH,False,MATCH,R04-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R04,is_akislari,0,devamsızlık işleme,R04-7,veriler,devamsızlık,0.85,WRONG_CAT,True,MATCH,R04-5,Devamsızlık işleme R04-5 ile eşleşiyor.
+gemma4_12b,R04,is_akislari,1,not görüntüleme,R04-8,veriler,öğrenci notları,0.381,AMBIGUOUS,True,VALID_EXTRA,,Metinde rehber öğretmenin not görüntülemesi geçiyor.
+gemma4_12b,R04,is_akislari,2,genel rapor alma,R04-6,is_akislari,müdür yardımcısı genel raporları alır,1.0,MATCH,False,MATCH,R04-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R04,veriler,0,devamsızlık bilgisi,R04-7,veriler,devamsızlık,0.85,MATCH,False,MATCH,R04-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R04,veriler,1,öğrenci notları,R04-8,veriler,öğrenci notları,1.0,MATCH,False,MATCH,R04-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R04,veriler,2,genel raporlar,R04-6,is_akislari,müdür yardımcısı genel raporları alır,0.867,WRONG_CAT,True,VALID_EXTRA,,Metinde genel raporlar veri/çıktısı geçiyor.
+gemma4_12b,R04,is_kurallari,0,rehber öğretmen sadece kendi sınıflarının notlarını görebilir,R04-9,is_kurallari,rehber öğretmen yalnızca kendi sınıflarının notlarını görebilir,0.919,MATCH,False,MATCH,R04-9,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R04,entegrasyonlar,0,e-Okul,R04-10,entegrasyonlar,e-Okul,1.0,MATCH,False,MATCH,R04-10,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R05,aktorler,0,Müşteriler,R05-4,veriler,müşteri faturaları,0.643,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'müşterilerimizin' geçiyor; test notu gereği belirsiz kabul.
+gemma4_12b,R05,aktorler,1,Muhasebe personeli,R05-2,is_akislari,KDV oranları ayarlardan yönetilir,0.278,CHECK_HALLUCINATION,True,HALLUCINATION,,R05 metninde muhasebe personeli geçmiyor; test notu gereği uydurma.
+gemma4_12b,R05,is_akislari,0,Fatura girişi,R05-4,veriler,müşteri faturaları,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde fatura girişi geçiyor.
+gemma4_12b,R05,is_akislari,1,e-Fatura otomatik içeri alınması,R05-1,is_akislari,gelen e-Fatura otomatik içeri alınır,0.853,MATCH,False,MATCH,R05-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R05,is_akislari,2,KDV oranı yönetimi,R05-2,is_akislari,KDV oranları ayarlardan yönetilir,1.0,MATCH,False,MATCH,R05-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R05,is_akislari,3,Ay sonu kapanış işlemi,R05-5,is_kurallari,ay sonu kapanışında fatura girişi yapılamaz,0.656,AMBIGUOUS,True,VALID_EXTRA,,Metinde ay sonu kapanış işlemi geçiyor.
+gemma4_12b,R05,veriler,0,Faturalar,R05-4,veriler,müşteri faturaları,0.85,MATCH,False,MATCH,R05-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R05,veriler,1,KDV oranları,R05-3,veriler,KDV oranları,1.0,MATCH,False,MATCH,R05-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R05,is_kurallari,0,Ay sonu kapanışında fatura girişi yapılamaz,R05-5,is_kurallari,ay sonu kapanışında fatura girişi yapılamaz,1.0,MATCH,False,MATCH,R05-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R05,is_kurallari,1,KDV oranları ayarlardan yönetilebilir,R05-2,is_akislari,KDV oranları ayarlardan yönetilir,0.943,WRONG_CAT,True,WRONG_CAT,R05-2,"KDV oranı yönetimi altın şemada iş akışı (R05-2), iş kuralına da yazılmış."
+gemma4_12b,R05,entegrasyonlar,0,Logo Tiger,R05-6,entegrasyonlar,Logo Tiger,1.0,MATCH,False,MATCH,R05-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R06,aktorler,0,depo personeli,R06-2,aktorler,depo personeli,1.0,MATCH,False,MATCH,R06-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R06,aktorler,1,satın alma birimi,R06-1,aktorler,satın alma,1.0,MATCH,False,MATCH,R06-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R06,is_akislari,0,hammadde sayımı,R06-4,is_akislari,hammadde sayımı,1.0,MATCH,False,MATCH,R06-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R06,is_akislari,1,stok seviyesi takibi,R06-5,veriler,hammadde stok miktarı,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metindeki stok sayım/kritik seviye bağlamından makul akış.
+gemma4_12b,R06,is_akislari,2,satın alma bildirimi,R06-1,aktorler,satın alma,0.919,WRONG_CAT,True,MATCH,R06-3,Satın alma bildirimi R06-3 ile eşleşiyor.
+gemma4_12b,R06,is_akislari,3,hammadde kullanım takibi,R06-4,is_akislari,hammadde sayımı,0.615,AMBIGUOUS,True,VALID_EXTRA,,Metinde hammaddenin kullanıma çıkması geçiyor.
+gemma4_12b,R06,veriler,0,hammadde stok miktarı,R06-5,veriler,hammadde stok miktarı,1.0,MATCH,False,MATCH,R06-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R06,veriler,1,kritik stok seviyesi,R06-6,veriler,kritik stok seviyesi,1.0,MATCH,False,MATCH,R06-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R06,veriler,2,hammadde partisi,R06-4,is_akislari,hammadde sayımı,0.645,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'bir parti hammadde' verisi geçiyor.
+gemma4_12b,R06,is_kurallari,0,stok kritik seviyenin altına düştüğünde satın almaya haber verilmesi,R06-3,is_akislari,stok kritik seviyenin altına düşünce satın almaya bildirim gider,0.788,WRONG_CAT,True,WRONG_CAT,R06-3,Kritik stok bildirimi altın şemada iş akışı (R06-3); iş kuralına da yazılmış.
+gemma4_12b,R06,is_kurallari,1,bir parti hammadde bitmeden yenisinin kullanıma çıkmaması,R06-7,is_kurallari,eski parti bitmeden yeni parti kullanıma çıkmaz (FIFO),0.716,AMBIGUOUS,True,MATCH,R06-7,Eski parti bitmeden yeni parti çıkmaması (FIFO) R06-7 ile eşleşiyor.
+gemma4_12b,R06,is_kurallari,2,eskiden yeniye kullanım sırası,R06-7,is_kurallari,eski parti bitmeden yeni parti kullanıma çıkmaz (FIFO),0.61,AMBIGUOUS,True,DUPLICATE,R06-7,374. satırdaki FIFO kuralının (R06-7) birebir tekrarı.
+gemma4_12b,R06,entegrasyonlar,0,barkod okuyucu,R06-8,entegrasyonlar,barkod okuyucu,1.0,MATCH,False,MATCH,R06-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R07,aktorler,0,çalışan,R07-1,aktorler,çalışan,1.0,MATCH,False,MATCH,R07-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R07,aktorler,1,yönetici,R07-2,aktorler,yönetici,1.0,MATCH,False,MATCH,R07-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R07,aktorler,2,İK,R07-3,aktorler,İK,1.0,MATCH,False,MATCH,R07-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R07,is_akislari,0,izin talebi açma,R07-5,veriler,izin talepleri,0.85,WRONG_CAT,True,MATCH,R07-4,İzin talebi açma R07-4 ile eşleşiyor.
+gemma4_12b,R07,is_akislari,1,izin onayı,R07-4,is_akislari,"çalışan izin talebi açar, yönetici onaylar, İK son durumu görür",0.588,AMBIGUOUS,True,VALID_EXTRA,,R07-4 akışının onay atomik adımı.
+gemma4_12b,R07,is_akislari,2,izin talebi görüntüleme,R07-5,veriler,izin talepleri,0.85,WRONG_CAT,True,VALID_EXTRA,,R07-4 akışının İK görüntüleme atomik adımı.
+gemma4_12b,R07,veriler,0,personel izin talepleri,R07-5,veriler,izin talepleri,0.85,MATCH,False,MATCH,R07-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R07,veriler,1,yıllık izin hakkı,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde yıllık izin hakkı verisi geçiyor.
+gemma4_12b,R07,veriler,2,maaş bilgileri,R07-6,veriler,maaş bilgileri,1.0,MATCH,False,MATCH,R07-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R07,veriler,3,kıdem süresi,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.514,AMBIGUOUS,True,VALID_EXTRA,,Metinde kıdem süresi verisi geçiyor.
+gemma4_12b,R07,is_kurallari,0,1-5 yıl kıdem için 14 gün yıllık izin,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.633,AMBIGUOUS,True,MATCH,R07-7,1-5 yıl 14 gün izin kuralı R07-7 ile eşleşiyor.
+gemma4_12b,R07,is_kurallari,1,5-15 yıl kıdem için 20 gün yıllık izin,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.643,AMBIGUOUS,True,VALID_EXTRA,,R07-7'nin 5-15 yıl 20 gün atomik parçası.
+gemma4_12b,R07,is_kurallari,2,maaş bilgilerinin gizliliği,R07-6,veriler,maaş bilgileri,0.85,WRONG_CAT,True,MATCH,R07-8,Maaş bilgilerinin gizliliği R07-8 ile eşleşiyor.
+gemma4_12b,R07,entegrasyonlar,0,WhatsApp,R07-6,veriler,maaş bilgileri,0.333,AMBIGUOUS,True,HALLUCINATION,,WhatsApp mevcut manuel süreç aracı; istenen entegrasyon değil.
+gemma4_12b,R07,entegrasyonlar,1,Excel,R07-1,aktorler,çalışan,0.462,AMBIGUOUS,True,HALLUCINATION,,Excel mevcut manuel süreç aracı; istenen entegrasyon değil.
+gemma4_12b,R08,is_akislari,0,site yenileme,R08-3,is_akislari,iade işlemleri,0.593,AMBIGUOUS,True,HALLUCINATION,,"Site yenileme projenin kendisi, sistem içi iş akışı değil."
+gemma4_12b,R08,is_akislari,1,iade işlemleri,R08-3,is_akislari,iade işlemleri,1.0,MATCH,False,MATCH,R08-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R08,fonksiyonel_olmayan,0,modern tasarım,R08-2,fonksiyonel_olmayan,modern arayüz,1.0,MATCH,False,MATCH,R08-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R08,fonksiyonel_olmayan,1,mobil uyumluluk,R08-1,fonksiyonel_olmayan,mobil cihazlardan rahat kullanım,1.0,MATCH,False,MATCH,R08-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R09,aktorler,0,hasta,R09-2,veriler,hasta bilgileri / hasta dosyası,0.75,AMBIGUOUS,True,HALLUCINATION,,"R09'da hasta sistem aktörü değil, yalnızca hasta dosyası geçiyor."
+gemma4_12b,R09,aktorler,1,doktor,R09-1,aktorler,doktor,1.0,MATCH,False,MATCH,R09-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R09,is_akislari,0,hasta dosyası açma,R09-2,veriler,hasta bilgileri / hasta dosyası,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde 'hasta dosyasını açabilsin' iş akışı geçiyor.
+gemma4_12b,R09,veriler,0,hasta bilgileri,R09-2,veriler,hasta bilgileri / hasta dosyası,0.857,MATCH,False,MATCH,R09-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R09,veriler,1,hasta dosyası,R09-2,veriler,hasta bilgileri / hasta dosyası,1.0,MATCH,False,DUPLICATE,R09-2,399. satırdaki hasta bilgileri (R09-2) ile eşanlamlı tekrar.
+gemma4_12b,R09,is_kurallari,0,hasta dosyası sadece tedaviyi yapan doktor tarafından açılabilir,R09-1,aktorler,doktor,0.75,AMBIGUOUS,True,MATCH,R09-3,Tedaviyi yapan doktor erişimi R09-3 ile eşleşiyor.
+gemma4_12b,R09,is_kurallari,1,acil durumlar hariç dosya erişim kısıtlaması,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.388,AMBIGUOUS,True,VALID_EXTRA,,R09-3 kuralının acil durum istisnası parçası.
+gemma4_12b,R09,fonksiyonel_olmayan,0,KVKK uyumluluğu,R09-4,fonksiyonel_olmayan,KVKK uyumu,0.8,MATCH,False,MATCH,R09-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R09,fonksiyonel_olmayan,1,klinik içi erişim kısıtlaması,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.507,AMBIGUOUS,True,MATCH,R09-5,Klinik içi erişim kısıtlaması R09-5 ile eşleşiyor.
+gemma4_12b,R09,fonksiyonel_olmayan,2,dış erişim engelleme,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.744,AMBIGUOUS,True,DUPLICATE,R09-5,404. satırın olumsuz tekrarı (R09-5).
+gemma4_12b,R10,aktorler,0,nakliyeci,R10-2,aktorler,nakliyeci,1.0,MATCH,False,MATCH,R10-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R10,aktorler,1,kapı görevlisi,R10-1,aktorler,kapı görevlisi,1.0,MATCH,False,MATCH,R10-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R10,is_akislari,0,plaka kaydı,R10-4,is_akislari,kapıda plaka kaydı yapılır,1.0,MATCH,False,MATCH,R10-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R10,is_akislari,1,randevu alma,R10-3,is_akislari,nakliyeci önceden randevu slotu alır,0.538,AMBIGUOUS,True,MATCH,R10-3,Randevu alma R10-3 ile eşleşiyor.
+gemma4_12b,R10,is_akislari,2,slot alma,R10-3,is_akislari,nakliyeci önceden randevu slotu alır,0.522,AMBIGUOUS,True,DUPLICATE,R10-3,409. satırdaki randevu/slot alma (R10-3) tekrarı.
+gemma4_12b,R10,is_akislari,3,slot iptali,R10-7,is_kurallari,geç kalan nakliyecinin slotu iptal olur,0.85,WRONG_CAT,True,WRONG_CAT,R10-7,"Slot iptali iş kuralı (R10-7), iş akışına da yazılmış."
+gemma4_12b,R10,is_akislari,4,sevkiyat emri çekme,R10-6,veriler,sevkiyat emirleri,0.85,WRONG_CAT,True,VALID_EXTRA,,SAP'den sevkiyat emri çekme metinde açıkça geçen akış.
+gemma4_12b,R10,veriler,0,plaka,R10-5,veriler,araç plakası,1.0,MATCH,False,MATCH,R10-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R10,veriler,1,randevu,R10-3,is_akislari,nakliyeci önceden randevu slotu alır,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde randevu/slot sistemi verisi geçiyor.
+gemma4_12b,R10,veriler,2,slot,R10-3,is_akislari,nakliyeci önceden randevu slotu alır,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde slot verisi geçiyor.
+gemma4_12b,R10,veriler,3,sevkiyat emri,R10-6,veriler,sevkiyat emirleri,1.0,MATCH,False,MATCH,R10-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R10,is_kurallari,0,geç kalma durumunda slotun iptal edilmesi,R10-7,is_kurallari,geç kalan nakliyecinin slotu iptal olur,0.656,AMBIGUOUS,True,MATCH,R10-7,Geç kalma durumunda slot iptali R10-7 ile eşleşiyor.
+gemma4_12b,R10,entegrasyonlar,0,SAP,R10-8,entegrasyonlar,SAP sevkiyat emri,1.0,MATCH,False,MATCH,R10-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R11,aktorler,0,Veli,R11-1,aktorler,veli,1.0,MATCH,False,MATCH,R11-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R11,aktorler,1,Okul yönetimi,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.552,AMBIGUOUS,True,HALLUCINATION,,R11 metninde okul yönetimi aktörü geçmiyor (sektör adından türetilmiş).
+gemma4_12b,R11,is_akislari,0,Veli toplantısı duyurusu,R11-1,aktorler,veli,0.75,AMBIGUOUS,True,MATCH,R11-2,Veli toplantısı duyurusu R11-2 ile eşleşiyor.
+gemma4_12b,R11,is_akislari,1,Etkinlik duyurusu,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.375,AMBIGUOUS,True,VALID_EXTRA,,R11-2'nin etkinlik duyurusu parçası.
+gemma4_12b,R11,is_akislari,2,Ücret ödemesi,R11-5,veriler,taksitli ücret ödemeleri,1.0,WRONG_CAT,True,VALID_EXTRA,,Metinde ücret ödemesi geçiyor.
+gemma4_12b,R11,is_akislari,3,Taksitlendirme,R11-5,veriler,taksitli ücret ödemeleri,0.6,AMBIGUOUS,True,VALID_EXTRA,,Metinde ücretlerin taksitli olması geçiyor.
+gemma4_12b,R11,is_akislari,4,Gecikme hatırlatması,R11-3,is_akislari,geciken taksitler için velilere hatırlatma gönderilir,0.778,AMBIGUOUS,True,MATCH,R11-3,Gecikme hatırlatması R11-3 ile eşleşiyor.
+gemma4_12b,R11,is_akislari,5,Online ödeme,R11-4,is_akislari,online ödeme,1.0,MATCH,False,MATCH,R11-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R11,veriler,0,Veli bilgileri,R11-1,aktorler,veli,0.75,AMBIGUOUS,True,HALLUCINATION,,Metinde 'veli bilgileri' saklama geçmiyor.
+gemma4_12b,R11,veriler,1,Ücret bilgileri,R11-5,veriler,taksitli ücret ödemeleri,0.513,AMBIGUOUS,True,MATCH,R11-5,Ücret bilgileri R11-5 ile eşleşiyor.
+gemma4_12b,R11,veriler,2,Taksit bilgileri,R11-5,veriler,taksitli ücret ödemeleri,0.75,AMBIGUOUS,True,VALID_EXTRA,,R11-5'in taksit detay verisi.
+gemma4_12b,R11,veriler,3,Ödeme kayıtları,R11-8,entegrasyonlar,ödeme altyapısı / sanal pos,0.667,AMBIGUOUS,True,DUPLICATE,R11-5,428. satırdaki ücret/ödeme kaydının (R11-5) tekrarı.
+gemma4_12b,R11,is_kurallari,0,Ücret ödemeleri taksitli olacak,R11-5,veriler,taksitli ücret ödemeleri,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde ücretlerin taksitli olması kuralı geçiyor.
+gemma4_12b,R11,is_kurallari,1,Geciken velilere hatırlatma yapılacak,R11-3,is_akislari,geciken taksitler için velilere hatırlatma gönderilir,0.644,AMBIGUOUS,True,WRONG_CAT,R11-3,Geciken velilere hatırlatma iş akışı (R11-3); iş kuralına da yazılmış.
+gemma4_12b,R11,is_kurallari,2,Kart bilgisi saklanmayacak,R11-6,is_kurallari,kart bilgisi sistemde saklanmaz,0.875,MATCH,False,MATCH,R11-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R11,entegrasyonlar,0,SMS servisi,R11-7,entegrasyonlar,SMS servisi,1.0,MATCH,False,MATCH,R11-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R11,entegrasyonlar,1,Online ödeme sistemi,R11-4,is_akislari,online ödeme,0.85,WRONG_CAT,True,MATCH,R11-8,Online ödeme sistemi R11-8 (belirsiz ödeme altyapısı) ile eşleşiyor.
+gemma4_12b,R11,fonksiyonel_olmayan,0,Uygulama bildirimi,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.75,AMBIGUOUS,True,WRONG_CAT,R11-2,"Uygulama bildirimi fonksiyonel olmayan değil, duyuru kanalı/iş akışı."
+gemma4_12b,R11,fonksiyonel_olmayan,1,Güvenlik (kart bilgisi saklanmaması),R11-6,is_kurallari,kart bilgisi sistemde saklanmaz,0.75,AMBIGUOUS,True,DUPLICATE,R11-6,433. satırdaki kart bilgisi saklanmaması (R11-6) öğesinin tekrarı.
+gemma4_12b,R12,aktorler,0,genel müdür,R12-1,aktorler,genel müdür,1.0,MATCH,False,MATCH,R12-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R12,aktorler,1,departman müdürü,R12-2,aktorler,departman müdürü,1.0,MATCH,False,MATCH,R12-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R12,aktorler,2,denetçi,R12-3,aktorler,denetçi,1.0,MATCH,False,MATCH,R12-3,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R12,is_akislari,0,bütçe onayı,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.815,MATCH,False,MATCH,R12-4,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R12,is_akislari,1,harcama onayı,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.75,AMBIGUOUS,True,DUPLICATE,R12-4,441. satırdaki bütçe onayının (R12-4) eşanlamlı tekrarı.
+gemma4_12b,R12,is_akislari,2,denetim izi gösterme,R12-6,veriler,"onay kaydı (kim, ne zaman)",0.85,WRONG_CAT,True,WRONG_CAT,R12-7,"Denetim izi fonksiyonel_olmayan (R12-7) olmalı, iş akışına da yazılmış."
+gemma4_12b,R12,veriler,0,harcama tutarı,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.489,AMBIGUOUS,True,VALID_EXTRA,,Metinde harcama tutarı geçiyor.
+gemma4_12b,R12,veriler,1,onay veren kişi,R12-6,veriler,"onay kaydı (kim, ne zaman)",0.667,AMBIGUOUS,True,MATCH,R12-6,Onay veren kişi kaydı R12-6 ile eşleşiyor.
+gemma4_12b,R12,veriler,2,onay zamanı,R12-6,veriler,"onay kaydı (kim, ne zaman)",0.588,AMBIGUOUS,True,VALID_EXTRA,,R12-6'nın 'ne zaman' (onay zamanı) parçası.
+gemma4_12b,R12,is_kurallari,0,50 bin liranın üstündeki harcamalar genel müdür onayına gider,R12-1,aktorler,genel müdür,0.75,AMBIGUOUS,True,MATCH,R12-5,50 bin TL üstü genel müdür onayı R12-5 ile eşleşiyor.
+gemma4_12b,R12,is_kurallari,1,50 bin liranın altındaki harcamalar departman müdürü onayında kalır,R12-2,aktorler,departman müdürü,0.75,AMBIGUOUS,True,VALID_EXTRA,,R12-5'in 50 bin TL altı departman müdürü parçası.
+gemma4_12b,R12,fonksiyonel_olmayan,0,denetim izi,R12-6,veriler,"onay kaydı (kim, ne zaman)",1.0,MATCH,False,MATCH,R12-7,Denetim izi R12-7 ile eşleşiyor (oto-eşleşme R12-6 düzeltildi).
+gemma4_12b,R13,aktorler,0,şef,R13-1,aktorler,vardiya şefi,1.0,MATCH,False,MATCH,R13-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R13,aktorler,1,bakım ekibi,R13-2,aktorler,bakım ekibi,1.0,MATCH,False,MATCH,R13-2,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R13,is_akislari,0,vardiya sonu üretim adet ve fire kaydı,R13-3,is_akislari,vardiya sonunda şef üretilen adet ve fireyi girer,0.736,AMBIGUOUS,True,MATCH,R13-3,Vardiya sonu üretim adet ve fire kaydı R13-3 ile eşleşiyor.
+gemma4_12b,R13,is_akislari,1,makine arızası takibi,R13-7,veriler,makine arızaları,0.703,AMBIGUOUS,True,MATCH,R13-4,Makine arızası takibi R13-4 (belirsiz) ile eşleşiyor.
+gemma4_12b,R13,is_akislari,2,PLC'den veri çekme,R13-8,entegrasyonlar,Siemens PLC,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde PLC'den veri çekme akışı geçiyor.
+gemma4_12b,R13,veriler,0,üretilen adet,R13-5,veriler,üretilen adet,1.0,MATCH,False,MATCH,R13-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R13,veriler,1,fire,R13-6,veriler,fire,1.0,MATCH,False,MATCH,R13-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R13,veriler,2,makine arızaları,R13-7,veriler,makine arızaları,1.0,MATCH,False,MATCH,R13-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R13,veriler,3,PLC verileri,R13-8,entegrasyonlar,Siemens PLC,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde PLC'den çekilecek veriler geçiyor.
+gemma4_12b,R13,is_kurallari,0,3 vardiya sistemi,R13-1,aktorler,vardiya şefi,0.621,AMBIGUOUS,True,VALID_EXTRA,,Metinde '3 vardiya var' açıkça geçiyor.
+gemma4_12b,R13,entegrasyonlar,0,Siemens PLC,R13-8,entegrasyonlar,Siemens PLC,1.0,MATCH,False,MATCH,R13-8,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R13,fonksiyonel_olmayan,0,tablet uyumluluğu,R13-9,fonksiyonel_olmayan,tablet üzerinden kullanım,0.516,AMBIGUOUS,True,MATCH,R13-9,Tablet uyumluluğu R13-9 (belirsiz) ile eşleşiyor.
+gemma4_12b,R14,aktorler,0,aday,R14-1,aktorler,aday,1.0,MATCH,False,MATCH,R14-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R14,aktorler,1,işe alım sorumlusu,R14-2,aktorler,İK uzmanı (mülakat planlayan kişi),0.293,CHECK_HALLUCINATION,True,MATCH,R14-2,İşe alım sorumlusu ('mülakat tarihlerini ben ayarlıyorum') R14-2 (belirsiz) ile eşleşiyor.
+gemma4_12b,R14,is_akislari,0,CV gönderimi,R14-5,veriler,aday havuzu / CV,0.75,AMBIGUOUS,True,MATCH,R14-3,CV gönderimi R14-3 ile eşleşiyor.
+gemma4_12b,R14,is_akislari,1,mülakat tarihi ayarlama,R14-4,is_akislari,mülakat tarihleri planlanır,0.72,AMBIGUOUS,True,MATCH,R14-4,Mülakat tarihi ayarlama R14-4 ile eşleşiyor.
+gemma4_12b,R14,is_akislari,2,aday havuzu tutma,R14-5,veriler,aday havuzu / CV,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde 'aday havuzunu tutmak istiyoruz' akışı geçiyor.
+gemma4_12b,R14,is_akislari,3,ilan açma,R14-4,is_akislari,mülakat tarihleri planlanır,0.48,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'LinkedIn'den ilan açıp' akışı geçiyor.
+gemma4_12b,R14,is_akislari,4,başvuru alma,R14-3,is_akislari,aday CV ile başvurur,0.583,AMBIGUOUS,True,DUPLICATE,R14-3,464. satırdaki CV başvurusunun (R14-3) tekrarı.
+gemma4_12b,R14,veriler,0,CV,R14-5,veriler,aday havuzu / CV,1.0,MATCH,False,MATCH,R14-5,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R14,veriler,1,mülakat tarihleri,R14-4,is_akislari,mülakat tarihleri planlanır,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde mülakat tarihleri verisi geçiyor.
+gemma4_12b,R14,veriler,2,aday verisi,R14-1,aktorler,aday,0.75,AMBIGUOUS,True,DUPLICATE,R14-5,469. satırdaki CV/aday verisinin (R14-5) tekrarı.
+gemma4_12b,R14,is_kurallari,0,aday verisi bir yıl sonra silinmeli,R14-6,is_kurallari,aday verisi bir yıl sonra silinir,0.941,MATCH,False,MATCH,R14-6,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R14,entegrasyonlar,0,e-posta,R14-4,is_akislari,mülakat tarihleri planlanır,0.261,CHECK_HALLUCINATION,True,HALLUCINATION,,E-posta mevcut CV gönderim kanalı; istenen dış entegrasyon değil.
+gemma4_12b,R14,entegrasyonlar,1,LinkedIn,R14-7,entegrasyonlar,LinkedIn ilan ve başvuru,1.0,MATCH,False,MATCH,R14-7,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R15,aktorler,0,ortağım,R15-1,is_akislari,raporlama,0.5,AMBIGUOUS,True,HALLUCINATION,,Negatif vaka (R15): 'ortağımla konuşmam lazım' sistem aktörü değil.
+gemma4_12b,R15,is_akislari,0,raporlama,R15-1,is_akislari,raporlama,1.0,MATCH,False,MATCH,R15-1,Otomatik yuksek benzerlik eslesmesi
+gemma4_12b,R15,veriler,0,raporlar,R15-1,is_akislari,raporlama,0.824,WRONG_CAT,True,WRONG_CAT,R15-1,Raporlama altın şemada iş akışı (R15-1) ve 476'da zaten çıkarılmış.
+nemotron_e4b,R01,aktorler,0,müşteri,R01-1,aktorler,müşteri,1.0,MATCH,False,MATCH,R01-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R01,is_akislari,0,sipariş verme,R01-2,is_akislari,müşteri siteden sipariş verir,0.85,MATCH,False,MATCH,R01-2,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R01,is_akislari,1,barkod gönderme,R01-5,entegrasyonlar,iyzico ödeme,0.519,AMBIGUOUS,True,MATCH,R01-3,Barkod gönderme R01-3 ile eşleşiyor.
+nemotron_e4b,R01,veriler,0,sipariş,R01-2,is_akislari,müşteri siteden sipariş verir,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde açık geçen veri nesnesi (sipariş).
+nemotron_e4b,R01,entegrasyonlar,0,Instagram DM,R01-2,is_akislari,müşteri siteden sipariş verir,0.308,AMBIGUOUS,True,HALLUCINATION,,Instagram DM mevcut eski sipariş kanalı; istenen entegrasyon değil.
+nemotron_e4b,R01,entegrasyonlar,1,Yurtiçi,R01-4,entegrasyonlar,Yurtiçi Kargo,1.0,MATCH,False,MATCH,R01-4,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R01,entegrasyonlar,2,iyzico,R01-5,entegrasyonlar,iyzico ödeme,1.0,MATCH,False,MATCH,R01-5,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R01,fonksiyonel_olmayan,0,yavaşlamama,R01-6,fonksiyonel_olmayan,kampanya günlerinde çok sayıda eşzamanlı kullanıcıda yavaşlamamalı,0.292,CHECK_HALLUCINATION,True,MATCH,R01-6,Yavaşlamama (performans) R01-6 ile eşleşiyor.
+nemotron_e4b,R02,aktorler,0,sekreter,R02-1,aktorler,sekreter,1.0,MATCH,False,MATCH,R02-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R02,aktorler,1,hasta,R02-2,aktorler,hasta,1.0,MATCH,False,MATCH,R02-2,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R02,aktorler,2,doktor,R02-3,aktorler,doktor,1.0,MATCH,False,MATCH,R02-3,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R02,is_akislari,0,randevu yazma,R02-4,is_akislari,"hasta telefonla arar, sekreter randevu kaydı yapar",0.629,AMBIGUOUS,True,MATCH,R02-4,Sekreterin randevu yazması R02-4 ile eşleşiyor.
+nemotron_e4b,R02,is_akislari,1,hasta arama,R02-2,aktorler,hasta,0.85,WRONG_CAT,True,DUPLICATE,R02-4,R02-4'ün telefonla arama parçasının tekrarı.
+nemotron_e4b,R02,is_akislari,2,sms atma,R02-8,entegrasyonlar,SMS servisi,0.75,AMBIGUOUS,True,MATCH,R02-7,SMS atma akışı R02-7 (belirsiz) ile eşleşiyor.
+nemotron_e4b,R02,veriler,0,randevu,R02-4,is_akislari,"hasta telefonla arar, sekreter randevu kaydı yapar",0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde açık geçen veri kaydı (randevu).
+nemotron_e4b,R02,is_kurallari,0,doktor muayene süresi 15 dakika,R02-3,aktorler,doktor,0.75,AMBIGUOUS,True,MATCH,R02-6,R02-6 muayene süresi kuralının ilk parçası (15 dk).
+nemotron_e4b,R02,is_kurallari,1,kontrol hastası süresi 10 dakika,R02-6,is_kurallari,"ilk muayene 15 dakika, kontrol muayenesi 10 dakika",0.543,AMBIGUOUS,True,VALID_EXTRA,,R02-6 kuralının ikinci atomik parçası (kontrol 10 dk).
+nemotron_e4b,R02,entegrasyonlar,0,SMS,R02-8,entegrasyonlar,SMS servisi,1.0,MATCH,False,MATCH,R02-8,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R03,aktorler,0,şoför,R03-1,aktorler,şoför,1.0,MATCH,False,MATCH,R03-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R03,aktorler,1,dispeçer,R03-2,aktorler,dispeçer,1.0,MATCH,False,MATCH,R03-2,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R03,is_akislari,0,teslimat yapma,R03-4,is_akislari,şoför teslimat sonrası imzalı irsaliyenin fotoğrafını gönderir,0.375,AMBIGUOUS,True,VALID_EXTRA,,Metinde teslimat süreci geçiyor.
+nemotron_e4b,R03,is_akislari,1,irsaliye fotoğraflama,R03-4,is_akislari,şoför teslimat sonrası imzalı irsaliyenin fotoğrafını gönderir,0.75,AMBIGUOUS,True,MATCH,R03-4,İrsaliye fotoğraflama R03-4 ile eşleşiyor.
+nemotron_e4b,R03,is_akislari,2,whatsapp'tan gönderme,R03-4,is_akislari,şoför teslimat sonrası imzalı irsaliyenin fotoğrafını gönderir,0.583,AMBIGUOUS,True,DUPLICATE,R03-4,499. satırdaki irsaliye gönderiminin (R03-4) tekrarı.
+nemotron_e4b,R03,is_akislari,3,sisteme elle girme,R03-5,is_akislari,dispeçer irsaliye bilgisini sisteme girer,0.424,AMBIGUOUS,True,MATCH,R03-5,Dispeçerin sisteme elle girmesi R03-5 ile eşleşiyor.
+nemotron_e4b,R03,is_akislari,4,kargo takibi sorgulama,R03-6,is_akislari,müşteri kargo konumunu sorgular,0.85,MATCH,False,MATCH,R03-6,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R03,veriler,0,irsaliye,R03-7,veriler,imzalı irsaliye fotoğrafı,1.0,MATCH,False,MATCH,R03-7,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R03,is_kurallari,0,40 kamyon,R03-8,veriler,araç GPS konumu,0.421,AMBIGUOUS,True,WRONG_CAT,,'40 kamyon' filo sayısı/veri bağlamı; iş kuralı değil.
+nemotron_e4b,R03,entegrasyonlar,0,WhatsApp,R03-9,entegrasyonlar,Mobiliz araç takip,0.308,AMBIGUOUS,True,HALLUCINATION,,WhatsApp mevcut manuel araç; istenen entegrasyon değil.
+nemotron_e4b,R03,entegrasyonlar,1,Mobiliz,R03-9,entegrasyonlar,Mobiliz araç takip,1.0,MATCH,False,MATCH,R03-9,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R03,fonksiyonel_olmayan,0,GPS takibi,R03-6,is_akislari,müşteri kargo konumunu sorgular,0.727,AMBIGUOUS,True,WRONG_CAT,R03-8,"GPS takibi fonksiyonel_olmayan değil, veri/entegrasyon (R03-8) olmalı."
+nemotron_e4b,R04,aktorler,0,sınıf öğretmeni,R04-1,aktorler,sınıf öğretmeni,1.0,MATCH,False,MATCH,R04-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R04,aktorler,1,veli,R04-2,aktorler,veli,1.0,MATCH,False,MATCH,R04-2,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R04,aktorler,2,rehber öğretmen,R04-3,aktorler,rehber öğretmen,1.0,MATCH,False,MATCH,R04-3,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R04,aktorler,3,müdür yardımcısı,R04-4,aktorler,müdür yardımcısı,1.0,MATCH,False,MATCH,R04-4,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R04,is_akislari,0,devamsızlık işleme,R04-7,veriler,devamsızlık,0.85,WRONG_CAT,True,MATCH,R04-5,Devamsızlık işleme R04-5 ile eşleşiyor.
+nemotron_e4b,R04,is_akislari,1,e-Okul'a bakma,R04-10,entegrasyonlar,e-Okul,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde velilerin e-Okul'a bakması geçiyor.
+nemotron_e4b,R04,is_akislari,2,genel rapor alma,R04-6,is_akislari,müdür yardımcısı genel raporları alır,1.0,MATCH,False,MATCH,R04-6,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R04,veriler,0,devamsızlık,R04-7,veriler,devamsızlık,1.0,MATCH,False,MATCH,R04-7,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R04,veriler,1,notlar,R04-8,veriler,öğrenci notları,1.0,MATCH,False,MATCH,R04-8,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R04,veriler,2,genel raporlar,R04-6,is_akislari,müdür yardımcısı genel raporları alır,0.867,WRONG_CAT,True,VALID_EXTRA,,Metinde genel raporlar veri/çıktısı geçiyor.
+nemotron_e4b,R04,is_kurallari,0,rehber öğretmen sadece kendi sınıflarının notlarını görsün,R04-9,is_kurallari,rehber öğretmen yalnızca kendi sınıflarının notlarını görebilir,0.843,MATCH,False,MATCH,R04-9,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R04,entegrasyonlar,0,e-Okul,R04-10,entegrasyonlar,e-Okul,1.0,MATCH,False,MATCH,R04-10,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R05,aktorler,0,müşteriler,R05-4,veriler,müşteri faturaları,0.643,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'müşterilerimizin' geçiyor; test notu gereği belirsiz kabul.
+nemotron_e4b,R05,is_akislari,0,fatura girişi,R05-4,veriler,müşteri faturaları,0.85,WRONG_CAT,True,VALID_EXTRA,,Metinde fatura girişi geçiyor.
+nemotron_e4b,R05,is_akislari,1,e-Fatura içeri alma,R05-4,veriler,müşteri faturaları,0.75,AMBIGUOUS,True,MATCH,R05-1,e-Fatura içeri alma R05-1 ile eşleşiyor.
+nemotron_e4b,R05,veriler,0,fatura,R05-4,veriler,müşteri faturaları,1.0,MATCH,False,MATCH,R05-4,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R05,veriler,1,KDV oranları,R05-3,veriler,KDV oranları,1.0,MATCH,False,MATCH,R05-3,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R05,is_kurallari,0,ay sonu kapanışında fatura girişi yapılamaması,R05-5,is_kurallari,ay sonu kapanışında fatura girişi yapılamaz,0.944,MATCH,False,MATCH,R05-5,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R05,entegrasyonlar,0,Logo Tiger,R05-6,entegrasyonlar,Logo Tiger,1.0,MATCH,False,MATCH,R05-6,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R05,entegrasyonlar,1,e-Fatura,R05-7,entegrasyonlar,e-Fatura,1.0,MATCH,False,MATCH,R05-7,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R06,aktorler,0,satın alma,R06-1,aktorler,satın alma,1.0,MATCH,False,MATCH,R06-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R06,is_akislari,0,hammadde sayımı yapma,R06-4,is_akislari,hammadde sayımı,0.85,MATCH,False,MATCH,R06-4,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R06,is_akislari,1,satın almaya haber gönderme,R06-1,aktorler,satın alma,0.636,AMBIGUOUS,True,MATCH,R06-3,Kritik stokta satın almaya haber gönderme R06-3 ile eşleşiyor.
+nemotron_e4b,R06,veriler,0,hammadde,R06-4,is_akislari,hammadde sayımı,0.85,WRONG_CAT,True,MATCH,R06-5,Hammadde stoğu R06-5 ile eşleşiyor.
+nemotron_e4b,R06,is_kurallari,0,stok kritik seviyenin altına düşünce haber gitme,R06-3,is_akislari,stok kritik seviyenin altına düşünce satın almaya bildirim gider,0.786,WRONG_CAT,True,WRONG_CAT,R06-3,"Kritik stok bildirimi altın şemada iş akışı (R06-3), iş kuralına da yazılmış."
+nemotron_e4b,R06,is_kurallari,1,eski hammadde bitmeden yeni hammadde kullanıma çıkmama,R06-7,is_kurallari,eski parti bitmeden yeni parti kullanıma çıkmaz (FIFO),0.717,AMBIGUOUS,True,MATCH,R06-7,Eski hammadde bitmeden yenisi kullanılmaması (FIFO) R06-7 ile eşleşiyor.
+nemotron_e4b,R06,entegrasyonlar,0,barkod okuyucu,R06-8,entegrasyonlar,barkod okuyucu,1.0,MATCH,False,MATCH,R06-8,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R07,aktorler,0,çalışan,R07-1,aktorler,çalışan,1.0,MATCH,False,MATCH,R07-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R07,aktorler,1,yönetici,R07-2,aktorler,yönetici,1.0,MATCH,False,MATCH,R07-2,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R07,aktorler,2,İK,R07-3,aktorler,İK,1.0,MATCH,False,MATCH,R07-3,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R07,is_akislari,0,izin talebi açma,R07-5,veriler,izin talepleri,0.85,WRONG_CAT,True,MATCH,R07-4,İzin talebi açma R07-4 ile eşleşiyor.
+nemotron_e4b,R07,is_akislari,1,izin talebi onaylama,R07-5,veriler,izin talepleri,0.85,WRONG_CAT,True,VALID_EXTRA,,R07-4 akışının onaylama atomik adımı.
+nemotron_e4b,R07,is_akislari,2,izin talebi görme,R07-5,veriler,izin talepleri,0.85,WRONG_CAT,True,VALID_EXTRA,,R07-4 akışının İK görüntüleme atomik adımı.
+nemotron_e4b,R07,veriler,0,izin talebi,R07-5,veriler,izin talepleri,1.0,MATCH,False,MATCH,R07-5,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R07,veriler,1,maaş bilgileri,R07-6,veriler,maaş bilgileri,1.0,MATCH,False,MATCH,R07-6,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R07,is_kurallari,0,1-5 yıl kıdemde 14 gün izin hakkı,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.625,AMBIGUOUS,True,MATCH,R07-7,1-5 yıl 14 gün izin kuralı R07-7 ile eşleşiyor.
+nemotron_e4b,R07,is_kurallari,1,5-15 yıl kıdemde 20 gün izin hakkı,R07-7,is_kurallari,"yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün",0.643,AMBIGUOUS,True,VALID_EXTRA,,R07-7'nin 5-15 yıl 20 gün atomik parçası.
+nemotron_e4b,R07,entegrasyonlar,0,WhatsApp,R07-6,veriler,maaş bilgileri,0.333,AMBIGUOUS,True,HALLUCINATION,,WhatsApp mevcut manuel süreç aracı; istenen entegrasyon değil.
+nemotron_e4b,R07,entegrasyonlar,1,Excel,R07-1,aktorler,çalışan,0.462,AMBIGUOUS,True,HALLUCINATION,,Excel mevcut manuel süreç aracı; istenen entegrasyon değil.
+nemotron_e4b,R07,fonksiyonel_olmayan,0,maaş bilgileri gizliliği,R07-6,veriler,maaş bilgileri,0.85,WRONG_CAT,True,MATCH,R07-8,Maaş gizliliği R07-8 (alternatif kategori fonksiyonel_olmayan) ile eşleşiyor.
+nemotron_e4b,R08,aktorler,0,müşteri,R08-3,is_akislari,iade işlemleri,0.381,AMBIGUOUS,True,HALLUCINATION,,R08 metninde müşteri aktörü geçmiyor; belirsiz örnekte aktör boş olmalı.
+nemotron_e4b,R08,is_akislari,0,iade işlemleri,R08-3,is_akislari,iade işlemleri,1.0,MATCH,False,MATCH,R08-3,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R08,fonksiyonel_olmayan,0,mobil uyumluluk,R08-1,fonksiyonel_olmayan,mobil cihazlardan rahat kullanım,1.0,MATCH,False,MATCH,R08-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R09,aktorler,0,hasta,R09-2,veriler,hasta bilgileri / hasta dosyası,0.75,AMBIGUOUS,True,HALLUCINATION,,"R09'da hasta sistem aktörü değil, yalnızca hasta dosyası geçiyor."
+nemotron_e4b,R09,aktorler,1,doktor,R09-1,aktorler,doktor,1.0,MATCH,False,MATCH,R09-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R09,is_akislari,0,randevu,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.267,CHECK_HALLUCINATION,True,HALLUCINATION,,R09 metninde randevu geçmiyor (sektör adından türetilmiş).
+nemotron_e4b,R09,veriler,0,hasta bilgileri,R09-2,veriler,hasta bilgileri / hasta dosyası,0.857,MATCH,False,MATCH,R09-2,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R09,veriler,1,hasta dosyası,R09-2,veriler,hasta bilgileri / hasta dosyası,1.0,MATCH,False,DUPLICATE,R09-2,554. satırdaki hasta bilgileri (R09-2) ile eşanlamlı tekrar.
+nemotron_e4b,R09,is_kurallari,0,hasta dosyası sadece tedaviyi yapan doktor tarafından açılabilir,R09-1,aktorler,doktor,0.75,AMBIGUOUS,True,MATCH,R09-3,Tedaviyi yapan doktor erişim kuralı R09-3 ile eşleşiyor.
+nemotron_e4b,R09,is_kurallari,1,acil durum hariç,R09-3,is_kurallari,hasta dosyasını yalnızca tedaviyi yapan doktor açabilir; acil durum istisnası,0.5,AMBIGUOUS,True,VALID_EXTRA,,R09-3 kuralının acil durum istisnası parçası.
+nemotron_e4b,R09,fonksiyonel_olmayan,0,KVKK,R09-4,fonksiyonel_olmayan,KVKK uyumu,1.0,MATCH,False,MATCH,R09-4,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R09,fonksiyonel_olmayan,1,sistem sadece klinik içinden erişilebilir,R09-5,fonksiyonel_olmayan,sisteme yalnızca klinik içinden erişim,0.759,AMBIGUOUS,True,MATCH,R09-5,Klinik içi erişim R09-5 ile eşleşiyor.
+nemotron_e4b,R10,aktorler,0,nakliyeci,R10-2,aktorler,nakliyeci,1.0,MATCH,False,MATCH,R10-2,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R10,aktorler,1,görevli,R10-1,aktorler,kapı görevlisi,0.85,MATCH,False,MATCH,R10-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R10,is_akislari,0,slot alma,R10-3,is_akislari,nakliyeci önceden randevu slotu alır,0.522,AMBIGUOUS,True,MATCH,R10-3,Slot alma R10-3 ile eşleşiyor.
+nemotron_e4b,R10,is_akislari,1,sevkiyat emri çekme,R10-6,veriler,sevkiyat emirleri,0.85,WRONG_CAT,True,VALID_EXTRA,,SAP'den sevkiyat emri çekme metinde açıkça geçen iş akışı.
+nemotron_e4b,R10,veriler,0,plaka,R10-5,veriler,araç plakası,1.0,MATCH,False,MATCH,R10-5,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R10,veriler,1,sevkiyat emri,R10-6,veriler,sevkiyat emirleri,1.0,MATCH,False,MATCH,R10-6,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R10,is_kurallari,0,geç kalırsa slot iptal olsun,R10-7,is_kurallari,geç kalan nakliyecinin slotu iptal olur,0.784,MATCH,False,MATCH,R10-7,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R10,entegrasyonlar,0,SAP,R10-8,entegrasyonlar,SAP sevkiyat emri,1.0,MATCH,False,MATCH,R10-8,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R11,aktorler,0,veli,R11-1,aktorler,veli,1.0,MATCH,False,MATCH,R11-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R11,is_akislari,0,grup mesajı ile duyuru yapma,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.375,AMBIGUOUS,True,MATCH,R11-2,Duyuru yapma akışı R11-2 ile eşleşiyor.
+nemotron_e4b,R11,is_akislari,1,uygulama bildirimi gönderme,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.558,AMBIGUOUS,True,VALID_EXTRA,,R11-2'nin uygulama bildirimi kanalı parçası.
+nemotron_e4b,R11,is_akislari,2,SMS gönderme,R11-7,entegrasyonlar,SMS servisi,0.75,AMBIGUOUS,True,DUPLICATE,R11-2,Duyuru SMS gönderimi tekrarı (R11-2).
+nemotron_e4b,R11,is_akislari,3,ücret ödeme,R11-5,veriler,taksitli ücret ödemeleri,0.917,WRONG_CAT,True,VALID_EXTRA,,Metinde ücret ödeme süreci geçiyor.
+nemotron_e4b,R11,is_akislari,4,hatırlatma atma,R11-3,is_akislari,geciken taksitler için velilere hatırlatma gönderilir,0.645,AMBIGUOUS,True,MATCH,R11-3,Geciken velilere hatırlatma atma R11-3 ile eşleşiyor.
+nemotron_e4b,R11,veriler,0,duyuru,R11-2,is_akislari,veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir,0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde duyurular geçiyor.
+nemotron_e4b,R11,is_kurallari,0,ücret ödemeleri taksitli,R11-5,veriler,taksitli ücret ödemeleri,1.0,WRONG_CAT,True,VALID_EXTRA,,Metinde ücret ödemelerinin taksitli olması geçiyor.
+nemotron_e4b,R11,is_kurallari,1,kart bilgisini saklamama,R11-6,is_kurallari,kart bilgisi sistemde saklanmaz,0.87,MATCH,False,MATCH,R11-6,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R11,entegrasyonlar,0,SMS,R11-7,entegrasyonlar,SMS servisi,1.0,MATCH,False,MATCH,R11-7,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R11,fonksiyonel_olmayan,0,online ödeme,R11-4,is_akislari,online ödeme,1.0,WRONG_CAT,True,WRONG_CAT,R11-4,"Online ödeme fonksiyonel_olmayan değil, iş akışı (R11-4)."
+nemotron_e4b,R12,aktorler,0,genel müdür,R12-1,aktorler,genel müdür,1.0,MATCH,False,MATCH,R12-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R12,aktorler,1,departman müdürü,R12-2,aktorler,departman müdürü,1.0,MATCH,False,MATCH,R12-2,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R12,aktorler,2,denetçi,R12-3,aktorler,denetçi,1.0,MATCH,False,MATCH,R12-3,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R12,is_akislari,0,bütçe onayı,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.815,MATCH,False,MATCH,R12-4,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R12,veriler,0,harcama,R12-4,is_akislari,harcama onay süreci (bütçe onayı),0.75,AMBIGUOUS,True,VALID_EXTRA,,Metinde harcamalar geçiyor.
+nemotron_e4b,R12,is_kurallari,0,50 bin liranın üstündeki harcamalar genel müdüre gider,R12-5,is_kurallari,"50.000 TL üstü harcamalar genel müdür onayına gider, altı departman müdüründe kalır",0.574,AMBIGUOUS,True,MATCH,R12-5,50 bin TL üstü harcama genel müdür onayı R12-5 ile eşleşiyor.
+nemotron_e4b,R12,is_kurallari,1,50 bin liranın altındaki harcamalar departman müdüründe kalır,R12-5,is_kurallari,"50.000 TL üstü harcamalar genel müdür onayına gider, altı departman müdüründe kalır",0.615,AMBIGUOUS,True,VALID_EXTRA,,R12-5'in 50 bin TL altı departman müdürü parçası.
+nemotron_e4b,R12,fonksiyonel_olmayan,0,denetim izi,R12-6,veriler,"onay kaydı (kim, ne zaman)",1.0,MATCH,False,MATCH,R12-7,Denetim izi R12-7 ile eşleşiyor (oto-eşleşme R12-6 düzeltildi).
+nemotron_e4b,R13,aktorler,0,şef,R13-1,aktorler,vardiya şefi,1.0,MATCH,False,MATCH,R13-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R13,aktorler,1,bakım ekibi,R13-2,aktorler,bakım ekibi,1.0,MATCH,False,MATCH,R13-2,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R13,is_akislari,0,üretilen adet ve fireyi forma yazma,R13-5,veriler,üretilen adet,0.75,AMBIGUOUS,True,MATCH,R13-3,Vardiya sonu adet ve fire girişi R13-3 ile eşleşiyor.
+nemotron_e4b,R13,veriler,0,üretilen adet,R13-5,veriler,üretilen adet,1.0,MATCH,False,MATCH,R13-5,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R13,veriler,1,fire,R13-6,veriler,fire,1.0,MATCH,False,MATCH,R13-6,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R13,is_kurallari,0,üretim hattında 3 vardiya var,R13-5,veriler,üretilen adet,0.537,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'üretim hattında 3 vardiya var' açıkça geçiyor.
+nemotron_e4b,R13,entegrasyonlar,0,Siemens PLC,R13-8,entegrasyonlar,Siemens PLC,1.0,MATCH,False,MATCH,R13-8,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R13,fonksiyonel_olmayan,0,tablet kullanılabilir,R13-9,fonksiyonel_olmayan,tablet üzerinden kullanım,0.609,AMBIGUOUS,True,MATCH,R13-9,Tablet kullanımı R13-9 (belirsiz) ile eşleşiyor.
+nemotron_e4b,R14,aktorler,0,aday,R14-1,aktorler,aday,1.0,MATCH,False,MATCH,R14-1,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R14,aktorler,1,müşteri,R14-4,is_akislari,mülakat tarihleri planlanır,0.353,AMBIGUOUS,True,HALLUCINATION,,R14 metninde müşteri aktörü yok.
+nemotron_e4b,R14,is_akislari,0,CV gönderme,R14-5,veriler,aday havuzu / CV,0.75,AMBIGUOUS,True,MATCH,R14-3,CV gönderme R14-3 ile eşleşiyor.
+nemotron_e4b,R14,is_akislari,1,mülakat tarihi ayarlama,R14-4,is_akislari,mülakat tarihleri planlanır,0.72,AMBIGUOUS,True,MATCH,R14-4,Mülakat tarihi ayarlama R14-4 ile eşleşiyor.
+nemotron_e4b,R14,is_akislari,2,ilan açma,R14-4,is_akislari,mülakat tarihleri planlanır,0.48,AMBIGUOUS,True,VALID_EXTRA,,Metinde 'LinkedIn'den ilan açıp' akışı geçiyor.
+nemotron_e4b,R14,is_akislari,3,başvuru alma,R14-3,is_akislari,aday CV ile başvurur,0.583,AMBIGUOUS,True,DUPLICATE,R14-3,597. satırdaki CV başvurusunun (R14-3) tekrarı.
+nemotron_e4b,R14,veriler,0,CV,R14-5,veriler,aday havuzu / CV,1.0,MATCH,False,MATCH,R14-5,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R14,veriler,1,aday verisi,R14-1,aktorler,aday,0.75,AMBIGUOUS,True,DUPLICATE,R14-5,601. satırdaki CV/aday verisinin (R14-5) tekrarı.
+nemotron_e4b,R14,is_kurallari,0,aday verisi bir yıl sonra silinsin,R14-6,is_kurallari,aday verisi bir yıl sonra silinir,0.955,MATCH,False,MATCH,R14-6,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R14,entegrasyonlar,0,LinkedIn,R14-7,entegrasyonlar,LinkedIn ilan ve başvuru,1.0,MATCH,False,MATCH,R14-7,Otomatik yuksek benzerlik eslesmesi
+nemotron_e4b,R15,aktorler,0,müşteri,R15-1,is_akislari,raporlama,0.125,CHECK_HALLUCINATION,True,HALLUCINATION,,Negatif vaka (R15): metinde müşteri aktörü yok.
+nemotron_e4b,R15,aktorler,1,ortak,R15-1,is_akislari,raporlama,0.429,AMBIGUOUS,True,HALLUCINATION,,Negatif vaka (R15): 'ortağımla konuşmam lazım' sistem aktörü değil.
+nemotron_e4b,R15,is_akislari,0,konuşma,R15-1,is_akislari,raporlama,0.375,AMBIGUOUS,True,HALLUCINATION,,Negatif vaka (R15): 'konuşma' sistem iş akışı değil.
+nemotron_e4b,R15,veriler,0,raporlar,R15-1,is_akislari,raporlama,0.824,WRONG_CAT,True,WRONG_CAT,R15-1,Raporlama altın şemada iş akışı (R15-1).
+nemotron_e4b,R15,fonksiyonel_olmayan,0,süre,R15-1,is_akislari,raporlama,0.154,CHECK_HALLUCINATION,True,HALLUCINATION,,Negatif vaka (R15): teslim süresi sorusu gereksinim değil.

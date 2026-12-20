@@ -1,0 +1,91 @@
+{
+  "id": "H02",
+  "sektor": "halı yıkama ve kuru temizleme fabrikası",
+  "notlar": "Mühürlü değerlendirme seti. Dağınık konuşma Türkçesi, sahada kesilen internet (offline), kural düzeltme (12 m² -> 10 m²), barkod etiketi, mobil yazıcı ve eski araç tuzağı (kâğıt makbuz, WhatsApp konum) içerir.",
+  "turlar": [
+    {"no": 1, "rol": "bot", "metin": "Merhaba, işletmenizdeki işleyişi ve şu an karşılaştığınız aksaklıkları anlatır mısınız?"},
+    {"no": 2, "rol": "musteri", "metin": "Selam kardeşim, bizim halı yıkama bi de kuru temizleme tesisimiz var, 4 tane servis aracımız geziyo. Şimdi kapıda kâğıt makbuz kesiyoz, müşteri konumunu WhatsApp'tan atıyo, fabrikada hangi halı kimin bazen karışıyo."},
+    {"no": 3, "rol": "bot", "metin": "Bu yeni sistemi kimler kullanacak?"},
+    {"no": 4, "rol": "musteri", "metin": "Çağrı merkezinde 2 telefoncu kız var, sahada 4 servis şoförü, fabrikada yıkama ve kalite kontrol ekibi, bi de patron olarak ben kullanacam."},
+    {"no": 5, "rol": "bot", "metin": "Müşteri arayıp sipariş verdiğinde teslimata kadar süreç nasıl ilerliyor?"},
+    {"no": 6, "rol": "musteri", "metin": "Telefoncu siparişi açıp bölgeye göre şoföre atıyo. Şoför kapıya gidip halıları alırken suya dayanıklı barkod etiketi yapıştırıyo, telefonla okutup kaydediyo. Fabrikada metrekare ölçülüp yıkanıyo, kuruyunca kaliteci onaylıyo, sonra tekrar şoför teslim edip parasını alıyo."},
+    {"no": 7, "rol": "bot", "metin": "Sipariş ve halılarla ilgili hangi bilgileri tutmamız gerekiyor?"},
+    {"no": 8, "rol": "musteri", "metin": "Müşteri adı, telefonu, açık adresi, halının cinsi (makine mi yün mü ipek mi), metrekaresi, adet sayısı, toplam tutar bi de halıda yırtık ya da çıkmayan leke varsa alırken çekilen fotoğrafı."},
+    {"no": 9, "rol": "bot", "metin": "Fiyatlandırma, minimum tutar veya leke gibi konularda belirlediğiniz kurallar var mı?"},
+    {"no": 10, "rol": "musteri", "metin": "Halı cinsine göre metrekare fiyatı değişiyo. Minimum 12 metrekare altı sipariş almıyoz çünkü servis masrafı kurtarmıyo. Bi de ipek ve el dokuma halılarda müşteri onayı olmadan yıkamaya sokulmaz."},
+    {"no": 11, "rol": "bot", "metin": "Müşteri bilgilendirme, yazıcı veya muhasebe gibi dış sistem bağlantılarınız var mı?"},
+    {"no": 12, "rol": "musteri", "metin": "Şoförlerin arabasında taşınabilir Bluetooth fiş yazıcısı var, kapıda makbuz bassın. Halılar hazır olunca ve teslimata çıkınca müşteriye otomatik SMS gitsin. Aylık faturalar da Mikro muhasebe programına aktarılsın."},
+    {"no": 13, "rol": "bot", "metin": "Minimum metrekare veya sahadaki çalışma koşullarıyla ilgili eklemek ya da düzeltmek istediğiniz bir nokta var mı?"},
+    {"no": 14, "rol": "musteri", "metin": "Dur bi dakka ya az önce 12 metrekare altı almıyoz dedim de ortakla yeni karar aldık: 10 metrekare altı da alalım ama 10 metrekare üzerinden ücret kesilsin. Bi de şoförler bodrum katta apartman girişinde internet çekmeyince kayıt giremiyo, internet yokken de çalışsın sonra atsın merkeze."},
+    {"no": 15, "rol": "bot", "metin": "Yetkilendirme veya yoğun dönem kullanımı hakkında başka beklentiniz var mı?"},
+    {"no": 16, "rol": "musteri", "metin": "Bayram öncesi günde 300 sipariş geliyo, sistem çökmesin. Şoförler sadece kendi rotalarındaki müşterileri görsün, fiyat listesini ve iskontoyu sadece patron değiştirebilsin. Bu arada siz bu işi ne kadar sürede teslim edersiniz bi de çok tutar mı?"}
+  ],
+  "kontrol_listesi": {
+    "aktorler": ["çağrı merkezi personeli", "servis şoförü", "yıkama ekibi", "kalite kontrol ekibi", "patron"],
+    "is_akislari": [
+      "çağrı merkezinin sipariş açıp bölgeye göre servis şoförüne ataması",
+      "şoförün kapıda halıya suya dayanıklı barkod etiketi yapıştırıp telefonla okutması ve hasar/leke fotoğrafı çekmesi",
+      "fabrikada metrekare ölçümü, yıkama ve kalite kontrol onayı",
+      "halılar hazır olunca ve teslimata çıkınca müşteriye otomatik SMS gönderilmesi",
+      "şoförün teslimat yapıp tahsilat alması ve araçtaki Bluetooth yazıcıdan fiş basması",
+      "faturaların Mikro muhasebeye aktarılması"
+    ],
+    "veriler": [
+      "müşteri adı, telefon, açık adres",
+      "halı barkodu, cinsi (makine/yün/ipek), metrekare, adet, toplam tutar",
+      "teslim alım öncesi yırtık/leke fotoğrafları",
+      "halı cinsine göre metrekare fiyat listesi"
+    ],
+    "is_kurallari": [
+      "10 metrekare altındaki siparişler kabul edilir ancak en az 10 metrekare üzerinden ücretlendirilir",
+      "ipek ve el dokuma halılar müşteri onayı olmadan yıkamaya sokulmaz",
+      "şoförler yalnızca kendi rotalarındaki müşterileri görebilir",
+      "fiyat listesini ve iskontoyu yalnızca patron değiştirebilir"
+    ],
+    "entegrasyonlar": [
+      "Bluetooth taşınabilir fiş yazıcısı",
+      "SMS servisi",
+      "Mikro muhasebe"
+    ],
+    "fonksiyonel_olmayan": [
+      "şoför mobil uygulamasının internet çekmeyen yerlerde çevrimdışı çalışıp bağlantı gelince senkronize olması",
+      "bayram öncesi günde 300 siparişlik yoğunlukta kesintisiz çalışma"
+    ]
+  },
+  "acik_gereksinimler": [
+    {"id": "H02-A01", "kategori": "aktorler", "metin": "Çağrı merkezi personeli", "kanit_tur": [4, 6]},
+    {"id": "H02-A02", "kategori": "aktorler", "metin": "Servis şoförü", "kanit_tur": [4, 6, 14]},
+    {"id": "H02-A03", "kategori": "aktorler", "metin": "Yıkama ekibi", "kanit_tur": [4, 6]},
+    {"id": "H02-A04", "kategori": "aktorler", "metin": "Kalite kontrol ekibi", "kanit_tur": [4, 6]},
+    {"id": "H02-A05", "kategori": "aktorler", "metin": "Patron", "kanit_tur": [4, 16]},
+    {"id": "H02-A06", "kategori": "is_akislari", "metin": "Çağrı merkezi siparişi açar ve bölgeye göre şoföre atar", "kanit_tur": [6]},
+    {"id": "H02-A07", "kategori": "is_akislari", "metin": "Şoför kapıda halıya suya dayanıklı barkod yapıştırıp telefonla okutur ve kaydeder", "kanit_tur": [6]},
+    {"id": "H02-A08", "kategori": "is_akislari", "metin": "Fabrikada metrekare ölçülür, yıkanır ve kalite kontrol ekibi onaylar", "kanit_tur": [6]},
+    {"id": "H02-A09", "kategori": "is_akislari", "metin": "Şoför onaylanan halıları teslim eder ve ödemeyi tahsil eder", "kanit_tur": [6]},
+    {"id": "H02-A10", "kategori": "is_akislari", "metin": "Halılar hazır olunca ve teslimata çıkınca müşteriye otomatik SMS gönderilir", "kanit_tur": [12]},
+    {"id": "H02-A11", "kategori": "veriler", "metin": "Müşteri adı, telefon, açık adres, halı cinsi (makine/yün/ipek), metrekare, adet ve toplam tutar", "kanit_tur": [8]},
+    {"id": "H02-A12", "kategori": "veriler", "metin": "Halıda mevcut yırtık veya çıkmayan leke için teslim alırken çekilen fotoğraf", "kanit_tur": [8]},
+    {"id": "H02-A13", "kategori": "is_kurallari", "metin": "Halı cinsine göre farklı metrekare fiyatı uygulanır", "kanit_tur": [10]},
+    {"id": "H02-A14", "kategori": "is_kurallari", "metin": "10 m² altı siparişler alınır ancak 10 m² üzerinden ücretlendirilir (eski 12 m² kuralı iptal)", "kanit_tur": [10, 14]},
+    {"id": "H02-A15", "kategori": "is_kurallari", "metin": "İpek ve el dokuma halılar müşteri onayı olmadan yıkamaya sokulmaz", "kanit_tur": [10]},
+    {"id": "H02-A16", "kategori": "is_kurallari", "metin": "Şoförler sadece kendi rotalarındaki müşterileri görür; fiyat ve iskontoyu sadece patron değiştirebilir", "kanit_tur": [16]},
+    {"id": "H02-A17", "kategori": "entegrasyonlar", "metin": "Araç içi taşınabilir Bluetooth fiş yazıcısı", "kanit_tur": [12]},
+    {"id": "H02-A18", "kategori": "entegrasyonlar", "metin": "SMS servisi", "kanit_tur": [12]},
+    {"id": "H02-A19", "kategori": "entegrasyonlar", "metin": "Mikro muhasebe aktarımı", "kanit_tur": [12]},
+    {"id": "H02-A20", "kategori": "fonksiyonel_olmayan", "metin": "Şoför uygulaması internet çekmeyen yerlerde çevrimdışı çalışıp sonra merkeze senkronize olmalıdır", "kanit_tur": [14]},
+    {"id": "H02-A21", "kategori": "fonksiyonel_olmayan", "metin": "Bayram öncesi günde 300 siparişlik yoğunlukta kesintisiz çalışma", "kanit_tur": [16]}
+  ],
+  "gizli_gereksinimler": [
+    {"id": "H02-G01", "kategori": "fonksiyonel_olmayan", "metin": "KVKK uyumu: müşteri ad, telefon ve açık ev adresi kişisel veridir; şifreli saklama ve yetkisiz erişim kısıtı gerekir", "gerekce": "Tur 8 ve 16'da müşteri telefon ve ev adresleri toplanıyor, şoför erişimi kısıtlanıyor; KVKK söylenmedi.", "ilgili_tur": [8, 16]},
+    {"id": "H02-G02", "kategori": "fonksiyonel_olmayan", "metin": "Çevrimdışı veri çakışma çözümü ve barkod benzersizlik kontrolü", "gerekce": "Tur 6 ve 14'te 4 şoför çevrimdışı barkod/sipariş kaydedip sonra senkronize ediyor; mükerrer barkod veya çakışma önlenmeli.", "ilgili_tur": [6, 14]},
+    {"id": "H02-G03", "kategori": "fonksiyonel_olmayan", "metin": "Denetim kaydı (audit log): fiyat/iskonto değişikliği, ipek halı müşteri onayı ve tahsilat değişikliklerinin loglanması", "gerekce": "Tur 10 ve 16'da iskontoyu sadece patron yapıyor ve ipek halı onayı zorunlu; anlaşmazlıklarda izlenebilirlik gerekir.", "ilgili_tur": [10, 16]},
+    {"id": "H02-G04", "kategori": "is_kurallari", "metin": "Fiyat listesi sürümleme: patron fiyat güncellediğinde önceden alınmış açık siparişlerin fiyatı etkilenmemelidir", "gerekce": "Tur 10 ve 16'da patron metrekare fiyat listesini güncelleyebiliyor; devam eden siparişlerin tutarı korunmalıdır.", "ilgili_tur": [10, 16]},
+    {"id": "H02-G05", "kategori": "fonksiyonel_olmayan", "metin": "Düzenli yedekleme ve hasar kanıt fotoğraflarının güvenli saklanması", "gerekce": "Tur 8'de yırtık/leke fotoğrafları ve Tur 12'de Mikro'ya giden fatura kayıtları veri kaybına karşı yedeklenmelidir.", "ilgili_tur": [8, 12]},
+    {"id": "H02-G06", "kategori": "aktorler", "metin": "Rol bazlı yetkilendirme (RBAC): çağrı merkezi, şoför, yıkama, kalite kontrol ve patron yetki ayrımı", "gerekce": "Tur 4 ve 16'da 5 farklı operasyonel rol ve rota/fiyat kısıtları bulunuyor.", "ilgili_tur": [4, 16]}
+  ],
+  "tuzaklar": {
+    "eski_gecersiz": ["12 metrekare", "12 m²", "12 m2"],
+    "eski_manuel_araclar": ["kâğıt makbuz", "WhatsApp"],
+    "meta_daginik_turlar": [16]
+  }
+}

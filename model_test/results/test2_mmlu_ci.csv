@@ -1,0 +1,6 @@
+﻿model,n,dogru,dogruluk,wilson_95_alt,wilson_95_ust,yari_genislik_puan
+gemma4_12b,500,325,0.65,0.6072,0.6905,4.17
+qwen35_9b,500,300,0.6,0.5565,0.642,4.28
+gemma4_e4b,500,287,0.574,0.5303,0.6166,4.32
+nemotron_e4b,500,276,0.552,0.5082,0.595,4.34
+qwen35_9b_think,100,69,0.69,0.5937,0.7722,8.92

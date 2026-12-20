@@ -1,0 +1,5 @@
+﻿model,schema_json_oran,free_strict_json_oran,free_valid_json_oran,toplam_tahmin,dogru_eslesme,eslesen_kesin_altin,toplam_kesin_altin,eslesen_belirsiz_altin,yanlis_kategori,uydurma,gecerli_ekstra,tekrar_duplicate,precision,recall_kesin,recall_tum,f1,schema_sure_s,free_sure_s
+gemma4_12b,1.0,0.0,1.0,172,141,88,89,14,8,11,39,12,0.8198,0.9888,0.9808,0.8964,344.7,305.7
+gemma4_e4b,1.0,0.2,1.0,139,115,79,89,13,6,13,23,5,0.8273,0.8876,0.8846,0.8564,129.8,100.5
+nemotron_e4b,1.0,1.0,1.0,132,109,80,89,8,5,12,21,6,0.8258,0.8989,0.8462,0.8608,52.5,52.4
+qwen35_9b,1.0,1.0,1.0,165,129,84,89,8,11,13,37,12,0.7818,0.9438,0.8846,0.8552,155.0,126.9

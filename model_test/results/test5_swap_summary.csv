@@ -1,0 +1,7 @@
+﻿run_label,scenario_id,adim,model,total_wall_s,load_s,warm_wall_s,prompt_tokens,prompt_tps,eval_tokens,gen_tps,n_stories,n_hidden,strict_template_rate,duzeltme_temiz,duzeltme_eski_kaldi,ram_used_gb,ram_avail_gb,vram_used_gb,ps_gpu_pct
+run1,M01,chat_15tur_gemma4,gemma4_e4b,53.95,7.98,3.06,,,,,,,,,,11.83,3.91,5.25,100.0
+run1,M01,plan_b_gemma4_0swap,gemma4_e4b,28.89,0.03,28.86,2174,2260.7,1321,51.3,8,6,1.0,True,False,11.57,4.17,5.03,100.0
+run1,M01,hibrit_nemotron_real_swap,nemotron_e4b,30.17,12.93,17.24,2174,1655.4,1229,88.6,8,6,1.0,True,False,12.18,3.56,7.18,100.0
+run1,M02,chat_15tur_gemma4,gemma4_e4b,55.28,8.84,3.08,,,,,,,,,,11.58,4.16,5.07,100.0
+run1,M02,plan_b_gemma4_0swap,gemma4_e4b,24.6,0.0,24.6,2222,3044.9,1304,59.8,8,6,1.0,True,False,11.28,4.46,5.07,100.0
+run1,M02,hibrit_nemotron_real_swap,nemotron_e4b,29.32,11.99,17.33,2222,1831.8,1232,87.6,8,6,1.0,True,False,11.89,3.85,7.2,100.0

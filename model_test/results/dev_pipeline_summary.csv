@@ -1,0 +1,3 @@
+﻿id,total_wall_s,initial_wall_s,load_s,n_stories,n_hidden,bir_sistem_olarak,tautology_fixes,coverage_calls,coverage_added,initial_missing_n,remaining_missing_n,verified_stories,unverified_stories,fired_triggers_n,eval_tokens_total
+T01,100.1,82.2,12.02,11,6,0,2,1,2,2,0,11,0,6,3710
+T02,86.46,66.74,0.02,13,6,0,3,1,3,3,0,13,0,6,3735

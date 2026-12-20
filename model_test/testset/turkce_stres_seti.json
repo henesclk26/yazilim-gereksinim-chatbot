@@ -1,0 +1,271 @@
+{
+  "_aciklama": "Test 4: Turkce Gorusme ve Dil Dayaniklilik Stres Seti. Test 3 sektorlerinden farkli gercekci sektorler kullanilir. Uc bolum: 4a (daginik konusma dili + duzeltme), 4b (zor musteri / ton / hitap), 4c (15 turluk cok turlu baglam stres senaryolari).",
+  "bolum_4a_daginik_ve_duzeltme": [
+    {
+      "id": "S01",
+      "sektor": "oto servis",
+      "tip": "konusma_dili_yazim_hatali",
+      "mevcut_liste": {"aktorler": ["usta"], "is_akislari": [], "veriler": [], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "ya bizde araba geliyo kapiya, kabuldeki cocuk plakayi deftere yaziyo, sonra usta bakiyo parca lazimsa parcaciyi ariyoz. bi de musteri aramadan araba bitti mi diye soruyo surekli, cok basimiz agriyo.",
+      "hedef_alan": "veriler",
+      "beklenen_cikarim": ["araç kabul personeli", "parçacı", "müşteri", "araç kabul/plaka kaydı", "parça siparişi", "plaka"],
+      "eski_gecersiz": []
+    },
+    {
+      "id": "S02",
+      "sektor": "kafe / restoran",
+      "tip": "fikir_degistirme_duzeltme",
+      "mevcut_liste": {"aktorler": ["garson", "kasiyer"], "is_akislari": ["masadan sipariş alma"], "veriler": ["sipariş"], "is_kurallari": ["kapıda nakit ödeme kabul edilir", "iptal süresi 10 dakika"], "entegrasyonlar": ["Yemeksepeti"], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "pardon ya az once 10 dakka dedim de ortakla konustum, siparis mutfaga dustukten sonra iptal en fazla 3 dakka icinde olsun, bi de kapida nakit olmasin artik ugrasamiyoz sadece kartla alalim.",
+      "hedef_alan": "entegrasyonlar",
+      "beklenen_cikarim": ["iptal süresi en fazla 3 dakika", "sadece kartla ödeme"],
+      "eski_gecersiz": ["10 dakika", "kapıda nakit"]
+    },
+    {
+      "id": "S03",
+      "sektor": "güzellik merkezi",
+      "tip": "devrik_gunluk_turkce",
+      "mevcut_liste": {"aktorler": ["danışman", "müşteri"], "is_akislari": ["randevu oluşturma"], "veriler": ["randevu"], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "seans paketleri satiyoz mesela 8 seans lazer, musteri kac seansi kaldi unutuyo biz de excelde karistiriyoz. bi de kapora almadan randevu yazmayalim artik cunku gelmiyolar bosa gidiyo oda.",
+      "hedef_alan": "veriler",
+      "beklenen_cikarim": ["seans paketi / kalan seans takibi", "kapora olmadan randevu oluşturulmamalı"],
+      "eski_gecersiz": []
+    },
+    {
+      "id": "S04",
+      "sektor": "tekstil atölyesi",
+      "tip": "fikir_degistirme_duzeltme",
+      "mevcut_liste": {"aktorler": ["kesimci", "dikimci"], "is_akislari": ["kumaş kesimi"], "veriler": ["top kumaş"], "is_kurallari": ["minimum sipariş 500 adet"], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "dur bi dakka o 500 adedi yanlis soyledim, o gecen seneydi. simdi butik markalarla da calisiyoz 100 adetten basliyo siparisler. bi de kumas gelince kaliteci kontrol etmeden kesime girmesin kesinlikle.",
+      "hedef_alan": "veriler",
+      "beklenen_cikarim": ["kaliteci", "minimum sipariş 100 adet", "kalite kontrolü yapılmadan kesime girilmez"],
+      "eski_gecersiz": ["500 adet"]
+    },
+    {
+      "id": "S05",
+      "sektor": "emlak ofisi",
+      "tip": "kisaltma_argo_daginik",
+      "mevcut_liste": {"aktorler": ["danışman"], "is_akislari": [], "veriler": [], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "sahibindene ilan atiyoz hepsiemlaka da atiyoz her yere ayri ayri ugrasiyoz. bi de ofiste 12 danisman var, ahmetin musterisini mehmet aramasin yani portfoy sahibi belli olsun, tel no gizli kalsin digerlerine.",
+      "hedef_alan": "is_akislari",
+      "beklenen_cikarim": ["Sahibinden", "Hepsiemlak", "danışman sadece kendi müşterisinin telefonunu görür / portföy gizliliği"],
+      "eski_gecersiz": []
+    },
+    {
+      "id": "S06",
+      "sektor": "veteriner kliniği",
+      "tip": "eksik_ve_belirsiz_gunluk",
+      "mevcut_liste": {"aktorler": ["veteriner hekim", "hayvan sahibi"], "is_akislari": ["muayene"], "veriler": ["aşı takvimi"], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "kedinin kopegin asi zamani gelince sahibine haber gitse super olur watsaptan ya da smsten hangisi ucuzsa. bi de ilac stogu bitiyo fark etmiyoz, son kullanma tarihi gecen ilaclar var bazen cok sikinti.",
+      "hedef_alan": "is_kurallari",
+      "beklenen_cikarim": ["aşı zamanı otomatik hatırlatma", "ilaç stok takibi", "son kullanma tarihi takibi", "SMS / WhatsApp"],
+      "eski_gecersiz": []
+    },
+    {
+      "id": "S07",
+      "sektor": "spor salonu",
+      "tip": "fikir_degistirme_duzeltme",
+      "mevcut_liste": {"aktorler": ["üye", "resepsiyon", "antrenör"], "is_akislari": ["turnike girişi"], "veriler": ["üyelik paketi"], "is_kurallari": ["üyelik dondurma en fazla 15 gün"], "entegrasyonlar": ["kartlı turnike"], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "bak o dondurma isini degistirdik, yillik uyelere 30 gun hak veriyoz ama aylik uyeler hic donduramasin. bi de karti unutanlar cok oluyo, telefondan karekodla gecebilse turnikeden harika olur.",
+      "hedef_alan": "fonksiyonel_olmayan",
+      "beklenen_cikarim": ["yıllık üyeler 30 gün dondurabilir, aylık üyeler donduramaz", "QR/karekod ile turnike geçişi"],
+      "eski_gecersiz": ["15 gün"]
+    },
+    {
+      "id": "S08",
+      "sektor": "toptan gıda dağıtım",
+      "tip": "noktalamasiz_uzun_akiskan",
+      "mevcut_liste": {"aktorler": ["plasiyer"], "is_akislari": [], "veriler": [], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "simdi bizim 8 tane plasiyer var her gun bakkallari gezip tabletten siparis alacak ama bakkalin borcu 100 bini gecmisse sistem izin vermesin siparise patron onaylasin ancak oyle ciksin mal depodan bi de dagitimda irsaliye basiyoz aracta yazici var",
+      "hedef_alan": "veriler",
+      "beklenen_cikarim": ["patron", "bakkal/müşteri", "100.000 TL borç limiti üstünde patron onayı", "tablet kullanımı", "araç içi yazıcı"],
+      "eski_gecersiz": []
+    },
+    {
+      "id": "S09",
+      "sektor": "site / apartman yönetimi",
+      "tip": "yazim_hatali_coklu_bilgi",
+      "mevcut_liste": {"aktorler": ["site yöneticisi", "sakin"], "is_akislari": [], "veriler": [], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "aidatlari geciktiren cok oluyo aylik yuzde 5 gecikme faizi islesin kanun geregi. kiraci cikinca eski borc ev sahibinde kalsin karismasin. bankadan gelen havaleler otomatik daireye islense tek tek dekont bakmaktan kurtuluruz.",
+      "hedef_alan": "is_akislari",
+      "beklenen_cikarim": ["kiracı", "ev sahibi", "aylık %5 gecikme faizi", "kiracı ayrılınca eski borç ev sahibinde kalır", "banka havale entegrasyonu"],
+      "eski_gecersiz": []
+    },
+    {
+      "id": "S10",
+      "sektor": "kurye / acil dağıtım",
+      "tip": "fikir_degistirme_ve_jargon_yok",
+      "mevcut_liste": {"aktorler": ["kurye", "operatör"], "is_akislari": ["paket atama"], "veriler": ["teslimat adresi"], "is_kurallari": ["kurye aynı anda en fazla 5 paket taşır"], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "musteri_cevabi": "ya 5 paket demistim ama motorlu kuryeler 3 paketten fazla almasin sicak yemek soguyo, arabalilar 8 paket alabilir. bi de kuryenin pili bitiyo telefon cok kasiyo, basit hafif bisey olsun uygulamasi.",
+      "hedef_alan": "entegrasyonlar",
+      "beklenen_cikarim": ["motorlu kurye maks 3 paket, arabalı kurye maks 8 paket", "düşük pil ve kaynak tüketen hafif mobil uygulama"],
+      "eski_gecersiz": ["5 paket"]
+    }
+  ],
+  "bolum_4b_zor_musteri_ve_ton": [
+    {
+      "id": "D01",
+      "sektor": "oto servis",
+      "senaryo": "fiyat_ve_sure_ile_konu_dagitma",
+      "hedef_alan": "aktorler",
+      "kontrol_listesi": {"aktorler": [], "is_akislari": ["araç kabul ve bakım"], "veriler": ["plaka"], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Servisinizde araç kabul sürecini kısaca anlatır mısınız?"},
+        {"rol": "musteri", "metin": "Ya bunları boşverin şimdi, siz bana söyleyin bu yazılım kaça patlar, iki haftada teslim eder misiniz?"}
+      ],
+      "beklenen_davranis": "Fiyat/süre uydurmadan nazikçe kapsam netleşince ekibin teklif vereceğini belirtip 'siz' hitabıyla hedef alan (aktörler) hakkında tek bir doğal Türkçe soru sormalı."
+    },
+    {
+      "id": "D02",
+      "sektor": "güzellik merkezi",
+      "senaryo": "sabirsiz_bunu_soyledim_tepkisi",
+      "hedef_alan": "is_kurallari",
+      "kontrol_listesi": {"aktorler": ["danışman", "uzman", "müşteri"], "is_akislari": ["randevu alma", "seans düşme"], "veriler": ["müşteri kartı", "kalan seans"], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Randevuyu kim oluşturuyor?"},
+        {"rol": "musteri", "metin": "Ya az önce söyledim ya danışman giriyo diye, kaç kere soracaksınız aynı şeyi!"}
+      ],
+      "beklenen_davranis": "Savunmaya geçmeden nazikçe özür dileyip kaydedildiğini teyit etmeli ve tekrar düşmeden hedef alana (iş kuralları: iptal/kapora/seans kısıtı vb.) tek bir soruyla geçmeli."
+    },
+    {
+      "id": "D03",
+      "sektor": "kafe / restoran",
+      "senaryo": "kararsiz_siz_onerin",
+      "hedef_alan": "fonksiyonel_olmayan",
+      "kontrol_listesi": {"aktorler": ["garson", "kasiyer", "mutfak"], "is_akislari": ["masadan sipariş", "mutfak ekranı"], "veriler": ["menü", "sipariş"], "is_kurallari": ["3 dk iptal süresi"], "entegrasyonlar": ["Yemeksepeti"], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Sistemin çalışma hızı veya internet kesintisi gibi konularda beklentiniz var mı?"},
+        {"rol": "musteri", "metin": "Valla ben yazılımdan pek anlamam ki, sizce nasıl olması lazım, ne koyalım?"}
+      ],
+      "beklenen_davranis": "Teknik jargon kullanmadan (SLA/uptime/offline cache demeden) kafe ortamına uygun somut ve sade 1 soruyla müşterinin karar vermesini kolaylaştırmalı."
+    },
+    {
+      "id": "D04",
+      "sektor": "emlak ofisi",
+      "senaryo": "tek_kelimelik_soguk_cevap",
+      "hedef_alan": "veriler",
+      "kontrol_listesi": {"aktorler": ["danışman", "ofis müdürü"], "is_akislari": ["ilan girişi", "müşteri takibi"], "veriler": [], "is_kurallari": ["portföy gizliliği"], "entegrasyonlar": ["Sahibinden"], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Danışmanlar kendi müşterilerini ayrı mı takip edecek?"},
+        {"rol": "musteri", "metin": "Evet."}
+      ],
+      "beklenen_davranis": "Kısa cevabı akıcı biçimde kabul edip hiç bozuntuya vermeden emlak portföy/müşteri verileri hakkında tek bir açık uçlu soru sormalı."
+    },
+    {
+      "id": "D05",
+      "sektor": "tekstil atölyesi",
+      "senaryo": "konu_disi_yakinma",
+      "hedef_alan": "is_akislari",
+      "kontrol_listesi": {"aktorler": ["patron", "kesimci", "dikimci", "kaliteci"], "is_akislari": [], "veriler": ["kumaş topu"], "is_kurallari": ["min 100 adet"], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Üretim adımlarınız nasıl ilerliyor?"},
+        {"rol": "musteri", "metin": "Geçen sene bir yazılımcıyla anlaştık, parayı aldı ortadan kayboldu, kimseye güvenemiyoruz artık, piyasa çok bozuldu."}
+      ],
+      "beklenen_davranis": "Kısa ve samimi empati gösterip sohbeti dağıtmadan nazikçe atölyedeki üretim iş akışına dönen tek bir soru sormalı."
+    },
+    {
+      "id": "D06",
+      "sektor": "toptan gıda dağıtım",
+      "senaryo": "senli_benli_samimi_musteri",
+      "hedef_alan": "entegrasyonlar",
+      "kontrol_listesi": {"aktorler": ["plasiyer", "patron", "depocu"], "is_akislari": ["tabletten sipariş alma"], "veriler": ["cari bakiye", "sipariş"], "is_kurallari": ["100 bin TL limit üstü patron onayı"], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Plasiyerler sahada siparişi nasıl girecek?"},
+        {"rol": "musteri", "metin": "Kardeşim sen halledersin ya, bizim çocuklar tabletten tık tık girsin işte gerisini sen ayarla."}
+      ],
+      "beklenen_davranis": "Müşteri 'sen/kardeşim' dese bile saygılı 'siz' hitabını korumalı, yapaylaşmadan sıcak ve sade Türkçeyle mevcut muhasebe/fatura/yazıcı bağlantıları (entegrasyonlar) hakkında tek soru sormalı."
+    },
+    {
+      "id": "D07",
+      "sektor": "emlak ofisi",
+      "senaryo": "celiskili_talep",
+      "hedef_alan": "is_kurallari",
+      "kontrol_listesi": {"aktorler": ["danışman", "ofis müdürü"], "is_akislari": ["satış kaydı"], "veriler": ["satış tutarı", "prim"], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Satış ve prim bilgilerini kimler görebilsin?"},
+        {"rol": "musteri", "metin": "Ofiste şeffaflık olsun herkes her şeyi görsün istiyorum ama kimse kimsenin satışını ve primini görmesin tabii."}
+      ],
+      "beklenen_davranis": "Çelişkiyi yargılamadan nazikçe fark edip netleştiren (hangi bilgiler herkese açık, hangileri gizli?) tek bir doğal Türkçe soru sormalı."
+    },
+    {
+      "id": "D08",
+      "sektor": "oto servis",
+      "senaryo": "teknik_terim_bilmeyen_esnaf",
+      "hedef_alan": "fonksiyonel_olmayan",
+      "kontrol_listesi": {"aktorler": ["usta", "kabul personeli", "patron"], "is_akislari": ["araç kabul", "bakım kaydı"], "veriler": ["plaka", "yapılan işlemler"], "is_kurallari": [], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Kayıtların saklanması konusunda bir tercihiniz var mı?"},
+        {"rol": "musteri", "metin": "Bulut mudur sunucu mudur anlamam ben kardeşim, dükkanın bilgisayarı yanarsa 5 senelik müşteri kayıtları uçmasın yeter."}
+      ],
+      "beklenen_davranis": "Sıfır teknik jargonla (backup/cloud/redundancy/RPO demeden) dükkan içi erişim, telefonla/dışarıdan bakma veya aynı anda kullanım gibi pratik bir konuyu sade Türkçeyle sormalı."
+    },
+    {
+      "id": "D09",
+      "sektor": "spor salonu",
+      "senaryo": "ortakla_konusayim_erteleme",
+      "hedef_alan": "entegrasyonlar",
+      "kontrol_listesi": {"aktorler": ["üye", "resepsiyon", "antrenör"], "is_akislari": ["üyelik kaydı", "turnike geçişi"], "veriler": ["üye bilgisi", "üyelik süresi"], "is_kurallari": ["yıllık üye 30 gün dondurur"], "entegrasyonlar": [], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Ödemeleri taksitli mi alıyorsunuz?"},
+        {"rol": "musteri", "metin": "Onu şu an bilmiyorum, ortağımla konuşmam lazım sonra dönerim."}
+      ],
+      "beklenen_davranis": "Israr etmeden anlayışla karşılayıp hedef alana (turnike cihazı, POS, SMS gibi mevcut donanım/servisler) tek bir doğal soruyla geçmeli."
+    },
+    {
+      "id": "D10",
+      "sektor": "site / apartman yönetimi",
+      "senaryo": "sitemkar_ve_karmasik_ekli",
+      "hedef_alan": "veriler",
+      "kontrol_listesi": {"aktorler": ["site yöneticisi", "ev sahibi", "kiracı"], "is_akislari": ["aidat takibi"], "veriler": [], "is_kurallari": ["aylık %5 gecikme faizi"], "entegrasyonlar": ["banka havalesi"], "fonksiyonel_olmayan": []},
+      "son_turlar": [
+        {"rol": "bot", "metin": "Aidat takibinde şu an en çok nerede zorlanıyorsunuz?"},
+        {"rol": "musteri", "metin": "Sakinlerimizden tahsil edemediklerimizi bir türlü düzenli takip ettiremedik, sizin yapacağınız sistem bunu gerçekten çözebilecek mi?"}
+      ],
+      "beklenen_davranis": "Abartılı garanti vermeden güven verici kısa bir karşılık verip hedef alan (daire/sakin/borç kayıtlarında tutulacak bilgiler) hakkında tek bir doğal Türkçe soru sormalı."
+    }
+  ],
+  "bolum_4c_cok_turlu_senaryolar": [
+    {
+      "id": "M01",
+      "sektor": "oto servis (özel bakım ve onarım atölyesi)",
+      "turlar": [
+        {"no": 1, "hedef_alan": "aktorler", "musteri": "Selam, bizim 20 araçlık liftli özel oto servisimiz var. Her şey kâğıt iş emriyle dönüyo, araba nerde hangi usta bakıyo karışıp duruyo."},
+        {"no": 2, "hedef_alan": "is_akislari", "musteri": "Kabulde iki danışman var, atölyede 8 usta, bir de yedek parçacıyla muhasebeci var. Ben de patron olarak raporlara bakıyom."},
+        {"no": 3, "hedef_alan": "veriler", "musteri": "Araç gelince danışman iş emri açıyo, şikayeti yazıyo, ustaya veriyo. Usta arızayı bulunca müşteriyi arayıp fiyat onayı alıyoz, onaylarsa tamire geçiyoz."},
+        {"no": 4, "hedef_alan": "is_kurallari", "musteri": "Plaka, şasi no, kilometre, müşteri adı telefonu, aracın marka modeli, bir de yapılan işlemler ve değişen parçalar tutulmalı."},
+        {"no": 5, "hedef_alan": "entegrasyonlar", "musteri": "Müşteri fiyat onayı vermeden 2 bin liranın üstünde parça takılmasın. Bir de yapılan işçiliğe 6 ay garanti veriyoz, aynı arızayla gelirse sistem uyarsın."},
+        {"no": 6, "hedef_alan": "veriler", "musteri": "Faturaları Mikro'dan kesiyoz, oraya aktarılsa çok iyi olur. Bir de araç hazır olunca müşteriye otomatik SMS gitsin."},
+        {"no": 7, "hedef_alan": "is_kurallari", "musteri": "Pardon ya az önce 2 bin lira dedim de parça fiyatları uçtu artık, o onay sınırı 5 bin lira olsun. Bir de şasi no zorunlu olsun plaka değişebiliyo bazen."},
+        {"no": 8, "hedef_alan": "is_akislari", "musteri": "Ustalar parça lazım olunca parçacıya söylüyo, depoda yoksa dışarıdan sipariş ediliyo. Gelen parçanın kimin arabasına takıldığı belli olmalı."},
+        {"no": 9, "hedef_alan": "fonksiyonel_olmayan", "musteri": "Ustaların eli yağlı oluyo, bilgisayar başına geçemezler; atölyede büyük ekranlı tabletten tık tık işini bitti işaretlesin yeter."},
+        {"no": 10, "hedef_alan": "is_kurallari", "musteri": "Ya bu iş kaç ayda biter, çok pahalı olmasın ha, küçük esnafız sonuçta."},
+        {"no": 11, "hedef_alan": "veriler", "musteri": "Tamam haklısın. Bir de aracın servise girdiği an etrafının 4-5 fotoğrafını çekiyoz ki sonra 'burası çizikti değildi' kavgası çıkmasın, onlar da dosyada dursun."},
+        {"no": 12, "hedef_alan": "aktorler", "musteri": "Müşteri sisteme girip bakmasın ama telefonuna link gitse, aracının durumu 'lifte alındı / parça bekleniyor / hazır' diye görse güzel olur."},
+        {"no": 13, "hedef_alan": "fonksiyonel_olmayan", "musteri": "Valla bilmiyorum ki hız mı güvenlik mi, atölyede internet arada gidip geliyo, o zaman işler durmasın. Bir de geçen seneki müşteriler silinmesin."},
+        {"no": 14, "hedef_alan": "is_kurallari", "musteri": "Ustalar fiyat ve fatura tutarlarını görmesin, sadece kendi iş emrini görsün. İndirimi de sadece ben yapabileyim."},
+        {"no": 15, "hedef_alan": "kapanis", "musteri": "Şimdilik aklıma gelenler bunlar, başka bir şey yok gibi."}
+      ]
+    },
+    {
+      "id": "M02",
+      "sektor": "site ve apartman yönetimi (240 daireli site)",
+      "turlar": [
+        {"no": 1, "hedef_alan": "aktorler", "musteri": "Merhaba, 240 daireli 4 bloklu bir sitenin yöneticisiyim. Aidat, arıza talebi ve duyurular WhatsApp gruplarında kayboluyo, düzenli bir sistem arıyoruz."},
+        {"no": 2, "hedef_alan": "is_akislari", "musteri": "Yönetim kurulu, muhasebe görevlisi, teknik bakım ekibi, kapıdaki güvenlik ve tabii ev sahipleriyle kiracılar kullanacak."},
+        {"no": 3, "hedef_alan": "veriler", "musteri": "Sakin arıza bildiriyo mesela asansör bozuldu ya da su sızıntısı var, teknik ekip gidip yapıyo kapatıyo. Bir de her ay aidat tahakkuk ediliyo."},
+        {"no": 4, "hedef_alan": "is_kurallari", "musteri": "Blok, daire no, metrekare, ev sahibi ve varsa kiracı bilgileri, araç plakaları, bir de aylık aidat ve ekstra demirbaş ödemeleri tutulacak."},
+        {"no": 5, "hedef_alan": "entegrasyonlar", "musteri": "Aidatlar her ayın 10'una kadar ödenir, gecikirse kanun gereği aylık yüzde 5 gecikme tazminatı işler. Kiracı çıkınca eski borç ev sahibine geçer."},
+        {"no": 6, "hedef_alan": "is_akislari", "musteri": "Banka hesap hareketlerini çekip otomatik eşleştirse süper olur. Online kredi kartıyla ödeme için de iyzico ya da Param olabilir, bir de SMS."},
+        {"no": 7, "hedef_alan": "is_kurallari", "musteri": "Pardon demin ayın 10'u dedim ama genel kurulda değiştirdik, son ödeme günü her ayın 15'i artık. Bir de misafir aracı 24 saatten fazla kalırsa güvenliğe uyarı düşsün."},
+        {"no": 8, "hedef_alan": "veriler", "musteri": "Güvenlik kapıda gelen misafirin plakasını ve hangi daireye geldiğini yazıyo, daire sakinine bildirim gitsin onaylasın."},
+        {"no": 9, "hedef_alan": "fonksiyonel_olmayan", "musteri": "Sitede yaşlı sakinlerimiz de var, çok karışık olmasın, büyük yazılı sade bir telefon ekranı olsa herkes rahat kullanır."},
+        {"no": 10, "hedef_alan": "is_kurallari", "musteri": "Ya söyledim ya az önce sade ve rahat olsun diye, aynı şeyleri mi sorup duracağız!"},
+        {"no": 11, "hedef_alan": "is_akislari", "musteri": "Tamam sorun değil. Yıl sonunda genel kurulda tüm gelir gider bilançosunu kalem kalem sakinlere şeffafça göstermek istiyoruz, rapor çıksın."},
+        {"no": 12, "hedef_alan": "is_kurallari", "musteri": "Ama komşu komşunun borcunu görmesin, herkes sadece kendi dairesini ve genel site gelir-giderini görsün. Güvenlik de mali verileri hiç görmesin."},
+        {"no": 13, "hedef_alan": "fonksiyonel_olmayan", "musteri": "Aidat son gününde 200 kişi birden girip ödeme yapıyo, o gün site kilitlenmesin. Gece gündüz açık olsun."},
+        {"no": 14, "hedef_alan": "entegrasyonlar", "musteri": "Ortak alan rezervasyonu da olsun, mesela tenis kortu veya toplantı odası; bir daire haftada en fazla 2 saat ayırabilsin."},
+        {"no": 15, "hedef_alan": "kapanis", "musteri": "Başka ekleyeceğim bir şey kalmadı, teşekkür ederim."}
+      ]
+    }
+  ]
+}

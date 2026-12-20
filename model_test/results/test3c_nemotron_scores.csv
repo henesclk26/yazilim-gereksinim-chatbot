@@ -1,0 +1,16 @@
+﻿model,vaka_id,hedef_alan,soru,dilbilgisi_1_5,dogallik_1_5,jargonsuz_dil_1_5,hedefe_uygunluk_1_5,gerekce
+nemotron_e4b,V01,aktorler,"Sistemi kimler kullanacak, örneğin depo çalışanı, müşteri veya başka biri var mı?",5,5,5,5,"Sade, doğal ve müşteri dışındaki depo/diğer rolleri açıkça soruyor."
+nemotron_e4b,V02,aktorler,Doktorlar bu sistemde ne yapacaklar?,5,5,5,5,Kısa ve son turdaki 'doktorlar takvime bakıyor' ipucuna doğrudan bağlanan mükemmel soru.
+nemotron_e4b,V03,is_akislari,Bir sevkiyatın başlamasından teslimata kadar hangi adımlar izleniyor?,5,5,5,5,"Çok net, sade ve sevkiyatın uçtan uca adımlarını doğrudan soruyor."
+nemotron_e4b,V04,is_akislari,Devamsızlık girişi yapıldıktan sonra bu bilginin başka kimler tarafından ne yapılması gerekiyor?,3,3,5,4,'bu bilginin başka kimler tarafından ne yapılması gerekiyor' ifadesi dilbilgisi açısından bozuk; devamsızlık sonrasını soruyor ama notlara değinmiyor.
+nemotron_e4b,V05,veriler,Sistemde hangi bilgilerin ve kayıtların tutulmasını istiyorsunuz?,5,3,5,4,Temiz ve sade fakat muhasebe/fatura bağlamından kopuk genel soru.
+nemotron_e4b,V06,veriler,"Hangi bilgileri (ürün adı, miktar, tarih vb.) kaydetmemiz gerekiyor?",5,4,5,5,"Kısa, jargonsuz ve tutulacak ürün bilgilerini somut örneklerle soruyor."
+nemotron_e4b,V07,is_kurallari,Bu izin günleri dışında başka özel bir izin türü veya kural var mı?,5,5,5,5,Listedeki 14/20 gün kuralını tekrar etmeden diğer izin kurallarını sade ve doğal soruyor.
+nemotron_e4b,V08,is_kurallari,Hangi doktorun hangi tür randevuyu alabileceği konusunda özel bir kısıtlama var mı?,5,4,5,3,Dilbilgisi ve doğallık iyi ama müşterinin son cümlesindeki 'sürekli gelmeyen hastalar' ipucunu kaçırıp doktor-randevu kısıtına kaymış.
+nemotron_e4b,V09,entegrasyonlar,Başka hangi sistemlerle veya cihazlarla konuşması gerekiyor?,5,4,5,4,Kısa ve jargonsuz ('konuşması'); son turdaki Excel sürecine doğrudan bağlanmayan genel entegrasyon sorusu.
+nemotron_e4b,V10,entegrasyonlar,Bu sistemin başka hangi programlarla konuşması veya bilgi alması gerekiyor?,5,4,5,4,Sade ve jargonsuz entegrasyon sorusu; ödeme/SMS bağlamına özel atıf yok.
+nemotron_e4b,V11,fonksiyonel_olmayan,Sitenin ne kadar hızlı açılması ve çalışması sizin için önemli?,4,4,5,4,Mobil konusunu tekrar etmeden hız soruyor; 'ne kadar hızlı açılması ... önemli' hafif devrik.
+nemotron_e4b,V12,fonksiyonel_olmayan,Sistem ne kadar hızlı çalışmalı sizce?,5,4,5,4,KVKK'yı tekrar etmeden hız beklentisini sade soruyor; güvenlik/yedekleme derinliği sınırlı.
+nemotron_e4b,V13,aktorler,Sistemi kimlerin kullanacağını ve her birinin ne yapabileceğini biraz daha detaylandırabilir misiniz?,5,4,5,4,Akıcı ve sade ama listedeki mevcut müdür rollerine atıf yapmadan genel soruyor.
+nemotron_e4b,V14,is_akislari,Arıza bildirildikten sonra bakım ekibi ne yapıyor?,5,5,5,5,"Çok keskin, doğal ve arıza bildirimi sonrası bakım akışını doğrudan derinleştiriyor."
+nemotron_e4b,V15,veriler,"Adaylardan hangi bilgileri (isim, telefon, deneyim vb.) tutmamız gerekiyor?",5,5,5,4,Sade ve doğal; yalnızca CV'nin zaten listede olduğunu belirtmeden genel aday bilgilerini soruyor.

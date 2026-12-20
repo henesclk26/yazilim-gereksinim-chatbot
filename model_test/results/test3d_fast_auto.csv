@@ -1,0 +1,10 @@
+﻿arch,transcript_id,n_stories,strict_template_rate,n_hidden,stage1_wall_s,stage2_wall_s,total_wall_s,load_s,warm_wall_s,eval_tokens,stage1_tokens,stage2_tokens,thinking_chars,done_reason
+gemma4_e4b_json,T01,8,1.0,6,58.71,0.0,58.71,13.51,45.2,1310,1310,0,0,stop
+gemma4_e4b_json,T02,12,1.0,6,56.55,0.0,56.55,0.04,56.51,1708,1708,0,0,stop
+gemma4_e4b_json,T03,10,1.0,6,48.6,0.0,48.6,0.03,48.57,1467,1467,0,0,stop
+qwen35_9b_json_nothink,T01,12,1.0,6,107.8,0.0,107.8,10.9,96.9,2009,2009,0,0,stop
+qwen35_9b_json_nothink,T02,10,1.0,6,78.37,0.0,78.37,0.03,78.34,1632,1632,0,0,stop
+qwen35_9b_json_nothink,T03,12,1.0,6,89.37,0.0,89.37,0.03,89.34,1875,1875,0,0,stop
+qwen35_9b_twostage,T01,12,1.0,0,74.48,96.1,170.59,0.07,170.52,3614,1566,2048,7147,stop/length
+qwen35_9b_twostage,T02,12,1.0,6,67.75,91.73,159.48,0.04,159.44,3348,1413,1935,5950,stop/stop
+qwen35_9b_twostage,T03,12,1.0,0,66.14,96.21,162.35,0.06,162.29,3435,1387,2048,8509,stop/length

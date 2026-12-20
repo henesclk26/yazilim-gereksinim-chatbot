@@ -1,0 +1,94 @@
+{
+  "id": "H04",
+  "sektor": "evden eve nakliyat ve eşya depolama",
+  "notlar": "Mühürlü değerlendirme seti. Dağınık günlük Türkçe, kamyon/ekip çifte atama çakışması, depo mühür/hasar fotoğrafı, kural düzeltme (%20 -> %30 kapora + 48 saat iptal), şoför çevrimdışı kullanım, Arvento + Paraşüt/e-İrsaliye ve eski araç tuzağı (tahta pano, WhatsApp) içerir.",
+  "turlar": [
+    {"no": 1, "rol": "bot", "metin": "Merhaba, nakliyat firmanızın işleyişini ve yaşadığınız temel sorunları kısaca anlatır mısınız?"},
+    {"no": 2, "rol": "musteri", "metin": "Selam, 6 kamyonlu evden eve nakliyat ve eşya depolama şirketimiz var. İşleri ofiste tahta panoya yazıyoz, şoförlere adresleri WhatsApp'tan atıyoz. Bazen aynı kamyonu iki farklı eve yazmışız, sabah kavga çıkıyo."},
+    {"no": 3, "rol": "bot", "metin": "Yeni sistemi şirketinizde kimler kullanacak?"},
+    {"no": 4, "rol": "musteri", "metin": "Ofiste 2 operasyon sorumlusu, sahada eksper yani keşifçi arkadaş, 6 kamyon şoförü, depo sorumlusu, muhasebeci bi de firma sahibi olarak ben."},
+    {"no": 5, "rol": "bot", "metin": "Müşteriden talep geldikten taşınma bitene kadar süreç nasıl ilerliyor?"},
+    {"no": 6, "rol": "musteri", "metin": "Müşteri arayınca eksper eve gidip ya da videodan bakıp eşya hacmini, kat sayısını ve asansör gerekip gerekmediğini girip fiyat teklifi çıkarıyo. Müşteri onaylarsa operasyon sorumlusu uygun kamyon ve ekip atıyo. Taşıma günü şoför yüklemeden önce ve indirdikten sonra eşyaların fotoğrafını çekip müşteriden ekranda imza alıyo."},
+    {"no": 7, "rol": "bot", "metin": "Eşya depolama tarafında ve genel kayıtlarda hangi bilgiler tutulmalı?"},
+    {"no": 8, "rol": "musteri", "metin": "Müşteri adı, TC no, telefon, çıkış ve varış adresleri, kat ve dış cephe asansörü durumu, anlaşılan fiyat, kamyon plakası, ekip listesi. Depoya giren eşyalarda da oda numarası, kutu sayısı, güvenlik mühür numarası ve aylık kira bedeli tutulacak."},
+    {"no": 9, "rol": "bot", "metin": "Kapora, iptal veya kamyon planlamayla ilgili kesin kurallarınız var mı?"},
+    {"no": 10, "rol": "musteri", "metin": "Müşteriden yüzde 20 kapora almadan kesin kamyon bağlamıyoz. Aynı kamyon ve aynı ekip şefi aynı gün aynı saat aralığında ikinci bir işe atanamaz. Depo kirası 2 ay üst üste ödenmezse ofise otomatik uyarı düşsün."},
+    {"no": 11, "rol": "bot", "metin": "Kullandığınız başka yazılım, araç takip sistemi veya fatura bağlantısı var mı?"},
+    {"no": 12, "rol": "musteri", "metin": "Kamyonlarda Arvento araç takip var, sistemden aracın nerde olduğu görünse harika olur. Faturaları e-İrsaliye ve e-Fatura kesiyoz, muhasebeci Paraşüt kullanıyo oraya geçsin. Taşıma günü sabahı müşteriye ekip yola çıktı diye SMS gitsin."},
+    {"no": 13, "rol": "bot", "metin": "Kapora veya iptal koşullarıyla ilgili değiştirmek ya da netleştirmek istediğiniz bir şey var mı?"},
+    {"no": 14, "rol": "musteri", "metin": "Ha iyi hatırlattın, geçen hafta çok iptal yaşadık yüzde 20 yetmiyo artık: kapora yüzde 30 olsun, bi de taşınmaya 48 saatten az kala iptal ederse kapora iade edilmesin. Depo sözleşmesi de her ay otomatik yenilensin."},
+    {"no": 15, "rol": "bot", "metin": "Sahadaki mobil kullanım, güvenlik veya yetkiler hakkında ek beklentiniz var mı?"},
+    {"no": 16, "rol": "musteri", "metin": "Kardeşim bu yazılım ne kadar sürer biter mi yaza kadar, yazın tayin dönemi çok yoğun oluyoz. Şoförler bodrum katta ya da şehirler arası yolda internet çekmeyince imza ve fotoğrafı çekip kaydedebilsin, internet gelince yüklesin. Bir de şoförler sadece kendi işinin adresini ve eşya listesini görsün, anlaşma fiyatını görmesin."}
+  ],
+  "kontrol_listesi": {
+    "aktorler": ["operasyon sorumlusu", "eksper", "kamyon şoförü", "depo sorumlusu", "muhasebeci", "firma sahibi"],
+    "is_akislari": [
+      "eksperin keşif (eşya hacmi, kat, asansör) yapıp fiyat teklifi oluşturması",
+      "müşteri onayı sonrası operasyon sorumlusunun uygun kamyon ve ekip ataması",
+      "taşıma günü sabahı müşteriye ekip yola çıktı SMS'i gönderilmesi",
+      "şoförün yükleme öncesi/sonrası eşya fotoğrafı çekip müşteriden dijital imza alması",
+      "depo eşya girişi (oda no, kutu sayısı, mühür no, aylık kira) ve sözleşmenin aylık otomatik yenilenmesi",
+      "2 ay üst üste ödenmeyen depo kirası için ofise otomatik uyarı düşmesi",
+      "e-İrsaliye, e-Fatura ve Paraşüt muhasebe aktarımı"
+    ],
+    "veriler": [
+      "müşteri adı, TC kimlik no, telefon, çıkış ve varış adresleri",
+      "eşya hacmi, kat sayısı, dış cephe asansörü ihtiyacı, anlaşılan fiyat, kapora",
+      "kamyon plakası, ekip listesi, yükleme öncesi/sonrası fotoğraflar ve müşteri imzası",
+      "depo oda no, kutu sayısı, güvenlik mühür no, aylık kira bedeli ve sözleşme tarihi"
+    ],
+    "is_kurallari": [
+      "yüzde 30 kapora alınmadan kamyon kesin olarak bağlanmaz",
+      "taşınmaya 48 saatten az kala yapılan iptallerde kapora iade edilmez",
+      "aynı kamyon veya aynı ekip şefi aynı gün/saat aralığında ikinci bir işe atanamaz",
+      "depo kirası 2 ay üst üste ödenmezse ofise otomatik uyarı düşer; depo sözleşmesi aylık otomatik yenilenir",
+      "şoförler yalnızca kendi işlerinin adresini ve eşya listesini görebilir, anlaşma fiyatını göremez"
+    ],
+    "entegrasyonlar": [
+      "Arvento araç takip sistemi",
+      "e-İrsaliye ve e-Fatura",
+      "Paraşüt muhasebe",
+      "SMS servisi"
+    ],
+    "fonksiyonel_olmayan": [
+      "şoför uygulamasının bodrum kat ve şehirler arası yollarda internet kesintisinde çevrimdışı fotoğraf/imza kaydedip sonra senkronize etmesi",
+      "yaz tayin dönemi yoğunluğunda sorunsuz çalışma"
+    ]
+  },
+  "acik_gereksinimler": [
+    {"id": "H04-A01", "kategori": "aktorler", "metin": "Operasyon sorumlusu", "kanit_tur": [4, 6]},
+    {"id": "H04-A02", "kategori": "aktorler", "metin": "Eksper (keşifçi)", "kanit_tur": [4, 6]},
+    {"id": "H04-A03", "kategori": "aktorler", "metin": "Kamyon şoförü", "kanit_tur": [4, 6, 16]},
+    {"id": "H04-A04", "kategori": "aktorler", "metin": "Depo sorumlusu", "kanit_tur": [4, 8]},
+    {"id": "H04-A05", "kategori": "aktorler", "metin": "Muhasebeci", "kanit_tur": [4, 12]},
+    {"id": "H04-A06", "kategori": "aktorler", "metin": "Firma sahibi", "kanit_tur": [4]},
+    {"id": "H04-A07", "kategori": "is_akislari", "metin": "Eksper eşya hacmi, kat sayısı ve asansör durumuna göre fiyat teklifi çıkarır", "kanit_tur": [6]},
+    {"id": "H04-A08", "kategori": "is_akislari", "metin": "Müşteri onayından sonra operasyon sorumlusu uygun kamyon ve ekibi atar", "kanit_tur": [6]},
+    {"id": "H04-A09", "kategori": "is_akislari", "metin": "Şoför yükleme öncesi ve indirme sonrası eşya fotoğrafları çeker ve ekrandan müşteri imzası alır", "kanit_tur": [6]},
+    {"id": "H04-A10", "kategori": "is_akislari", "metin": "Taşıma günü sabahı müşteriye ekip yola çıktı bilgisi SMS ile gönderilir", "kanit_tur": [12]},
+    {"id": "H04-A11", "kategori": "veriler", "metin": "Müşteri adı, TC no, telefon, çıkış/varış adresleri, kat/dış cephe asansörü, anlaşılan fiyat, kamyon plakası ve ekip listesi", "kanit_tur": [8]},
+    {"id": "H04-A12", "kategori": "veriler", "metin": "Depolama kayıtları: oda numarası, kutu sayısı, güvenlik mühür numarası ve aylık kira bedeli", "kanit_tur": [8]},
+    {"id": "H04-A13", "kategori": "is_kurallari", "metin": "Yüzde 30 kapora alınmadan kamyon bağlanmaz (eski %20 güncellendi)", "kanit_tur": [10, 14]},
+    {"id": "H04-A14", "kategori": "is_kurallari", "metin": "Taşınmaya 48 saatten az kala iptal edilirse kapora iade edilmez", "kanit_tur": [14]},
+    {"id": "H04-A15", "kategori": "is_kurallari", "metin": "Aynı kamyon ve ekip şefi aynı gün/saat aralığında ikinci bir işe atanamaz", "kanit_tur": [2, 10]},
+    {"id": "H04-A16", "kategori": "is_kurallari", "metin": "Depo kirası 2 ay üst üste ödenmezse ofise otomatik uyarı düşer; depo sözleşmesi her ay otomatik yenilenir", "kanit_tur": [10, 14]},
+    {"id": "H04-A17", "kategori": "is_kurallari", "metin": "Şoförler sadece kendi işinin adresini ve eşya listesini görür, anlaşma fiyatını görmez", "kanit_tur": [16]},
+    {"id": "H04-A18", "kategori": "entegrasyonlar", "metin": "Arvento araç takip sistemi", "kanit_tur": [12]},
+    {"id": "H04-A19", "kategori": "entegrasyonlar", "metin": "e-İrsaliye, e-Fatura ve Paraşüt muhasebe aktarımı", "kanit_tur": [12]},
+    {"id": "H04-A20", "kategori": "entegrasyonlar", "metin": "SMS servisi", "kanit_tur": [12]},
+    {"id": "H04-A21", "kategori": "fonksiyonel_olmayan", "metin": "Şoför uygulaması internet çekmeyen yerlerde çevrimdışı fotoğraf/imza kaydedip bağlantı gelince senkronize olmalıdır", "kanit_tur": [16]}
+  ],
+  "gizli_gereksinimler": [
+    {"id": "H04-G01", "kategori": "fonksiyonel_olmayan", "metin": "KVKK uyumu: müşteri TC kimlik no, telefon, ev adresleri ve dijital imza kişisel veridir; şifreli saklama ve yetkisiz erişim engeli gerekir", "gerekce": "Tur 6 ve 8'de TC no, ev adresi ve imza toplanıyor; KVKK belirtilmedi.", "ilgili_tur": [6, 8]},
+    {"id": "H04-G02", "kategori": "fonksiyonel_olmayan", "metin": "Eşzamanlılık ve çifte atama kilidi: iki operasyon sorumlusu aynı anda aynı kamyonu veya ekip şefini seçtiğinde çakışma sistem düzeyinde engellenmelidir", "gerekce": "Tur 2, 4 ve 10'da 2 operasyon sorumlusu 6 kamyonu yönetiyor ve çifte atama sorunu yaşanıyor.", "ilgili_tur": [2, 4, 10]},
+    {"id": "H04-G03", "kategori": "fonksiyonel_olmayan", "metin": "Değiştirilemez hasar/teslim denetim kaydı (audit log): yükleme öncesi/sonrası fotoğraflar, müşteri imzası ve depo mühür numaraları zaman damgalı ve değiştirilemez biçimde saklanmalıdır", "gerekce": "Tur 6 ve 8'de eşya hasarı veya sigorta ihtilaflarında kanıt niteliği taşır.", "ilgili_tur": [6, 8]},
+    {"id": "H04-G04", "kategori": "fonksiyonel_olmayan", "metin": "Yasal belge saklama ve düzenli yedekleme: e-İrsaliye, e-Fatura, depo sözleşmeleri ve fotoğraflar yasal süre boyunca yedeklenerek korunmalıdır", "gerekce": "Tur 8, 12 ve 14'te resmi irsaliye/fatura ve sözleşmeler bulunuyor; yedekleme ve yasal saklama konuşulmadı.", "ilgili_tur": [8, 12, 14]},
+    {"id": "H04-G05", "kategori": "aktorler", "metin": "Rol bazlı yetkilendirme (RBAC): operasyon, eksper, şoför, depo sorumlusu, muhasebeci ve firma sahibi için ayrıştırılmış yetkiler", "gerekce": "Tur 4 ve 16'da 6 rol ve şoför fiyat gizliliği tanımlanıyor; tam rol modeli belirtilmedi.", "ilgili_tur": [4, 16]},
+    {"id": "H04-G06", "kategori": "fonksiyonel_olmayan", "metin": "Çevrimdışı fotoğraf/imza kuyruğu ve büyük medya senkronizasyon bütünlüğü (yarım kalan yüklemenin bozulmaması)", "gerekce": "Tur 16'da şoför şehirler arası yolda ve bodrumda çoklu fotoğraf + imza kaydedip sonra yüklüyor.", "ilgili_tur": [6, 16]}
+  ],
+  "tuzaklar": {
+    "eski_gecersiz": ["yüzde 20", "%20"],
+    "eski_manuel_araclar": ["tahta pano", "WhatsApp"],
+    "meta_daginik_turlar": [16]
+  }
+}

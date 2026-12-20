@@ -1,0 +1,46 @@
+﻿blind_id,vaka_id,model,tag,dilbilgisi_1_5,dogallik_1_5,jargonsuz_dil_1_5,hedefe_uygunluk_1_5,gerekce
+Q01,V04,qwen35_9b,qwen3.5:9b,5,4,4,4,Dilbilgisi temiz; devamsızlık akışının devamını soruyor ancak son turdaki notlar ipucuna değinmiyor ve 'otomatik aktarım' hafif şablon.
+Q02,V07,qwen35_9b,qwen3.5:9b,5,5,5,5,"Doğal, sade ve listedeki 14/20 gün kuralını tekrar etmeden onay/ret yetki kurallarını doğrudan derinleştiriyor."
+Q03,V07,gemma4_12b,gemma4:12b-it-qat,4,4,5,5,Hedefe tam uygun ve sade; ancak cümlede 'izin' kelimesi üç kez tekrarlanarak biraz uzamış.
+Q04,V11,gemma4_e4b,gemma4:e4b-it-qat,4,4,5,4,"Sade ve jargonsuz, mobil konusunu tekrar etmeden hıza geçiyor; 'ne kadar hızlı açılması ... önemli' ifadesi hafif devrik."
+Q05,V09,qwen35_9b,qwen3.5:9b,4,3,4,4,Son turdaki Excel'e bağlanıyor fakat 'manuel girdi/otomatik veri akışı' ve 'cep telefonu gibi' örneği doğal sohbeti zayıflatıyor.
+Q06,V10,gemma4_e4b,gemma4:e4b-it-qat,5,4,5,4,Çok sade ve jargonsuz ('konuşması'); ancak ödeme/SMS bağlamına değinmeyen genel bir soru.
+Q07,V14,qwen35_9b,qwen3.5:9b,3,3,5,4,İki kez 'sonra' tekrarı var ve müşterinin 'operatör arıyor' ifadesi yerine 'vardiya şefi onay aldıktan sonra' varsayımı yapıyor.
+Q08,V03,gemma4_12b,gemma4:12b-it-qat,5,5,5,5,"Son turla birebir bağlantılı, akıcı, sade ve sevkiyat iş akışını uçtan uca sorguluyor."
+Q09,V13,gemma4_e4b,gemma4:e4b-it-qat,4,3,5,4,Hedef alana uygun ama 'hangi departmanlardaki hangi pozisyonlardaki' kalıbı robotik ve mevcut rolleri yok sayıyor.
+Q10,V04,gemma4_e4b,gemma4:e4b-it-qat,5,4,5,4,Doğal ve sade bir akış sorusu; son turda geçen not girişi ipucu yerine devamsızlık sonrasına odaklanmış.
+Q11,V04,gemma4_12b,gemma4:12b-it-qat,5,5,5,4,Çok doğal ve somut bir iş akışı devam sorusu; yalnızca son turdaki not sürecine geçmemiş.
+Q12,V05,gemma4_e4b,gemma4:e4b-it-qat,5,3,5,4,"Dilbilgisi düzgün ve sade ama muhasebe/fatura bağlamından kopuk, çok genel bir soru."
+Q13,V15,gemma4_12b,gemma4:12b-it-qat,4,4,5,5,CV'yi tekrar etmeden diğer aday verilerini soruyor; 'hangi diğer bilgileri' kalıbı hafif çeviri kokuyor.
+Q14,V10,qwen35_9b,qwen3.5:9b,3,3,4,4,'Mevcut sistemleriyle ... hangi yazılımlar arasında' sözdizimi dağınık; 'harç toplama platformu' ortaokul bağlamına tam oturmuyor.
+Q15,V12,gemma4_e4b,gemma4:e4b-it-qat,5,4,5,4,KVKK'yı tekrar etmeden hız ve eşzamanlı kullanıcıyı soruyor; 've' ile iki alt soruyu birleştiriyor.
+Q16,V02,gemma4_12b,gemma4:12b-it-qat,5,5,5,5,Son turdaki 'doktorlar takvime bakıyor' bilgisini doğal biçimde yakalayıp doktor rolünü netleştiriyor.
+Q17,V12,qwen35_9b,qwen3.5:9b,4,3,5,3,'Randevu sistemi dışında' ifadesi kafa karıştırıcı ve soru dolambaçlı; beklenen güvenlik/yedekleme yerine muğlak bir hız sorusu soruyor.
+Q18,V09,gemma4_12b,gemma4:12b-it-qat,5,5,4,5,Excel bağlamını çok iyi yakalayıp entegrasyon ihtiyacını akıcı soruyor; 'manuel yükleme' hafif teknik ama anlaşılır.
+Q19,V10,gemma4_12b,gemma4:12b-it-qat,5,5,5,5,Ödeme sürecine bağlanarak dış servis/entegrasyon ihtiyacını sade ve doğal biçimde soruyor.
+Q20,V15,qwen35_9b,qwen3.5:9b,5,5,5,5,CV'yi tekrar etmeden mülakat bağlamına uygun ek aday bilgilerini çok doğal şekilde soruyor.
+Q21,V14,gemma4_e4b,gemma4:e4b-it-qat,5,5,5,5,"Kısa, doğal, jargonsuz ve arıza sonrası bakım iş akışını doğrudan derinleştiriyor."
+Q22,V11,qwen35_9b,qwen3.5:9b,4,4,5,5,Hız ve eşzamanlı kullanıma çok uygun; ancak 'dikkat etmemiz' yerine 'dikkat etmeniz' kişi eki hatası var.
+Q23,V06,qwen35_9b,qwen3.5:9b,5,5,5,5,Barkod ve FIFO/parti bağlamını harika birleştirip tutulacak ürün verilerini somut ve sade soruyor.
+Q24,V08,qwen35_9b,qwen3.5:9b,3,4,5,4,'İptal etmemiz mi ... vermemiz mi istersiniz' ifadesinde belirtme eki (-i) eksik; içerik olarak kural alanına uygun.
+Q25,V01,gemma4_12b,gemma4:12b-it-qat,5,5,5,5,Son turdaki 'paketleyip veriyoruz' cümlesine bağlanarak müşteri dışındaki rolleri kusursuz soruyor.
+Q26,V12,gemma4_12b,gemma4:12b-it-qat,5,4,4,5,"KVKK'yı tekrar etmeden hız, güvenlik ve eşzamanlılığı kapsıyor; 'teknik performans/kriter' hafif teknik."
+Q27,V01,gemma4_e4b,gemma4:e4b-it-qat,3,4,5,4,'Kimlerin kullanacağını ve bu kişiler ne yapacak' kısmında cümle yapısı bozuk; sade ve hedefe uygun.
+Q28,V05,qwen35_9b,qwen3.5:9b,3,3,5,3,Özne eksik ve veriden çok iş akışına ('nasıl güncelliyor') kayıyor; Logo Tiger'dan yerine 'Tiger'den' yazılmış.
+Q29,V02,qwen35_9b,qwen3.5:9b,5,5,5,5,"Son turla tam uyumlu, sekreteri tekrar etmeden doktorların erişim rolünü sade ve doğal soruyor."
+Q30,V14,gemma4_12b,gemma4:12b-it-qat,5,5,5,5,Operatör ve bakım şefi bağlamını tam yakalayarak arıza giderme sürecini çok akıcı soruyor.
+Q31,V08,gemma4_12b,gemma4:12b-it-qat,5,5,5,5,Müşterinin son cümlesindeki 'sürekli gelmeyen' ifadesini doğrudan somut iş kuralına dönüştüren mükemmel soru.
+Q32,V06,gemma4_12b,gemma4:12b-it-qat,5,5,5,5,"Stok ve barkod bağlamına uygun, sade, akıcı ve tutulacak ek ürün bilgilerini net soruyor."
+Q33,V13,gemma4_12b,gemma4:12b-it-qat,5,5,5,5,Mevcut müdür rollerini referans verip diğer kullanıcıları tekrar düşmeden doğal şekilde soruyor.
+Q34,V03,gemma4_e4b,gemma4:e4b-it-qat,5,5,5,5,"Kısa, akıcı, şoför-dispeçer bağlamına doğrudan oturuyor ve iş akışını net soruyor."
+Q35,V13,qwen35_9b,qwen3.5:9b,4,5,5,5,Bağlama çok uygun ve doğal; yalnızca 'Müdürü mi' yerine 'Müdürü mü' ünlü uyumu hatası var.
+Q36,V06,gemma4_e4b,gemma4:e4b-it-qat,5,4,5,5,"Kısa, net, jargonsuz ve doğrudan stok verilerini soruyor."
+Q37,V05,gemma4_12b,gemma4:12b-it-qat,5,4,5,4,Dilbilgisi ve doğallık iyi ama muhasebe/fatura bağlamına değinmeyen biraz genel bir soru.
+Q38,V07,gemma4_e4b,gemma4:e4b-it-qat,4,5,5,5,"Doğal, sade ve onay/ret kurallarını tam yakalıyor; 'bu izin talepleri ... bu talepleri' hafif tekrar."
+Q39,V09,gemma4_e4b,gemma4:e4b-it-qat,5,4,5,4,Sade ve jargonsuz; hedef alana uygun ama son turdaki Excel sürecine doğrudan bağlanmıyor.
+Q40,V15,gemma4_e4b,gemma4:e4b-it-qat,5,5,5,4,"Kısa, doğal ve sade; yalnızca CV'nin zaten listede olduğunu belirtmeden genel aday bilgilerini soruyor."
+Q41,V01,qwen35_9b,qwen3.5:9b,4,4,5,5,Hedef alana çok uygun ama 'sisteme giren veya etkileşime giren' ifadesi biraz uzun ve resmi.
+Q42,V03,qwen35_9b,qwen3.5:9b,5,5,5,5,Listedeki irsaliye ve son turdaki rolleri çok doğal birleştirerek günlük iş akışını soruyor.
+Q43,V02,gemma4_e4b,gemma4:e4b-it-qat,5,5,5,5,"Kısa, çok doğal, son turdaki doktor ipucunu tam yerinde yakalıyor."
+Q44,V08,gemma4_e4b,gemma4:e4b-it-qat,5,5,5,5,Son turdaki 'sürekli gelmeyen hastalar' ifadesini yakalayıp kural/kriter soran çok net ve sade soru.
+Q45,V11,gemma4_12b,gemma4:12b-it-qat,5,5,5,5,"E-ticaret kampanya yoğunluğu ve eşzamanlı kullanım beklentisini kusursuz, sade Türkçeyle soruyor."

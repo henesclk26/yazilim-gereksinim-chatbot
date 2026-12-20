@@ -1,0 +1,297 @@
+{
+  "session": {
+    "session_id": "smoke-oto",
+    "sektor": "oto servis",
+    "turlar": [
+      {
+        "no": 1,
+        "rol": "bot",
+        "metin": "Merhaba, oto servis projeniz için ihtiyaçlarınızı birlikte netleştireceğiz. Öncelikle işletmenizdeki mevcut işleyişi ve en çok zorlandığınız noktaları kısaca anlatır mısınız?",
+        "hedef_alan": "aktorler"
+      },
+      {
+        "no": 2,
+        "rol": "musteri",
+        "metin": "Bizim 20 liftli oto servisimiz var, kâğıt iş emriyle dönüyo her şey karışıyor. Kabulde 2 danışman, 8 usta, muhasebeci ve patron var.",
+        "hedef_alan": null
+      },
+      {
+        "no": 3,
+        "rol": "bot",
+        "metin": "Kâğıt iş emirlerinin karmaşasını çözmek için buradayız, bu durumu anlıyorum. İş emri oluşturulurken hangi durumlarda kimin onayına ihtiyaç duyuluyor, bu konuda bir kural var mı?",
+        "hedef_alan": "is_kurallari"
+      },
+      {
+        "no": 4,
+        "rol": "musteri",
+        "metin": "Araç gelince danışman plaka ve şasi no ile iş emri açıyor. Müşteri onayı olmadan 2 bin lira üstü parça takılmasın.",
+        "hedef_alan": null
+      },
+      {
+        "no": 5,
+        "rol": "bot",
+        "metin": "Müşteri onayı kuralını not aldım, bu önemli bir nokta. Bu sistemin ileride başka hangi yazılımlarla konuşması gerekiyor, örneğin muhasebe programınız gibi?",
+        "hedef_alan": "entegrasyonlar"
+      },
+      {
+        "no": 6,
+        "rol": "musteri",
+        "metin": "Pardon ya 2 bin lira demiştim, parça fiyatları uçtu artık 5 bin lira olsun. Faturaları da Mikro'dan kesiyoz, hazır olunca SMS gitsin. Bu arada kaç paraya yaparsınız?",
+        "hedef_alan": null
+      },
+      {
+        "no": 7,
+        "rol": "bot",
+        "metin": "Fiyat konusunu netleştirmek için kapsamı biraz daha detaylandırmamız gerekiyor. İş emri onay süreçlerinde, hangi yetki seviyesindeki kişinin hangi işlemleri yapabileceği konusunda bir kısıtlama var mı?",
+        "hedef_alan": "is_kurallari"
+      },
+      {
+        "no": 8,
+        "rol": "musteri",
+        "metin": "Atölyede internet arada gidip geliyor o zaman işler durmasın. Başka ekleyeceğim bir şey yok, teşekkürler.",
+        "hedef_alan": null
+      },
+      {
+        "no": 9,
+        "rol": "bot",
+        "metin": "Bu konudaki hassasiyetinizi anlıyorum, sistemin kesintisiz çalışması önemli. Bu görüşme için çok teşekkür ederim, toplanan bilgilerle bir değerlendirme yapıp size en uygun çözümü sunacağız.",
+        "hedef_alan": "kapanis"
+      }
+    ],
+    "kontrol_listesi": {
+      "aktorler": [
+        "Danışman",
+        "Usta",
+        "Muhasebeci",
+        "Patron"
+      ],
+      "is_akislari": [
+        "Araç girişi ve iş emri oluşturma",
+        "Parça takma onayı alma"
+      ],
+      "veriler": [
+        "Plaka",
+        "Şasi No",
+        "İş emri bilgileri",
+        "Parça bilgileri"
+      ],
+      "is_kurallari": [
+        "5000 TL üzeri parça takılmadan müşteri onayı alınmalıdır."
+      ],
+      "entegrasyonlar": [
+        "Mikro"
+      ],
+      "fonksiyonel_olmayan": [
+        "20 lift kapasiteli servis yönetimi",
+        "İnternet kesintisine dayanıklı çalışma"
+      ]
+    },
+    "sorulma_sayisi": {
+      "aktorler": 0,
+      "is_akislari": 0,
+      "veriler": 0,
+      "is_kurallari": 2,
+      "entegrasyonlar": 1,
+      "fonksiyonel_olmayan": 0
+    },
+    "tamamlandi": true
+  },
+  "checks": {
+    "has_5000": true,
+    "stale_2000_removed": true,
+    "has_mikro": true,
+    "has_sms": false,
+    "no_sistem_actor": true,
+    "no_kagit_integration": true,
+    "closed_gracefully": true
+  },
+  "turns": [
+    {
+      "customer_turn": {
+        "no": 2,
+        "rol": "musteri",
+        "metin": "Bizim 20 liftli oto servisimiz var, kâğıt iş emriyle dönüyo her şey karışıyor. Kabulde 2 danışman, 8 usta, muhasebeci ve patron var.",
+        "hedef_alan": null
+      },
+      "bot_turn": {
+        "no": 3,
+        "rol": "bot",
+        "metin": "Kâğıt iş emirlerinin karmaşasını çözmek için buradayız, bu durumu anlıyorum. İş emri oluşturulurken hangi durumlarda kimin onayına ihtiyaç duyuluyor, bu konuda bir kural var mı?",
+        "hedef_alan": "is_kurallari"
+      },
+      "target_category": "is_kurallari",
+      "checklist": {
+        "aktorler": [
+          "Danışman",
+          "Usta",
+          "Muhasebeci",
+          "Patron"
+        ],
+        "is_akislari": [
+          "İş emri oluşturma ve yönetimi"
+        ],
+        "veriler": [
+          "İş emri bilgileri"
+        ],
+        "is_kurallari": [],
+        "entegrasyonlar": [],
+        "fonksiyonel_olmayan": [
+          "20 lift kapasiteli servis yönetimi"
+        ]
+      },
+      "completion_ratio": 0.5,
+      "ready_for_report": false,
+      "timings": {
+        "extract_s": 32.18,
+        "reply_s": 3.57,
+        "total_s": 35.75
+      }
+    },
+    {
+      "customer_turn": {
+        "no": 4,
+        "rol": "musteri",
+        "metin": "Araç gelince danışman plaka ve şasi no ile iş emri açıyor. Müşteri onayı olmadan 2 bin lira üstü parça takılmasın.",
+        "hedef_alan": null
+      },
+      "bot_turn": {
+        "no": 5,
+        "rol": "bot",
+        "metin": "Müşteri onayı kuralını not aldım, bu önemli bir nokta. Bu sistemin ileride başka hangi yazılımlarla konuşması gerekiyor, örneğin muhasebe programınız gibi?",
+        "hedef_alan": "entegrasyonlar"
+      },
+      "target_category": "entegrasyonlar",
+      "checklist": {
+        "aktorler": [
+          "Danışman",
+          "Usta",
+          "Muhasebeci",
+          "Patron"
+        ],
+        "is_akislari": [
+          "Araç girişi ve iş emri oluşturma",
+          "Parça takma onayı alma"
+        ],
+        "veriler": [
+          "Plaka",
+          "Şasi No",
+          "İş emri bilgileri",
+          "Parça bilgileri"
+        ],
+        "is_kurallari": [
+          "2000 TL üzeri parça takılmadan müşteri onayı alınmalıdır."
+        ],
+        "entegrasyonlar": [],
+        "fonksiyonel_olmayan": [
+          "20 lift kapasiteli servis yönetimi"
+        ]
+      },
+      "completion_ratio": 0.75,
+      "ready_for_report": false,
+      "timings": {
+        "extract_s": 5.89,
+        "reply_s": 3.29,
+        "total_s": 9.18
+      }
+    },
+    {
+      "customer_turn": {
+        "no": 6,
+        "rol": "musteri",
+        "metin": "Pardon ya 2 bin lira demiştim, parça fiyatları uçtu artık 5 bin lira olsun. Faturaları da Mikro'dan kesiyoz, hazır olunca SMS gitsin. Bu arada kaç paraya yaparsınız?",
+        "hedef_alan": null
+      },
+      "bot_turn": {
+        "no": 7,
+        "rol": "bot",
+        "metin": "Fiyat konusunu netleştirmek için kapsamı biraz daha detaylandırmamız gerekiyor. İş emri onay süreçlerinde, hangi yetki seviyesindeki kişinin hangi işlemleri yapabileceği konusunda bir kısıtlama var mı?",
+        "hedef_alan": "is_kurallari"
+      },
+      "target_category": "is_kurallari",
+      "checklist": {
+        "aktorler": [
+          "Danışman",
+          "Usta",
+          "Muhasebeci",
+          "Patron"
+        ],
+        "is_akislari": [
+          "Araç girişi ve iş emri oluşturma",
+          "Parça takma onayı alma"
+        ],
+        "veriler": [
+          "Plaka",
+          "Şasi No",
+          "İş emri bilgileri",
+          "Parça bilgileri"
+        ],
+        "is_kurallari": [
+          "5000 TL üzeri parça takılmadan müşteri onayı alınmalıdır."
+        ],
+        "entegrasyonlar": [
+          "Mikro"
+        ],
+        "fonksiyonel_olmayan": [
+          "20 lift kapasiteli servis yönetimi"
+        ]
+      },
+      "completion_ratio": 0.917,
+      "ready_for_report": true,
+      "timings": {
+        "extract_s": 5.99,
+        "reply_s": 3.34,
+        "total_s": 9.33
+      }
+    },
+    {
+      "customer_turn": {
+        "no": 8,
+        "rol": "musteri",
+        "metin": "Atölyede internet arada gidip geliyor o zaman işler durmasın. Başka ekleyeceğim bir şey yok, teşekkürler.",
+        "hedef_alan": null
+      },
+      "bot_turn": {
+        "no": 9,
+        "rol": "bot",
+        "metin": "Bu konudaki hassasiyetinizi anlıyorum, sistemin kesintisiz çalışması önemli. Bu görüşme için çok teşekkür ederim, toplanan bilgilerle bir değerlendirme yapıp size en uygun çözümü sunacağız.",
+        "hedef_alan": "kapanis"
+      },
+      "target_category": "kapanis",
+      "checklist": {
+        "aktorler": [
+          "Danışman",
+          "Usta",
+          "Muhasebeci",
+          "Patron"
+        ],
+        "is_akislari": [
+          "Araç girişi ve iş emri oluşturma",
+          "Parça takma onayı alma"
+        ],
+        "veriler": [
+          "Plaka",
+          "Şasi No",
+          "İş emri bilgileri",
+          "Parça bilgileri"
+        ],
+        "is_kurallari": [
+          "5000 TL üzeri parça takılmadan müşteri onayı alınmalıdır."
+        ],
+        "entegrasyonlar": [
+          "Mikro"
+        ],
+        "fonksiyonel_olmayan": [
+          "20 lift kapasiteli servis yönetimi",
+          "İnternet kesintisine dayanıklı çalışma"
+        ]
+      },
+      "completion_ratio": 0.917,
+      "ready_for_report": true,
+      "timings": {
+        "extract_s": 6.29,
+        "reply_s": 3.35,
+        "total_s": 9.64
+      }
+    }
+  ]
+}

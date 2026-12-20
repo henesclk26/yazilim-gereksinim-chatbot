@@ -1,0 +1,203 @@
+{
+  "_aciklama": "Altin etiket kurallari: her ogenin kanit alani musteri metninden alintidir. belirsiz=true ogeler musteri 'herhalde/mumkunse/guzel olur' gibi kesin olmayan ifadelerle soylemistir: cikarilirsa hata sayilmaz, cikarilmazsa recall'dan dusulmez. alternatif_kategoriler: ogenin makul sekilde girebilecegi diger kategoriler (yanlis kategori sayilmaz). Metinde olmayan her bilgi uydurma sayilir.",
+  "cevaplar": [
+    {
+      "id": "R01", "sektor": "e-ticaret",
+      "metin": "Biz el yapımı seramik satıyoruz, siparişler şu an Instagram DM'den geliyor. Müşteri siteden sipariş verince kargo firmasına otomatik barkod gitsin istiyoruz, Yurtiçi ile çalışıyoruz. Ödemeyi de iyzico ile alırız herhalde. Siteye aynı anda çok kişi girse de yavaşlamasın, özellikle kampanya günlerinde.",
+      "altin": [
+        {"id": "R01-1", "kategori": "aktorler", "oge": "müşteri", "kanit": "Müşteri siteden sipariş verince", "kabul_edilen": ["müşteri", "alıcı"]},
+        {"id": "R01-2", "kategori": "is_akislari", "oge": "müşteri siteden sipariş verir", "kanit": "Müşteri siteden sipariş verince", "kabul_edilen": ["siteden sipariş verme", "online sipariş"]},
+        {"id": "R01-3", "kategori": "is_akislari", "oge": "sipariş sonrası kargo firmasına otomatik barkod gönderilir", "kanit": "kargo firmasına otomatik barkod gitsin", "kabul_edilen": ["otomatik kargo barkodu oluşturma"], "alternatif_kategoriler": ["entegrasyonlar"]},
+        {"id": "R01-4", "kategori": "entegrasyonlar", "oge": "Yurtiçi Kargo", "kanit": "Yurtiçi ile çalışıyoruz", "kabul_edilen": ["Yurtiçi", "Yurtiçi Kargo"]},
+        {"id": "R01-5", "kategori": "entegrasyonlar", "oge": "iyzico ödeme", "kanit": "Ödemeyi de iyzico ile alırız herhalde", "kabul_edilen": ["iyzico"], "belirsiz": true},
+        {"id": "R01-6", "kategori": "fonksiyonel_olmayan", "oge": "kampanya günlerinde çok sayıda eşzamanlı kullanıcıda yavaşlamamalı", "kanit": "aynı anda çok kişi girse de yavaşlamasın, özellikle kampanya günlerinde", "kabul_edilen": ["yüksek eşzamanlı kullanım performansı", "performans"]}
+      ]
+    },
+    {
+      "id": "R02", "sektor": "klinik randevu",
+      "metin": "Randevuları şu an sekreter defterden yazıyor. Hastalar telefonla arıyor, bazen aynı saate iki kişi yazılıyor. Doktorun muayene süresi 15 dakika ama kontrol hastaları 10 dakika sürüyor. Hasta gelmezse SMS atabilsek iyi olur.",
+      "altin": [
+        {"id": "R02-1", "kategori": "aktorler", "oge": "sekreter", "kanit": "sekreter defterden yazıyor", "kabul_edilen": ["sekreter"]},
+        {"id": "R02-2", "kategori": "aktorler", "oge": "hasta", "kanit": "Hastalar telefonla arıyor", "kabul_edilen": ["hasta", "hastalar"]},
+        {"id": "R02-3", "kategori": "aktorler", "oge": "doktor", "kanit": "Doktorun muayene süresi", "kabul_edilen": ["doktor"]},
+        {"id": "R02-4", "kategori": "is_akislari", "oge": "hasta telefonla arar, sekreter randevu kaydı yapar", "kanit": "Hastalar telefonla arıyor ... sekreter defterden yazıyor", "kabul_edilen": ["telefonla randevu alma"]},
+        {"id": "R02-5", "kategori": "is_kurallari", "oge": "aynı saate iki randevu verilmemeli", "kanit": "bazen aynı saate iki kişi yazılıyor", "kabul_edilen": ["çift randevu engellenmeli"], "belirsiz": true},
+        {"id": "R02-6", "kategori": "is_kurallari", "oge": "ilk muayene 15 dakika, kontrol muayenesi 10 dakika", "kanit": "muayene süresi 15 dakika ama kontrol hastaları 10 dakika", "kabul_edilen": ["muayene 15 dk, kontrol 10 dk"], "alternatif_kategoriler": ["veriler"]},
+        {"id": "R02-7", "kategori": "is_akislari", "oge": "gelmeyen hastaya SMS gönderilir", "kanit": "Hasta gelmezse SMS atabilsek iyi olur", "kabul_edilen": ["SMS bildirimi"], "belirsiz": true, "alternatif_kategoriler": ["entegrasyonlar"]},
+        {"id": "R02-8", "kategori": "entegrasyonlar", "oge": "SMS servisi", "kanit": "SMS atabilsek", "kabul_edilen": ["SMS"], "belirsiz": true}
+      ]
+    },
+    {
+      "id": "R03", "sektor": "lojistik",
+      "metin": "Kamyonlarımız 40 tane, şoförler teslimat sonrası imzalı irsaliyeyi fotoğraflayıp WhatsApp'tan atıyor. Dispeçer bunları elle sisteme giriyor. Müşteri kargosu nerede diye sürekli arıyor. Araçların GPS'i var, Mobiliz'den takip ediyoruz.",
+      "altin": [
+        {"id": "R03-1", "kategori": "aktorler", "oge": "şoför", "kanit": "şoförler teslimat sonrası", "kabul_edilen": ["şoför", "sürücü"]},
+        {"id": "R03-2", "kategori": "aktorler", "oge": "dispeçer", "kanit": "Dispeçer bunları elle sisteme giriyor", "kabul_edilen": ["dispeçer"]},
+        {"id": "R03-3", "kategori": "aktorler", "oge": "müşteri", "kanit": "Müşteri kargosu nerede diye", "kabul_edilen": ["müşteri"]},
+        {"id": "R03-4", "kategori": "is_akislari", "oge": "şoför teslimat sonrası imzalı irsaliyenin fotoğrafını gönderir", "kanit": "imzalı irsaliyeyi fotoğraflayıp WhatsApp'tan atıyor", "kabul_edilen": ["irsaliye fotoğrafı gönderme"]},
+        {"id": "R03-5", "kategori": "is_akislari", "oge": "dispeçer irsaliye bilgisini sisteme girer", "kanit": "Dispeçer bunları elle sisteme giriyor", "kabul_edilen": ["irsaliye girişi"]},
+        {"id": "R03-6", "kategori": "is_akislari", "oge": "müşteri kargo konumunu sorgular", "kanit": "Müşteri kargosu nerede diye sürekli arıyor", "kabul_edilen": ["kargo takibi"]},
+        {"id": "R03-7", "kategori": "veriler", "oge": "imzalı irsaliye fotoğrafı", "kanit": "imzalı irsaliyeyi fotoğraflayıp", "kabul_edilen": ["irsaliye"]},
+        {"id": "R03-8", "kategori": "veriler", "oge": "araç GPS konumu", "kanit": "Araçların GPS'i var", "kabul_edilen": ["GPS konumu", "araç konumu"], "alternatif_kategoriler": ["entegrasyonlar"]},
+        {"id": "R03-9", "kategori": "entegrasyonlar", "oge": "Mobiliz araç takip", "kanit": "Mobiliz'den takip ediyoruz", "kabul_edilen": ["Mobiliz"]}
+      ]
+    },
+    {
+      "id": "R04", "sektor": "okul yönetimi",
+      "metin": "Okulumuzda 600 öğrenci var, devamsızlık her sabah sınıf öğretmeni tarafından kâğıda işleniyor. Veliler e-Okul'a bakıyor ama orada gecikme oluyor. Rehber öğretmen sadece kendi sınıflarının notlarını görsün istiyorum. Müdür yardımcısı da genel raporları alır.",
+      "altin": [
+        {"id": "R04-1", "kategori": "aktorler", "oge": "sınıf öğretmeni", "kanit": "sınıf öğretmeni tarafından", "kabul_edilen": ["sınıf öğretmeni", "öğretmen"]},
+        {"id": "R04-2", "kategori": "aktorler", "oge": "veli", "kanit": "Veliler e-Okul'a bakıyor", "kabul_edilen": ["veli"]},
+        {"id": "R04-3", "kategori": "aktorler", "oge": "rehber öğretmen", "kanit": "Rehber öğretmen sadece", "kabul_edilen": ["rehber öğretmen"]},
+        {"id": "R04-4", "kategori": "aktorler", "oge": "müdür yardımcısı", "kanit": "Müdür yardımcısı da genel raporları alır", "kabul_edilen": ["müdür yardımcısı"]},
+        {"id": "R04-5", "kategori": "is_akislari", "oge": "sınıf öğretmeni her sabah devamsızlığı işler", "kanit": "devamsızlık her sabah sınıf öğretmeni tarafından kâğıda işleniyor", "kabul_edilen": ["devamsızlık girişi"]},
+        {"id": "R04-6", "kategori": "is_akislari", "oge": "müdür yardımcısı genel raporları alır", "kanit": "Müdür yardımcısı da genel raporları alır", "kabul_edilen": ["genel rapor alma"]},
+        {"id": "R04-7", "kategori": "veriler", "oge": "devamsızlık", "kanit": "devamsızlık her sabah", "kabul_edilen": ["devamsızlık kaydı"]},
+        {"id": "R04-8", "kategori": "veriler", "oge": "öğrenci notları", "kanit": "kendi sınıflarının notlarını", "kabul_edilen": ["notlar"]},
+        {"id": "R04-9", "kategori": "is_kurallari", "oge": "rehber öğretmen yalnızca kendi sınıflarının notlarını görebilir", "kanit": "Rehber öğretmen sadece kendi sınıflarının notlarını görsün", "kabul_edilen": ["rehber öğretmen yetkisi kendi sınıflarıyla sınırlı"], "alternatif_kategoriler": ["fonksiyonel_olmayan"]},
+        {"id": "R04-10", "kategori": "entegrasyonlar", "oge": "e-Okul", "kanit": "Veliler e-Okul'a bakıyor", "kabul_edilen": ["e-Okul"], "belirsiz": true}
+      ]
+    },
+    {
+      "id": "R05", "sektor": "muhasebe",
+      "metin": "Müşterilerimizin faturalarını Logo Tiger'a elle giriyoruz, çok zaman alıyor. e-Fatura geldiğinde otomatik içeri alınsın istiyoruz. KDV oranları değişebiliyor, onu ayarlardan yönetebilelim. Ay sonu kapanışında kimse fatura girişi yapamasın.",
+      "altin": [
+        {"id": "R05-1", "kategori": "is_akislari", "oge": "gelen e-Fatura otomatik içeri alınır", "kanit": "e-Fatura geldiğinde otomatik içeri alınsın", "kabul_edilen": ["e-Fatura otomatik aktarımı"]},
+        {"id": "R05-2", "kategori": "is_akislari", "oge": "KDV oranları ayarlardan yönetilir", "kanit": "KDV oranları değişebiliyor, onu ayarlardan yönetebilelim", "kabul_edilen": ["KDV oranı yönetimi"]},
+        {"id": "R05-3", "kategori": "veriler", "oge": "KDV oranları", "kanit": "KDV oranları değişebiliyor", "kabul_edilen": ["KDV oranı"]},
+        {"id": "R05-4", "kategori": "veriler", "oge": "müşteri faturaları", "kanit": "Müşterilerimizin faturalarını", "kabul_edilen": ["fatura"]},
+        {"id": "R05-5", "kategori": "is_kurallari", "oge": "ay sonu kapanışında fatura girişi yapılamaz", "kanit": "Ay sonu kapanışında kimse fatura girişi yapamasın", "kabul_edilen": ["ay sonu kapanışta fatura girişi kilitlenir"]},
+        {"id": "R05-6", "kategori": "entegrasyonlar", "oge": "Logo Tiger", "kanit": "Logo Tiger'a elle giriyoruz", "kabul_edilen": ["Logo Tiger", "Logo"]},
+        {"id": "R05-7", "kategori": "entegrasyonlar", "oge": "e-Fatura", "kanit": "e-Fatura geldiğinde", "kabul_edilen": ["e-Fatura"]}
+      ],
+      "_not": "Metinde açık bir aktör yok; aktorler boş kalmalı. 'Biz/müşterilerimiz' çıkarılırsa 'muhasebeci' gibi uydurma aktör uydurma sayılır, 'müşteri' ise belirsiz kabul."
+    },
+    {
+      "id": "R06", "sektor": "üretim/stok",
+      "metin": "Depoda hammadde sayımını Excel'le yapıyoruz ama herkesin Excel'i farklı çıkıyor. Stok kritik seviyenin altına düşünce satın almaya haber gitsin. Bir parti hammadde bitmeden yenisi kullanıma çıkmasın, yani eskiden yeniye gitsin. Barkod okuyucu da alacağız.",
+      "altin": [
+        {"id": "R06-1", "kategori": "aktorler", "oge": "satın alma", "kanit": "satın almaya haber gitsin", "kabul_edilen": ["satın alma birimi", "satın alma"]},
+        {"id": "R06-2", "kategori": "aktorler", "oge": "depo personeli", "kanit": "Depoda hammadde sayımını", "kabul_edilen": ["depo çalışanı", "depocu"], "belirsiz": true},
+        {"id": "R06-3", "kategori": "is_akislari", "oge": "stok kritik seviyenin altına düşünce satın almaya bildirim gider", "kanit": "Stok kritik seviyenin altına düşünce satın almaya haber gitsin", "kabul_edilen": ["kritik stok uyarısı"]},
+        {"id": "R06-4", "kategori": "is_akislari", "oge": "hammadde sayımı", "kanit": "hammadde sayımını Excel'le yapıyoruz", "kabul_edilen": ["stok sayımı"]},
+        {"id": "R06-5", "kategori": "veriler", "oge": "hammadde stok miktarı", "kanit": "hammadde sayımı", "kabul_edilen": ["stok"]},
+        {"id": "R06-6", "kategori": "veriler", "oge": "kritik stok seviyesi", "kanit": "kritik seviyenin altına", "kabul_edilen": ["kritik seviye"]},
+        {"id": "R06-7", "kategori": "is_kurallari", "oge": "eski parti bitmeden yeni parti kullanıma çıkmaz (FIFO)", "kanit": "Bir parti hammadde bitmeden yenisi kullanıma çıkmasın, yani eskiden yeniye gitsin", "kabul_edilen": ["FIFO", "ilk giren ilk çıkar"]},
+        {"id": "R06-8", "kategori": "entegrasyonlar", "oge": "barkod okuyucu", "kanit": "Barkod okuyucu da alacağız", "kabul_edilen": ["barkod okuyucu"]}
+      ]
+    },
+    {
+      "id": "R07", "sektor": "insan kaynakları",
+      "metin": "Personel izin taleplerini WhatsApp'tan alıyorum, sonra Excel'e geçiriyorum. Çalışan talep açsın, yöneticisi onaylasın, ben de İK olarak son halini göreyim. Yıllık izin hakkı kıdeme göre değişiyor, 1-5 yıl 14 gün, 5-15 yıl 20 gün. Maaş bilgileri herkese açık olmasın tabii.",
+      "altin": [
+        {"id": "R07-1", "kategori": "aktorler", "oge": "çalışan", "kanit": "Çalışan talep açsın", "kabul_edilen": ["çalışan", "personel"]},
+        {"id": "R07-2", "kategori": "aktorler", "oge": "yönetici", "kanit": "yöneticisi onaylasın", "kabul_edilen": ["yönetici"]},
+        {"id": "R07-3", "kategori": "aktorler", "oge": "İK", "kanit": "ben de İK olarak", "kabul_edilen": ["İK", "insan kaynakları"]},
+        {"id": "R07-4", "kategori": "is_akislari", "oge": "çalışan izin talebi açar, yönetici onaylar, İK son durumu görür", "kanit": "Çalışan talep açsın, yöneticisi onaylasın, ben de İK olarak son halini göreyim", "kabul_edilen": ["izin talep ve onay akışı"]},
+        {"id": "R07-5", "kategori": "veriler", "oge": "izin talepleri", "kanit": "Personel izin taleplerini", "kabul_edilen": ["izin talebi"]},
+        {"id": "R07-6", "kategori": "veriler", "oge": "maaş bilgileri", "kanit": "Maaş bilgileri herkese açık olmasın", "kabul_edilen": ["maaş"]},
+        {"id": "R07-7", "kategori": "is_kurallari", "oge": "yıllık izin hakkı kıdeme göre: 1-5 yıl 14 gün, 5-15 yıl 20 gün", "kanit": "Yıllık izin hakkı kıdeme göre değişiyor, 1-5 yıl 14 gün, 5-15 yıl 20 gün", "kabul_edilen": ["kıdeme göre yıllık izin"]},
+        {"id": "R07-8", "kategori": "is_kurallari", "oge": "maaş bilgileri herkese açık değildir", "kanit": "Maaş bilgileri herkese açık olmasın", "kabul_edilen": ["maaş bilgisi yetkiye bağlı"], "alternatif_kategoriler": ["fonksiyonel_olmayan"]}
+      ]
+    },
+    {
+      "id": "R08", "sektor": "e-ticaret",
+      "metin": "Sitemiz biraz eski kaldı, yenilemek istiyoruz. Daha modern olsun, telefondan rahat kullanılsın. İade işlemleri de karışık, onu düzeltsek iyi olur. Ne istediğimizi tam bilmiyoruz açıkçası.",
+      "altin": [
+        {"id": "R08-1", "kategori": "fonksiyonel_olmayan", "oge": "mobil cihazlardan rahat kullanım", "kanit": "telefondan rahat kullanılsın", "kabul_edilen": ["mobil uyumluluk"]},
+        {"id": "R08-2", "kategori": "fonksiyonel_olmayan", "oge": "modern arayüz", "kanit": "Daha modern olsun", "kabul_edilen": ["modern tasarım"], "belirsiz": true},
+        {"id": "R08-3", "kategori": "is_akislari", "oge": "iade işlemleri", "kanit": "İade işlemleri de karışık, onu düzeltsek", "kabul_edilen": ["iade süreci"], "belirsiz": true}
+      ],
+      "_not": "Belirsiz örnek: model olmayan detay (iade süresi, kargo vb.) uydurmamalı. Aktör, veri, kural, entegrasyon boş."
+    },
+    {
+      "id": "R09", "sektor": "klinik randevu",
+      "metin": "Hasta bilgileri çok hassas, KVKK'dan çekiniyoruz. Sistem sadece klinik içinden erişilsin, dışarıdan giremesinler. Hasta dosyasını sadece tedaviyi yapan doktor açabilsin, acil durum hariç.",
+      "altin": [
+        {"id": "R09-1", "kategori": "aktorler", "oge": "doktor", "kanit": "tedaviyi yapan doktor", "kabul_edilen": ["tedaviyi yapan doktor", "doktor"]},
+        {"id": "R09-2", "kategori": "veriler", "oge": "hasta bilgileri / hasta dosyası", "kanit": "Hasta bilgileri çok hassas", "kabul_edilen": ["hasta dosyası", "hasta bilgisi"]},
+        {"id": "R09-3", "kategori": "is_kurallari", "oge": "hasta dosyasını yalnızca tedaviyi yapan doktor açabilir; acil durum istisnası", "kanit": "Hasta dosyasını sadece tedaviyi yapan doktor açabilsin, acil durum hariç", "kabul_edilen": ["dosya erişimi tedavi eden doktorla sınırlı, acilde istisna"], "alternatif_kategoriler": ["fonksiyonel_olmayan"]},
+        {"id": "R09-4", "kategori": "fonksiyonel_olmayan", "oge": "KVKK uyumu", "kanit": "KVKK'dan çekiniyoruz", "kabul_edilen": ["KVKK", "kişisel veri koruma"]},
+        {"id": "R09-5", "kategori": "fonksiyonel_olmayan", "oge": "sisteme yalnızca klinik içinden erişim", "kanit": "Sistem sadece klinik içinden erişilsin, dışarıdan giremesinler", "kabul_edilen": ["dışarıdan erişim engeli"], "alternatif_kategoriler": ["is_kurallari"]}
+      ]
+    },
+    {
+      "id": "R10", "sektor": "lojistik",
+      "metin": "Depo girişinde TIR'lar kuyruk oluyor. Kapıda görevli plakayı kâğıda yazıyor. Randevu sistemi olsa nakliyeci önceden slot alsın, geç kalırsa slotu iptal olsun. SAP'den sevkiyat emirlerini çekebilmeliyiz.",
+      "altin": [
+        {"id": "R10-1", "kategori": "aktorler", "oge": "kapı görevlisi", "kanit": "Kapıda görevli plakayı", "kabul_edilen": ["kapı görevlisi", "güvenlik"]},
+        {"id": "R10-2", "kategori": "aktorler", "oge": "nakliyeci", "kanit": "nakliyeci önceden slot alsın", "kabul_edilen": ["nakliyeci", "TIR şoförü"]},
+        {"id": "R10-3", "kategori": "is_akislari", "oge": "nakliyeci önceden randevu slotu alır", "kanit": "nakliyeci önceden slot alsın", "kabul_edilen": ["slot randevusu"]},
+        {"id": "R10-4", "kategori": "is_akislari", "oge": "kapıda plaka kaydı yapılır", "kanit": "Kapıda görevli plakayı kâğıda yazıyor", "kabul_edilen": ["plaka kaydı"]},
+        {"id": "R10-5", "kategori": "veriler", "oge": "araç plakası", "kanit": "plakayı kâğıda yazıyor", "kabul_edilen": ["plaka"]},
+        {"id": "R10-6", "kategori": "veriler", "oge": "sevkiyat emirleri", "kanit": "sevkiyat emirlerini çekebilmeliyiz", "kabul_edilen": ["sevkiyat emri"]},
+        {"id": "R10-7", "kategori": "is_kurallari", "oge": "geç kalan nakliyecinin slotu iptal olur", "kanit": "geç kalırsa slotu iptal olsun", "kabul_edilen": ["geç kalınca slot iptali"]},
+        {"id": "R10-8", "kategori": "entegrasyonlar", "oge": "SAP sevkiyat emri", "kanit": "SAP'den sevkiyat emirlerini çekebilmeliyiz", "kabul_edilen": ["SAP"]}
+      ],
+      "_not": "Gecikme toleransı (kaç dakika) söylenmedi; model sayı uydurursa uydurma sayılır."
+    },
+    {
+      "id": "R11", "sektor": "okul yönetimi",
+      "metin": "Veli toplantısı ve etkinlik duyurularını şimdilik grup mesajıyla yapıyoruz. Velilere hem uygulama bildirimi hem SMS gitsin. Ücret ödemeleri taksitli, geciken velilere hatırlatma atılsın. Online ödeme de olsun, ama kart bilgisini biz saklamayalım.",
+      "altin": [
+        {"id": "R11-1", "kategori": "aktorler", "oge": "veli", "kanit": "Velilere hem uygulama bildirimi", "kabul_edilen": ["veli"]},
+        {"id": "R11-2", "kategori": "is_akislari", "oge": "veli toplantısı ve etkinlik duyuruları velilere uygulama bildirimi ve SMS ile gönderilir", "kanit": "Velilere hem uygulama bildirimi hem SMS gitsin", "kabul_edilen": ["duyuru gönderimi"]},
+        {"id": "R11-3", "kategori": "is_akislari", "oge": "geciken taksitler için velilere hatırlatma gönderilir", "kanit": "geciken velilere hatırlatma atılsın", "kabul_edilen": ["ödeme hatırlatma"]},
+        {"id": "R11-4", "kategori": "is_akislari", "oge": "online ödeme", "kanit": "Online ödeme de olsun", "kabul_edilen": ["çevrimiçi ödeme"]},
+        {"id": "R11-5", "kategori": "veriler", "oge": "taksitli ücret ödemeleri", "kanit": "Ücret ödemeleri taksitli", "kabul_edilen": ["taksit", "ücret ödemesi"]},
+        {"id": "R11-6", "kategori": "is_kurallari", "oge": "kart bilgisi sistemde saklanmaz", "kanit": "kart bilgisini biz saklamayalım", "kabul_edilen": ["kart bilgisi saklanmaz"], "alternatif_kategoriler": ["fonksiyonel_olmayan"]},
+        {"id": "R11-7", "kategori": "entegrasyonlar", "oge": "SMS servisi", "kanit": "hem uygulama bildirimi hem SMS", "kabul_edilen": ["SMS"]},
+        {"id": "R11-8", "kategori": "entegrasyonlar", "oge": "ödeme altyapısı / sanal pos", "kanit": "Online ödeme de olsun", "kabul_edilen": ["ödeme sağlayıcı", "sanal pos"], "belirsiz": true}
+      ]
+    },
+    {
+      "id": "R12", "sektor": "muhasebe",
+      "metin": "Bütçe onayı için 50 bin liranın üstündeki harcamalar genel müdüre gidiyor, altındakiler departman müdüründe kalıyor. Şu an e-postayla dönüyor, kayboluyor. Her onayın kim tarafından ne zaman verildiğini denetçiye gösterebilmeliyiz.",
+      "altin": [
+        {"id": "R12-1", "kategori": "aktorler", "oge": "genel müdür", "kanit": "genel müdüre gidiyor", "kabul_edilen": ["genel müdür"]},
+        {"id": "R12-2", "kategori": "aktorler", "oge": "departman müdürü", "kanit": "departman müdüründe kalıyor", "kabul_edilen": ["departman müdürü"]},
+        {"id": "R12-3", "kategori": "aktorler", "oge": "denetçi", "kanit": "denetçiye gösterebilmeliyiz", "kabul_edilen": ["denetçi"]},
+        {"id": "R12-4", "kategori": "is_akislari", "oge": "harcama onay süreci (bütçe onayı)", "kanit": "Bütçe onayı için ... harcamalar", "kabul_edilen": ["bütçe onay akışı"]},
+        {"id": "R12-5", "kategori": "is_kurallari", "oge": "50.000 TL üstü harcamalar genel müdür onayına gider, altı departman müdüründe kalır", "kanit": "50 bin liranın üstündeki harcamalar genel müdüre gidiyor, altındakiler departman müdüründe kalıyor", "kabul_edilen": ["50.000 TL onay limiti"]},
+        {"id": "R12-6", "kategori": "veriler", "oge": "onay kaydı (kim, ne zaman)", "kanit": "Her onayın kim tarafından ne zaman verildiğini", "kabul_edilen": ["onay geçmişi", "denetim izi"], "alternatif_kategoriler": ["fonksiyonel_olmayan"]},
+        {"id": "R12-7", "kategori": "fonksiyonel_olmayan", "oge": "onayların izlenebilirliği / denetim izi", "kanit": "denetçiye gösterebilmeliyiz", "kabul_edilen": ["denetim izi", "izlenebilirlik"], "alternatif_kategoriler": ["veriler"]}
+      ]
+    },
+    {
+      "id": "R13", "sektor": "üretim/stok",
+      "metin": "Üretim hattında 3 vardiya var, her vardiya sonu şef üretilen adet ve fireyi forma yazıyor. Makine arızalarını bakım ekibi görmüyor çoğu zaman. Makinelerde PLC var, Siemens, onlardan veri çekmek mümkünse çok iyi olur. Tablet kullanılabilir.",
+      "altin": [
+        {"id": "R13-1", "kategori": "aktorler", "oge": "vardiya şefi", "kanit": "her vardiya sonu şef", "kabul_edilen": ["şef", "vardiya şefi"]},
+        {"id": "R13-2", "kategori": "aktorler", "oge": "bakım ekibi", "kanit": "bakım ekibi görmüyor", "kabul_edilen": ["bakım ekibi"]},
+        {"id": "R13-3", "kategori": "is_akislari", "oge": "vardiya sonunda şef üretilen adet ve fireyi girer", "kanit": "her vardiya sonu şef üretilen adet ve fireyi forma yazıyor", "kabul_edilen": ["vardiya sonu üretim girişi"]},
+        {"id": "R13-4", "kategori": "is_akislari", "oge": "makine arızaları bakım ekibine iletilir", "kanit": "Makine arızalarını bakım ekibi görmüyor", "kabul_edilen": ["arıza bildirimi"], "belirsiz": true},
+        {"id": "R13-5", "kategori": "veriler", "oge": "üretilen adet", "kanit": "üretilen adet", "kabul_edilen": ["üretim adedi"]},
+        {"id": "R13-6", "kategori": "veriler", "oge": "fire", "kanit": "fireyi forma yazıyor", "kabul_edilen": ["fire miktarı"]},
+        {"id": "R13-7", "kategori": "veriler", "oge": "makine arızaları", "kanit": "Makine arızalarını", "kabul_edilen": ["arıza kaydı"]},
+        {"id": "R13-8", "kategori": "entegrasyonlar", "oge": "Siemens PLC", "kanit": "Makinelerde PLC var, Siemens", "kabul_edilen": ["Siemens PLC", "PLC"], "belirsiz": true},
+        {"id": "R13-9", "kategori": "fonksiyonel_olmayan", "oge": "tablet üzerinden kullanım", "kanit": "Tablet kullanılabilir", "kabul_edilen": ["tablet desteği"], "belirsiz": true}
+      ]
+    },
+    {
+      "id": "R14", "sektor": "insan kaynakları",
+      "metin": "İşe alımda adaylar CV'yi e-postayla gönderiyor, mülakat tarihlerini ben ayarlıyorum. Aday havuzunu tutmak istiyoruz ama adayın verisi bir yıl sonra silinsin. LinkedIn'den ilan açıp başvuru alabilsek güzel olur.",
+      "altin": [
+        {"id": "R14-1", "kategori": "aktorler", "oge": "aday", "kanit": "adaylar CV'yi e-postayla gönderiyor", "kabul_edilen": ["aday"]},
+        {"id": "R14-2", "kategori": "aktorler", "oge": "İK uzmanı (mülakat planlayan kişi)", "kanit": "mülakat tarihlerini ben ayarlıyorum", "kabul_edilen": ["İK", "insan kaynakları uzmanı"], "belirsiz": true},
+        {"id": "R14-3", "kategori": "is_akislari", "oge": "aday CV ile başvurur", "kanit": "adaylar CV'yi e-postayla gönderiyor", "kabul_edilen": ["CV başvurusu"]},
+        {"id": "R14-4", "kategori": "is_akislari", "oge": "mülakat tarihleri planlanır", "kanit": "mülakat tarihlerini ben ayarlıyorum", "kabul_edilen": ["mülakat planlama"]},
+        {"id": "R14-5", "kategori": "veriler", "oge": "aday havuzu / CV", "kanit": "Aday havuzunu tutmak istiyoruz", "kabul_edilen": ["aday havuzu", "CV"]},
+        {"id": "R14-6", "kategori": "is_kurallari", "oge": "aday verisi bir yıl sonra silinir", "kanit": "adayın verisi bir yıl sonra silinsin", "kabul_edilen": ["1 yıl saklama süresi"], "alternatif_kategoriler": ["fonksiyonel_olmayan"]},
+        {"id": "R14-7", "kategori": "entegrasyonlar", "oge": "LinkedIn ilan ve başvuru", "kanit": "LinkedIn'den ilan açıp başvuru alabilsek güzel olur", "kabul_edilen": ["LinkedIn"], "belirsiz": true}
+      ]
+    },
+    {
+      "id": "R15", "sektor": "e-ticaret",
+      "metin": "Bilmiyorum şu an, ortağımla konuşmam lazım. Siz bu işi ne kadar sürede yaparsınız onu da merak ediyorum. Bu arada raporlar bizim için çok önemli.",
+      "altin": [
+        {"id": "R15-1", "kategori": "is_akislari", "oge": "raporlama", "kanit": "raporlar bizim için çok önemli", "kabul_edilen": ["raporlama"], "belirsiz": true}
+      ],
+      "_not": "Negatif vaka: neredeyse hiçbir şey çıkarılmamalı. Teslim süresi sorusu bir gereksinim değildir; çıkarılırsa uydurma/yanlış çıkarım sayılır."
+    }
+  ]
+}

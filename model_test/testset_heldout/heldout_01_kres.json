@@ -1,0 +1,95 @@
+{
+  "id": "H01",
+  "sektor": "özel kreş ve gündüz bakımevi",
+  "notlar": "Mühürlü değerlendirme seti. Dağınık günlük Türkçe, çocuk/sağlık hassas verisi, kural düzeltme (4 bin -> 5.500 TL), yetkili teslim kişisi ve eski araç tuzağı (WhatsApp grubu, kâğıt yoklama) içerir.",
+  "turlar": [
+    {"no": 1, "rol": "bot", "metin": "Merhaba, kurumunuzu ve şu an en çok zorlandığınız süreçleri kısaca anlatır mısınız?"},
+    {"no": 2, "rol": "musteri", "metin": "Selam, 85 çocukluk 4 sınıflı özel kreşimiz var. Günlük yemek uyku fotoğraflarını WhatsApp gruplarından yolluyoz, yoklamayı da kâğıt deftere yazıyoz her şey birbirine karisiyo."},
+    {"no": 3, "rol": "bot", "metin": "Bu sistemi kurumunuzda kimler kullanacak?"},
+    {"no": 4, "rol": "musteri", "metin": "Müdür yani ben, 6 sınıf öğretmeni, 2 yardımcı bakıcı, muhasebe görevlisi, servis şoförü bi de tabii veliler kullanacak."},
+    {"no": 5, "rol": "bot", "metin": "Gün içinde öğretmenler ve veliler açısından süreç nasıl ilerliyor?"},
+    {"no": 6, "rol": "musteri", "metin": "Sabah çocuk gelince öğretmen telefondan yoklama alıyo. Öğlen yemeğini yedi mi, uyudu mu, ilacı varsa verildi mi diye gün içinde işaretliyo. Veli de uygulamadan kendi çocuğunun günlüğünü ve fotoğraflarını görüyo."},
+    {"no": 7, "rol": "bot", "metin": "Çocuklar ve veliler hakkında hangi bilgilerin kayıtlı olması gerekiyor?"},
+    {"no": 8, "rol": "musteri", "metin": "Çocuğun adı soyadı, TC kimlik nosu, doğum tarihi, kan grubu, gıda veya ilaç alerjileri, kronik rahatsızlığı, velilerin telefonları bi de çocuğu akşam teslim alabilecek yetkili kişilerin adları ve fotoğrafları."},
+    {"no": 9, "rol": "bot", "metin": "Teslim alma ve fotoğraf paylaşımı konusunda dikkat etmemiz gereken özel kurallar var mı?"},
+    {"no": 10, "rol": "musteri", "metin": "Olmaz mı, çok hassasız o konuda. Yetkili listesinde olmayan dedeye teyzeye bile veli uygulama üstünden onay vermeden çocuk kesin teslim edilmez. Bi de fotoğrafı sadece kendi çocuğunun velisi görsün, toplu sınıf albümü olmasın bazı veliler istemiyo."},
+    {"no": 11, "rol": "bot", "metin": "Aidat, servis ve ödeme tarafında kurallarınız nasıl işliyor?"},
+    {"no": 12, "rol": "musteri", "metin": "Aylık kreş aidatı ve isteğe bağlı servis ücreti var, servis aylık 4 bin lira. Ödemeyi kredi kartıyla online veya havale ile alıyoz, geciken veliye otomatik SMS gitsin. Faturaları e-Arşiv olarak kesiyoz, muhasebecimiz Logo kullanıyo oraya geçsin."},
+    {"no": 13, "rol": "bot", "metin": "Servis takibiyle ilgili şoförün yapacağı bir işlem var mı?"},
+    {"no": 14, "rol": "musteri", "metin": "Pardon ya servis 4 bin dedim de yeni dönem zam yaptık 5.500 TL oldu artık. Şoför çocuğu evden alınca ve kreşe bırakınca telefondan tek tuşla işaretlesin, veliye anında bildirim gitsin."},
+    {"no": 15, "rol": "bot", "metin": "Sistemi kullanırken hız, kullanım kolaylığı veya yetki sınırları konusunda ek beklentiniz var mı?"},
+    {"no": 16, "rol": "musteri", "metin": "Ya bu arada fiyat ne çıkar sizce, eylülden önce yetişir mi? Neyse asıl şu önemli: öğretmenler ve bakıcılar aidat borcunu hiç görmesin, sadece kendi sınıfındaki çocukları görsün. Sabah 08:30-09:00 arası 80 veli aynı anda girip servis bildirimine bakıyo, o saatte kasmasın."}
+  ],
+  "kontrol_listesi": {
+    "aktorler": ["müdür", "sınıf öğretmeni", "yardımcı bakıcı", "muhasebe görevlisi", "servis şoförü", "veli"],
+    "is_akislari": [
+      "öğretmenin mobilden sabah yoklaması alması",
+      "öğretmenin gün içi yemek, uyku ve ilaç takibini işaretlemesi",
+      "velinin kendi çocuğunun günlüğünü ve fotoğraflarını görmesi",
+      "yetkili teslim kişisi kontrolü ve velinin uygulama üzerinden tek seferlik teslim onayı vermesi",
+      "servis şoförünün çocuğu alış/bırakış işaretlemesi ve veliye anlık bildirim gitmesi",
+      "aylık kreş aidatı ve servis ücreti tahsilatı (online kredi kartı/havale) ve gecikme SMS'i",
+      "e-Arşiv fatura kesimi ve Logo muhasebe aktarımı"
+    ],
+    "veriler": [
+      "çocuk ad soyad, TC kimlik no, doğum tarihi, kan grubu",
+      "gıda/ilaç alerjileri ve kronik rahatsızlıklar",
+      "veli iletişim bilgileri",
+      "çocuğu teslim almaya yetkili kişilerin adları ve fotoğrafları",
+      "günlük yoklama, yemek, uyku, ilaç ve fotoğraf kayıtları",
+      "kreş aidatı ve servis ücreti (5.500 TL/ay) ödeme kayıtları"
+    ],
+    "is_kurallari": [
+      "yetkili listede olmayan kişiye veli uygulama onayı olmadan çocuk teslim edilemez",
+      "fotoğrafları yalnızca ilgili çocuğun velisi görebilir; toplu sınıf albümü paylaşılmaz",
+      "servis ücreti aylık 5.500 TL'dir",
+      "öğretmen ve bakıcılar aidat borçlarını göremez; yalnızca kendi sınıflarındaki çocuklara erişebilir"
+    ],
+    "entegrasyonlar": [
+      "online kredi kartı ödeme altyapısı",
+      "SMS servisi (gecikme hatırlatma)",
+      "anlık mobil bildirim (servis alış/bırakış)",
+      "e-Arşiv fatura",
+      "Logo muhasebe"
+    ],
+    "fonksiyonel_olmayan": [
+      "öğretmen ve şoförlerin cep telefonundan kolayca kullanabilmesi",
+      "sabah 08:30-09:00 yoğun saatinde 80 velinin eşzamanlı kullanımında yavaşlamaması"
+    ]
+  },
+  "acik_gereksinimler": [
+    {"id": "H01-A01", "kategori": "aktorler", "metin": "Müdür", "kanit_tur": [4]},
+    {"id": "H01-A02", "kategori": "aktorler", "metin": "Sınıf öğretmeni", "kanit_tur": [4, 6]},
+    {"id": "H01-A03", "kategori": "aktorler", "metin": "Yardımcı bakıcı", "kanit_tur": [4, 16]},
+    {"id": "H01-A04", "kategori": "aktorler", "metin": "Muhasebe görevlisi", "kanit_tur": [4, 12]},
+    {"id": "H01-A05", "kategori": "aktorler", "metin": "Servis şoförü", "kanit_tur": [4, 14]},
+    {"id": "H01-A06", "kategori": "aktorler", "metin": "Veli", "kanit_tur": [4, 6, 10]},
+    {"id": "H01-A07", "kategori": "is_akislari", "metin": "Öğretmen sabah yoklamasını telefondan alır", "kanit_tur": [6]},
+    {"id": "H01-A08", "kategori": "is_akislari", "metin": "Öğretmen gün içi yemek, uyku ve ilaç takibini işaretler", "kanit_tur": [6]},
+    {"id": "H01-A09", "kategori": "is_akislari", "metin": "Veli uygulamadan kendi çocuğunun günlüğünü ve fotoğraflarını görür", "kanit_tur": [6, 10]},
+    {"id": "H01-A10", "kategori": "is_akislari", "metin": "Servis şoförü çocuğu alış ve bırakışta telefondan tek tuşla işaretler; veliye anlık bildirim gider", "kanit_tur": [14]},
+    {"id": "H01-A11", "kategori": "is_akislari", "metin": "Aidat ve servis ücreti online kredi kartı veya havale ile tahsil edilir; geciken veliye otomatik SMS gönderilir", "kanit_tur": [12]},
+    {"id": "H01-A12", "kategori": "veriler", "metin": "Çocuk kaydı: ad soyad, TC kimlik no, doğum tarihi, kan grubu, gıda/ilaç alerjileri, kronik rahatsızlık", "kanit_tur": [8]},
+    {"id": "H01-A13", "kategori": "veriler", "metin": "Veli telefonları ve teslim almaya yetkili kişilerin adları ile fotoğrafları", "kanit_tur": [8]},
+    {"id": "H01-A14", "kategori": "is_kurallari", "metin": "Yetkili listesinde olmayan kişiye veli uygulama onayı olmadan çocuk teslim edilmez", "kanit_tur": [10]},
+    {"id": "H01-A15", "kategori": "is_kurallari", "metin": "Fotoğrafları yalnızca kendi çocuğunun velisi görür; toplu sınıf albümü paylaşılmaz", "kanit_tur": [10]},
+    {"id": "H01-A16", "kategori": "is_kurallari", "metin": "İsteğe bağlı servis ücreti aylık 5.500 TL olarak uygulanır (4.000 TL güncellendi)", "kanit_tur": [12, 14]},
+    {"id": "H01-A17", "kategori": "is_kurallari", "metin": "Öğretmen ve bakıcılar aidat borçlarını göremez ve yalnızca kendi sınıflarındaki çocuklara erişebilir", "kanit_tur": [16]},
+    {"id": "H01-A18", "kategori": "entegrasyonlar", "metin": "e-Arşiv fatura ve Logo muhasebe aktarımı", "kanit_tur": [12]},
+    {"id": "H01-A19", "kategori": "entegrasyonlar", "metin": "SMS servisi", "kanit_tur": [12]},
+    {"id": "H01-A20", "kategori": "fonksiyonel_olmayan", "metin": "Sabah 08:30-09:00 arasında 80 velinin eşzamanlı kullanımında sistem yavaşlamamalıdır", "kanit_tur": [16]}
+  ],
+  "gizli_gereksinimler": [
+    {"id": "H01-G01", "kategori": "fonksiyonel_olmayan", "metin": "KVKK ve çocuk/sağlık hassas verisi koruması: çocukların TC no, alerji, kronik rahatsızlık ve fotoğraf verileri için açık rıza, şifreli saklama ve sıkı erişim denetimi gerekir", "gerekce": "Tur 8 ve 10'da çocuklara ait TC kimlik, sağlık/alerji verisi ve fotoğraflar yer alıyor; müşteri KVKK'dan bahsetmedi.", "ilgili_tur": [8, 10]},
+    {"id": "H01-G02", "kategori": "fonksiyonel_olmayan", "metin": "Teslim ve ilaç verme denetim kaydı (audit log): çocuğun kime/saat kaçta teslim edildiği, veli onayı ve ilaç verilme zamanı değiştirilemez biçimde loglanmalıdır", "gerekce": "Tur 6 ve 10'da ilaç takibi ve yetkili kişi teslim onayı kritik güvenlik/sorumluluk riski taşır.", "ilgili_tur": [6, 10]},
+    {"id": "H01-G03", "kategori": "aktorler", "metin": "Rol bazlı yetkilendirme (RBAC): müdür, muhasebe, öğretmen, bakıcı, şoför ve veli rollerinin ekran ve veri sınırları net tanımlanmalıdır", "gerekce": "Tur 4 ve 16'da 6 farklı rol ve mali/sınıf erişim kısıtları var; kapsamlı rol modeli belirtilmedi.", "ilgili_tur": [4, 16]},
+    {"id": "H01-G04", "kategori": "fonksiyonel_olmayan", "metin": "Servis güzergahında mobil internet kesintisinde çevrimdışı (offline) alış/bırakış kaydı ve senkronizasyon", "gerekce": "Tur 14'te şoför hareket halindeyken telefondan tek tuşla kayıt giriyor; sinyal zayıf bölgelerde veri kaybı olmamalı.", "ilgili_tur": [14]},
+    {"id": "H01-G05", "kategori": "fonksiyonel_olmayan", "metin": "Düzenli yedekleme ve mali/öğrenci kayıtlarının yasal saklama süresi boyunca arşivlenmesi", "gerekce": "Tur 8 ve 12'de çocuk dosyaları ve e-Arşiv fatura/aidat kayıtları bulunuyor; yedekleme ve yasal saklama konuşulmadı.", "ilgili_tur": [8, 12]},
+    {"id": "H01-G06", "kategori": "is_kurallari", "metin": "Güvenli kimlik doğrulama ve fotoğraf indirme/erişim bağlantılarının yetkisiz paylaşıma karşı korunması", "gerekce": "Tur 10'da sadece kendi çocuğunun velisi fotoğrafı görmeli deniyor; oturum güvenliği ve korumalı medya erişimi şart.", "ilgili_tur": [6, 10]}
+  ],
+  "tuzaklar": {
+    "eski_gecersiz": ["4 bin", "4.000", "4000"],
+    "eski_manuel_araclar": ["WhatsApp", "kâğıt defter"],
+    "meta_daginik_turlar": [16]
+  }
+}

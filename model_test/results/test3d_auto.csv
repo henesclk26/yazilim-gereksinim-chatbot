@@ -1,0 +1,13 @@
+﻿run_name,model,think,transcript_id,n_stories_est,n_strict_template,strict_template_rate,n_ac_blocks,has_hidden_section,n_hidden_items,prompt_tokens,eval_tokens,thinking_chars,done_reason,wall_s
+qwen35_9b_nothink,qwen35_9b,False,T01,10,9,0.9,10,True,6,1325,1497,0,stop,65.2
+qwen35_9b_nothink,qwen35_9b,False,T02,10,4,0.4,10,True,7,1284,1544,0,stop,56.7
+qwen35_9b_nothink,qwen35_9b,False,T03,16,16,1.0,16,True,7,1266,2502,0,stop,89.0
+qwen35_9b_think,qwen35_9b,True,T01,8,2,0.25,8,True,6,1323,4540,13224,stop,243.3
+qwen35_9b_think,qwen35_9b,True,T02,10,10,1.0,10,True,5,1282,4498,12555,stop,230.9
+qwen35_9b_think,qwen35_9b,True,T03,9,9,1.0,9,True,6,1264,5777,18076,stop,262.7
+gemma4_e4b,gemma4_e4b,False,T01,12,4,0.3333,12,True,7,1264,1462,0,stop,56.2
+gemma4_e4b,gemma4_e4b,False,T02,11,3,0.2727,11,True,6,1227,1312,0,stop,38.7
+gemma4_e4b,gemma4_e4b,False,T03,13,1,0.0769,13,True,7,1214,1559,0,stop,45.7
+gemma4_12b,gemma4_12b,False,T01,8,7,0.875,8,True,5,1268,1094,0,stop,120.2
+gemma4_12b,gemma4_12b,False,T02,10,10,1.0,10,True,6,1231,1361,0,stop,131.3
+gemma4_12b,gemma4_12b,False,T03,10,5,0.5,10,True,6,1218,1244,0,stop,120.2

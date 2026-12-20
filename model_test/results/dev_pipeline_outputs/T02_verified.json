@@ -1,0 +1,456 @@
+{
+  "user_stories": [
+    {
+      "id": "US-1",
+      "aktor": "Operasyon uzmanı",
+      "amac": "müşteri taleplerini sisteme işlemek",
+      "ozellik": "müşteri talebi üzerinden sevkiyat kaydı oluşturmak",
+      "cumle": "Bir Operasyon uzmanı olarak, müşteri taleplerini sisteme işlemek için müşteri talebi üzerinden sevkiyat kaydı oluşturmak istiyorum.",
+      "kabul_kriterleri": [
+        "Sevkiyat kaydı, koli barkodları ve araç kapasitesi verilerini içermelidir.",
+        "Sevkiyat kaydı oluşturulduğunda sistem, ilgili sevkiyatı takip edilebilir bir ID ile kaydetmelidir."
+      ],
+      "kanit": {
+        "kanit": "Müşteri telefonla ya da e-postayla talep gönderiyor, operasyon uzmanı sevkiyat kaydını açıyor.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          4
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-2",
+      "aktor": "Dispeçer",
+      "amac": "sevkiyat gereksinimlerini karşılayacak en uygun kaynakları belirlemek",
+      "ozellik": "sevkiyat kaydına uygun araç ve şoför ataması gerçekleştirmek",
+      "cumle": "Bir Dispeçer olarak, sevkiyat gereksinimlerini karşılayacak en uygun kaynakları belirlemek için sevkiyat kaydına uygun araç ve şoför ataması gerçekleştirmek istiyorum.",
+      "kabul_kriterleri": [
+        "Soğuk zincir yükleri yalnızca frigorifik araca atanmalıdır.",
+        "Şoför ataması yapılırken şoförün o günkü çalışma durumu kontrol edilmelidir."
+      ],
+      "kanit": {
+        "kanit": "Sonra dispeçer araç ve şoför atıyor.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          4
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": true
+    },
+    {
+      "id": "US-3",
+      "aktor": "Depocu",
+      "amac": "yükleme sürecini güvenli bir şekilde kaydetmek",
+      "ozellik": "kolileri barkod okutarak araca yüklemek ve hasarı fotoğraflamak",
+      "cumle": "Bir Depocu olarak, yükleme sürecini güvenli bir şekilde kaydetmek için kolileri barkod okutarak araca yüklemek ve hasarı fotoğraflamak istiyorum.",
+      "kabul_kriterleri": [
+        "Her koli barkod okutulduğunda sevkiyat kaydına işlenmelidir.",
+        "Hasarlı veya eksik koli durumları, yükleme anında fotoğraf ile belgelenmelidir."
+      ],
+      "kanit": {
+        "kanit": "Depocu barkodlu kolileri okutup araca yüklüyor. Eksik ya da hasarlı koli olursa fotoğrafını çekiyor.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          8
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-4",
+      "aktor": "Şoför",
+      "amac": "sevkiyatın durumunu anlık bildirmek",
+      "ozellik": "mobil uygulama üzerinden 'yola çıktım' ve 'teslim ettim' durumlarını işaretlemek",
+      "cumle": "Bir Şoför olarak, sevkiyatın durumunu anlık bildirmek için mobil uygulama üzerinden 'yola çıktım' ve 'teslim ettim' durumlarını işaretlemek istiyorum.",
+      "kabul_kriterleri": [
+        "Şoför uygulaması Android işletim sistemini desteklemelidir.",
+        "Durum güncellemeleri, sevkiyat kaydında anlık olarak görünmelidir."
+      ],
+      "kanit": {
+        "kanit": "Şoför de telefondan 'yola çıktım', 'teslim ettim' tuşlarına bassın.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          10
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-5",
+      "aktor": "Müşteri ve alıcı",
+      "amac": "teslimat sürecini dijitalleştirmek",
+      "ozellik": "teslimatta mobil cihazından dijital imza ile teslimatı onaylamak",
+      "cumle": "Bir Müşteri ve alıcı olarak, teslimat sürecini dijitalleştirmek için teslimatta mobil cihazından dijital imza ile teslimatı onaylamak istiyorum.",
+      "kabul_kriterleri": [
+        "Dijital imza, sevkiyat kaydında teslimat kanıtı olarak saklanmalıdır.",
+        "Teslimat onayı, sevkiyatın durumunu 'teslim edildi' olarak güncellemelidir."
+      ],
+      "kanit": {
+        "kanit": "Alıcı telefonda imza atsın, kâğıt irsaliye kalksın.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          12
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-6",
+      "aktor": "Müşteri ve alıcı",
+      "amac": "sevkiyatın konumunu anlık takip etmek",
+      "ozellik": "web takip linki üzerinden sevkiyatın aracını canlı izlemek",
+      "cumle": "Bir Müşteri ve alıcı olarak, sevkiyatın konumunu anlık takip etmek için web takip linki üzerinden sevkiyatın aracını canlı izlemek istiyorum.",
+      "kabul_kriterleri": [
+        "Takip linki, sevkiyatın güncel konumunu Mobiliz entegrasyonu ile göstermelidir.",
+        "Takip linki, sevkiyatın tüm aşamalarını (yola çıkış, teslimat vb.) göstermelidir."
+      ],
+      "kanit": {
+        "kanit": "Müşteri takip linkinden aracı görebilsin.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          10,
+          20
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-7",
+      "aktor": "Satış müdürü",
+      "amac": "fiyatlandırma politikalarını yönetmek",
+      "ozellik": "anlaşmalı müşterilere özel fiyat listelerini değiştirmek",
+      "cumle": "Bir Satış müdürü olarak, fiyatlandırma politikalarını yönetmek için anlaşmalı müşterilere özel fiyat listelerini değiştirmek istiyorum.",
+      "kabul_kriterleri": [
+        "Fiyatlandırma, kilo, desi ve mesafeye göre hesaplanmalıdır.",
+        "Fiyat listesi değişiklikleri, denetim kaydında (kim/ne zaman) loglanmalıdır."
+      ],
+      "kanit": {
+        "kanit": "Fiyat listesini sadece satış müdürü değiştirebilsin.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          20
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-8",
+      "aktor": "Müşteri ve alıcı",
+      "amac": "sevkiyat geçmişini kontrol etmek",
+      "ozellik": "sadece kendi sevkiyatlarına ait kayıtları görüntülemek",
+      "cumle": "Bir Müşteri ve alıcı olarak, sevkiyat geçmişini kontrol etmek için sadece kendi sevkiyatlarına ait kayıtları görüntülemek istiyorum.",
+      "kabul_kriterleri": [
+        "Müşteri, sisteme giriş yaptığında sadece kendi sevkiyatlarını filtreleyebilmelidir.",
+        "Sevkiyat detayları, koli barkodları ve teslimat imzası bilgilerini içermelidir."
+      ],
+      "kanit": {
+        "kanit": "Müşteri sadece kendi sevkiyatlarını görebilsin.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          4,
+          10,
+          20
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-9",
+      "aktor": "Satış müdürü",
+      "amac": "finansal süreçleri otomatikleştirmek",
+      "ozellik": "ay sonunda müşterilere toplu fatura kesmek ve muhasebe sistemine aktarmak",
+      "cumle": "Bir Satış müdürü olarak, finansal süreçleri otomatikleştirmek için ay sonunda müşterilere toplu fatura kesmek ve muhasebe sistemine aktarmak istiyorum.",
+      "kabul_kriterleri": [
+        "Toplu fatura kesimi, sevkiyat kayıtlarındaki nihai fiyatlandırmaya dayanmalıdır.",
+        "Fatura verileri, Mikro muhasebe entegrasyonu ile otomatik aktarılmalıdır."
+      ],
+      "kanit": {
+        "kanit": "Ay sonunda müşteriye toplu fatura kesilir, Mikro muhasebe programına aktarılsın.",
+        "dogrulandi": true,
+        "skor": 0.875,
+        "kaynak_turlar": [
+          14
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-10",
+      "aktor": "Operasyon uzmanı",
+      "amac": "performans metriklerini izlemek",
+      "ozellik": "aylık raporlar aracılığıyla araç başına gelir, gecikme ve hasar oranlarını analiz etmek",
+      "cumle": "Bir Operasyon uzmanı olarak, performans metriklerini izlemek için aylık raporlar aracılığıyla araç başına gelir, gecikme ve hasar oranlarını analiz etmek istiyorum.",
+      "kabul_kriterleri": [
+        "Raporlar, araç bazında toplam geliri göstermelidir.",
+        "Gecikmeli teslimat oranı, belirlenen zaman çizelgesine göre hesaplanmalıdır."
+      ],
+      "kanit": {
+        "kanit": "Aylık olarak araç başına gelir, gecikmeli teslimat oranı ve hasar oranı.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          16
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-11",
+      "aktor": "Şoför",
+      "amac": "alıcı yoksa teslimatı tekrar denemek",
+      "ozellik": "alıcı bulunamazsa iki kez daha deneme",
+      "cumle": "Bir Şoför olarak, alıcı yoksa teslimatı tekrar denemek için alıcı bulunamazsa iki kez daha deneme istiyorum.",
+      "kabul_kriterleri": [
+        "Alıcı yoksa şoför iki kez daha deneme",
+        "Yük depoya iade edilmeli"
+      ],
+      "kanit": {
+        "kanit": "Alıcı yoksa şoför iki kez daha dener, olmazsa yük depoya iade edilir",
+        "dogrulandi": true,
+        "skor": 0.936,
+        "kaynak_turlar": [
+          12
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": true,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-12",
+      "aktor": "Şoför",
+      "amac": "teslimat sürecini dijitalleştirmek",
+      "ozellik": "alıcının mobil cihazından dijital imza onayı almak",
+      "cumle": "Bir Şoför olarak, teslimat sürecini dijitalleştirmek için alıcının mobil cihazından dijital imza onayı almak istiyorum.",
+      "kabul_kriterleri": [
+        "Alıcı telefonda dijital imza atmalı",
+        "Kâğıt irsaliye kalkmalı"
+      ],
+      "kanit": {
+        "kanit": "Alıcı teslimatta telefonda dijital imza atar (kâğıt irsaliye kalkar)",
+        "dogrulandi": true,
+        "skor": 0.608,
+        "kaynak_turlar": [
+          12
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": true,
+      "totoloji_onarildi": true
+    },
+    {
+      "id": "US-13",
+      "aktor": "Satış müdürü",
+      "amac": "satış stratejilerini fiyatlandırma üzerinden optimize etmek",
+      "ozellik": "fiyat listesi üzerinde düzenleme yapabilmek",
+      "cumle": "Bir Satış müdürü olarak, satış stratejilerini fiyatlandırma üzerinden optimize etmek için fiyat listesi üzerinde düzenleme yapabilmek istiyorum.",
+      "kabul_kriterleri": [
+        "Ofiste 15 kişi",
+        "60 şoför"
+      ],
+      "kanit": {
+        "kanit": "Fiyat listesini sadece satış müdürü değiştirebilsin.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          20
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": true,
+      "totoloji_onarildi": true
+    }
+  ],
+  "gizli_gereksinimler": [
+    {
+      "id": "GR-1",
+      "baslik": "Kişisel Veri Güvenliği ve KVKK Uyumu",
+      "aciklama": "Alıcı ve şoförlerin TC kimlik numarası, telefon, adres ve dijital imza gibi kişisel/özel nitelikli verileri, KVKK gereği şifreli saklanmalı ve erişimi sıkı denetim altında tutulmalıdır.",
+      "tetikleyici_kural": "kvkk_hassas_veri",
+      "kanit": {
+        "kanit": "Alıcı telefonda imza atsın, kâğıt irsaliye kalksın.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          12
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-2",
+      "baslik": "Rol Bazlı Erişim Kontrolü (RBAC)",
+      "aciklama": "Sistemdeki tüm kullanıcı rolleri (Operasyon Uzmanı, Dispeçer, Şoför, Satış Müdürü vb.) için ekran ve veri erişim sınırları kesin olarak ayrıştırılmalıdır. Örneğin, Müşteri sadece kendi sevkiyatlarını görebilmelidir.",
+      "tetikleyici_kural": "rbac_yetkilendirme",
+      "kanit": {
+        "kanit": "Müşteri sadece kendi sevkiyatlarını görebilsin.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          4,
+          10,
+          20
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-3",
+      "baslik": "Değişmez Denetim Kaydı (Audit Log)",
+      "aciklama": "Fiyat listesi değişiklikleri, sevkiyat durum güncellemeleri (teslim/teslim alma) ve hasar fotoğrafları gibi kritik işlemler, kimin, ne zaman ve hangi eski/yeni değerle değiştirdiğini gösteren değiştirilemez loglanmalıdır.",
+      "tetikleyici_kural": "denetim_kaydi_audit",
+      "kanit": {
+        "kanit": "Fiyat listesini sadece satış müdürü değiştirebilsin.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          20
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-4",
+      "baslik": "Kaynak Çakışma Kontrolü",
+      "aciklama": "Dispeçer ve Operasyon Uzmanı aynı anda araç veya şoför ataması yaparken, aynı kaynağın çifte rezervasyon veya veri çakışması yaşaması engellenmelidir.",
+      "tetikleyici_kural": "eszamanlilik_cakisma",
+      "kanit": {
+        "kanit": "Sonra dispeçer araç ve şoför atıyor.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          4,
+          10
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-5",
+      "baslik": "Çevrimdışı Çalışma ve Senkronizasyon",
+      "aciklama": "Şoförlerin Android uygulaması, internetin çekmediği şehirler arası güzergahlarda (yol/depocu) kayıtları yerel olarak tutmalı ve bağlantı geldiğinde çakışmasız senkronize etmelidir.",
+      "tetikleyici_kural": "cevrimdisi_senkronizasyon",
+      "kanit": {
+        "kanit": "Şoförler Android telefon kullanacak ama yol güzergâhında internet çekmeyen yerler çok.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          18
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-6",
+      "baslik": "Yasal Belge Arşivleme ve Muhasebe Entegrasyonu",
+      "aciklama": "Sevkiyat bazlı kesilen faturalar ve dijital imza ile oluşturulan irsaliyeler, mevzuat gereği yasal süre boyunca silinemez biçimde arşivlenmeli ve Mikro muhasebe ile entegre edilmelidir.",
+      "tetikleyici_kural": "yasal_saklama_arsiv",
+      "kanit": {
+        "kanit": "Ay sonunda müşteriye toplu fatura kesilir, Mikro muhasebe programına aktarılsın.",
+        "dogrulandi": true,
+        "skor": 0.875,
+        "kaynak_turlar": [
+          14
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    }
+  ],
+  "markdown": "## User Story Listesi\n\n### US-1\nBir Operasyon uzmanı olarak, müşteri taleplerini sisteme işlemek için müşteri talebi üzerinden sevkiyat kaydı oluşturmak istiyorum.\nKabul Kriterleri:\n- Sevkiyat kaydı, koli barkodları ve araç kapasitesi verilerini içermelidir.\n- Sevkiyat kaydı oluşturulduğunda sistem, ilgili sevkiyatı takip edilebilir bir ID ile kaydetmelidir.\n> **Kanıt (Doğrulandı — Tur 4):** \"Müşteri telefonla ya da e-postayla talep gönderiyor, operasyon uzmanı sevkiyat kaydını açıyor.\"\n\n### US-2\nBir Dispeçer olarak, sevkiyat gereksinimlerini karşılayacak en uygun kaynakları belirlemek için sevkiyat kaydına uygun araç ve şoför ataması gerçekleştirmek istiyorum.\nKabul Kriterleri:\n- Soğuk zincir yükleri yalnızca frigorifik araca atanmalıdır.\n- Şoför ataması yapılırken şoförün o günkü çalışma durumu kontrol edilmelidir.\n> **Kanıt (Doğrulandı — Tur 4):** \"Sonra dispeçer araç ve şoför atıyor.\"\n\n### US-3\nBir Depocu olarak, yükleme sürecini güvenli bir şekilde kaydetmek için kolileri barkod okutarak araca yüklemek ve hasarı fotoğraflamak istiyorum.\nKabul Kriterleri:\n- Her koli barkod okutulduğunda sevkiyat kaydına işlenmelidir.\n- Hasarlı veya eksik koli durumları, yükleme anında fotoğraf ile belgelenmelidir.\n> **Kanıt (Doğrulandı — Tur 8):** \"Depocu barkodlu kolileri okutup araca yüklüyor. Eksik ya da hasarlı koli olursa fotoğrafını çekiyor.\"\n\n### US-4\nBir Şoför olarak, sevkiyatın durumunu anlık bildirmek için mobil uygulama üzerinden 'yola çıktım' ve 'teslim ettim' durumlarını işaretlemek istiyorum.\nKabul Kriterleri:\n- Şoför uygulaması Android işletim sistemini desteklemelidir.\n- Durum güncellemeleri, sevkiyat kaydında anlık olarak görünmelidir.\n> **Kanıt (Doğrulandı — Tur 10):** \"Şoför de telefondan 'yola çıktım', 'teslim ettim' tuşlarına bassın.\"\n\n### US-5\nBir Müşteri ve alıcı olarak, teslimat sürecini dijitalleştirmek için teslimatta mobil cihazından dijital imza ile teslimatı onaylamak istiyorum.\nKabul Kriterleri:\n- Dijital imza, sevkiyat kaydında teslimat kanıtı olarak saklanmalıdır.\n- Teslimat onayı, sevkiyatın durumunu 'teslim edildi' olarak güncellemelidir.\n> **Kanıt (Doğrulandı — Tur 12):** \"Alıcı telefonda imza atsın, kâğıt irsaliye kalksın.\"\n\n### US-6\nBir Müşteri ve alıcı olarak, sevkiyatın konumunu anlık takip etmek için web takip linki üzerinden sevkiyatın aracını canlı izlemek istiyorum.\nKabul Kriterleri:\n- Takip linki, sevkiyatın güncel konumunu Mobiliz entegrasyonu ile göstermelidir.\n- Takip linki, sevkiyatın tüm aşamalarını (yola çıkış, teslimat vb.) göstermelidir.\n> **Kanıt (Doğrulandı — Tur 10, Tur 20):** \"Müşteri takip linkinden aracı görebilsin.\"\n\n### US-7\nBir Satış müdürü olarak, fiyatlandırma politikalarını yönetmek için anlaşmalı müşterilere özel fiyat listelerini değiştirmek istiyorum.\nKabul Kriterleri:\n- Fiyatlandırma, kilo, desi ve mesafeye göre hesaplanmalıdır.\n- Fiyat listesi değişiklikleri, denetim kaydında (kim/ne zaman) loglanmalıdır.\n> **Kanıt (Doğrulandı — Tur 20):** \"Fiyat listesini sadece satış müdürü değiştirebilsin.\"\n\n### US-8\nBir Müşteri ve alıcı olarak, sevkiyat geçmişini kontrol etmek için sadece kendi sevkiyatlarına ait kayıtları görüntülemek istiyorum.\nKabul Kriterleri:\n- Müşteri, sisteme giriş yaptığında sadece kendi sevkiyatlarını filtreleyebilmelidir.\n- Sevkiyat detayları, koli barkodları ve teslimat imzası bilgilerini içermelidir.\n> **Kanıt (Doğrulandı — Tur 4, Tur 10, Tur 20):** \"Müşteri sadece kendi sevkiyatlarını görebilsin.\"\n\n### US-9\nBir Satış müdürü olarak, finansal süreçleri otomatikleştirmek için ay sonunda müşterilere toplu fatura kesmek ve muhasebe sistemine aktarmak istiyorum.\nKabul Kriterleri:\n- Toplu fatura kesimi, sevkiyat kayıtlarındaki nihai fiyatlandırmaya dayanmalıdır.\n- Fatura verileri, Mikro muhasebe entegrasyonu ile otomatik aktarılmalıdır.\n> **Kanıt (Doğrulandı — Tur 14):** \"Ay sonunda müşteriye toplu fatura kesilir, Mikro muhasebe programına aktarılsın.\"\n\n### US-10\nBir Operasyon uzmanı olarak, performans metriklerini izlemek için aylık raporlar aracılığıyla araç başına gelir, gecikme ve hasar oranlarını analiz etmek istiyorum.\nKabul Kriterleri:\n- Raporlar, araç bazında toplam geliri göstermelidir.\n- Gecikmeli teslimat oranı, belirlenen zaman çizelgesine göre hesaplanmalıdır.\n> **Kanıt (Doğrulandı — Tur 16):** \"Aylık olarak araç başına gelir, gecikmeli teslimat oranı ve hasar oranı.\"\n\n### US-11\nBir Şoför olarak, alıcı yoksa teslimatı tekrar denemek için alıcı bulunamazsa iki kez daha deneme istiyorum.\nKabul Kriterleri:\n- Alıcı yoksa şoför iki kez daha deneme\n- Yük depoya iade edilmeli\n> **Kanıt (Doğrulandı — Tur 12):** \"Alıcı yoksa şoför iki kez daha dener, olmazsa yük depoya iade edilir\"\n\n### US-12\nBir Şoför olarak, teslimat sürecini dijitalleştirmek için alıcının mobil cihazından dijital imza onayı almak istiyorum.\nKabul Kriterleri:\n- Alıcı telefonda dijital imza atmalı\n- Kâğıt irsaliye kalkmalı\n> **Kanıt (Doğrulandı — Tur 12):** \"Alıcı teslimatta telefonda dijital imza atar (kâğıt irsaliye kalkar)\"\n\n### US-13\nBir Satış müdürü olarak, satış stratejilerini fiyatlandırma üzerinden optimize etmek için fiyat listesi üzerinde düzenleme yapabilmek istiyorum.\nKabul Kriterleri:\n- Ofiste 15 kişi\n- 60 şoför\n> **Kanıt (Doğrulandı — Tur 20):** \"Fiyat listesini sadece satış müdürü değiştirebilsin.\"\n\n## Gizli Gereksinimler\n- **Kişisel Veri Güvenliği ve KVKK Uyumu:** Alıcı ve şoförlerin TC kimlik numarası, telefon, adres ve dijital imza gibi kişisel/özel nitelikli verileri, KVKK gereği şifreli saklanmalı ve erişimi sıkı denetim altında tutulmalıdır. *(Kural: `kvkk_hassas_veri`)*\n- **Rol Bazlı Erişim Kontrolü (RBAC):** Sistemdeki tüm kullanıcı rolleri (Operasyon Uzmanı, Dispeçer, Şoför, Satış Müdürü vb.) için ekran ve veri erişim sınırları kesin olarak ayrıştırılmalıdır. Örneğin, Müşteri sadece kendi sevkiyatlarını görebilmelidir. *(Kural: `rbac_yetkilendirme`)*\n- **Değişmez Denetim Kaydı (Audit Log):** Fiyat listesi değişiklikleri, sevkiyat durum güncellemeleri (teslim/teslim alma) ve hasar fotoğrafları gibi kritik işlemler, kimin, ne zaman ve hangi eski/yeni değerle değiştirdiğini gösteren değiştirilemez loglanmalıdır. *(Kural: `denetim_kaydi_audit`)*\n- **Kaynak Çakışma Kontrolü:** Dispeçer ve Operasyon Uzmanı aynı anda araç veya şoför ataması yaparken, aynı kaynağın çifte rezervasyon veya veri çakışması yaşaması engellenmelidir. *(Kural: `eszamanlilik_cakisma`)*\n- **Çevrimdışı Çalışma ve Senkronizasyon:** Şoförlerin Android uygulaması, internetin çekmediği şehirler arası güzergahlarda (yol/depocu) kayıtları yerel olarak tutmalı ve bağlantı geldiğinde çakışmasız senkronize etmelidir. *(Kural: `cevrimdisi_senkronizasyon`)*\n- **Yasal Belge Arşivleme ve Muhasebe Entegrasyonu:** Sevkiyat bazlı kesilen faturalar ve dijital imza ile oluşturulan irsaliyeler, mevzuat gereği yasal süre boyunca silinemez biçimde arşivlenmeli ve Mikro muhasebe ile entegre edilmelidir. *(Kural: `yasal_saklama_arsiv`)*\n",
+  "telemetry": {
+    "model": "gemma4:e4b-it-qat",
+    "think": true,
+    "total_wall_s": 86.46,
+    "initial_wall_s": 66.74,
+    "load_s": 0.02,
+    "tautology_fixes": 3,
+    "coverage_calls": 1,
+    "coverage_added_stories": 3,
+    "initial_missing_items": [
+      "[is_kurallari] Alıcı yoksa şoför iki kez daha dener, olmazsa yük depoya iade edilir",
+      "[fonksiyonel_olmayan] 15 ofis kullanıcısı ve 60 şoför; şoför uygulaması Android",
+      "[is_akislari] Alıcı teslimatta telefonda dijital imza atar (kâğıt irsaliye kalkar)"
+    ],
+    "remaining_missing_items": [],
+    "fired_hidden_triggers": [
+      "kvkk_hassas_veri",
+      "rbac_yetkilendirme",
+      "denetim_kaydi_audit",
+      "eszamanlilik_cakisma",
+      "cevrimdisi_senkronizasyon",
+      "yasal_saklama_arsiv"
+    ],
+    "verified_story_count": 13,
+    "unverified_story_count": 0,
+    "allowed_actors": [
+      "Operasyon uzmanı",
+      "Dispeçer",
+      "Şoför",
+      "Depocu",
+      "Müşteri ve alıcı",
+      "Satış müdürü"
+    ],
+    "eval_tokens_total": 3735
+  }
+}

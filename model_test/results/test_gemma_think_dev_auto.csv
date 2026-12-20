@@ -1,0 +1,6 @@
+﻿id,grup,total_wall_s,load_s,warm_wall_s,prompt_tokens,eval_tokens,gen_tps,thinking_chars,done_reason,json_ok,n_stories,n_hidden,strict_template_rate,bir_sistem_olarak,duzeltme_temiz
+T01,temiz_dev,55.32,8.38,46.94,1551,2495,59.9,4344,stop,True,8,6,1.0,0,
+T02,temiz_dev,49.1,0.01,49.09,1514,2785,59.8,4376,stop,True,11,6,1.0,1,
+T03,temiz_dev,58.84,0.01,58.83,1501,3353,59.6,6318,stop,True,11,6,1.0,0,
+M01,daginik_dev,48.51,0.01,48.5,2176,2720,59.3,4449,stop,True,10,6,1.0,2,True
+M02,daginik_dev,47.49,0.01,47.48,2224,2658,59.3,4304,stop,True,10,6,1.0,0,True

@@ -1,0 +1,93 @@
+{
+  "id": "H05",
+  "sektor": "optik ve gözlük mağazası (2 şubeli + ortak atölye)",
+  "notlar": "Mühürlü değerlendirme seti. Tıbbi gözlük reçetesi (sağlık verisi), SGK/Medula entegrasyonu, şubeler arası ortak stok çakışması, kural düzeltme (3 iş günü -> standart 2 / progresif 7 iş günü), sabırsız müşteri ve eski araç tuzağı (reçete klasörü, Excel) içerir.",
+  "turlar": [
+    {"no": 1, "rol": "bot", "metin": "Merhaba, optik mağazalarınızda işleyiş nasıl ve şu an hangi konularda zorlanıyorsunuz?"},
+    {"no": 2, "rol": "musteri", "metin": "Merhaba, 2 şubemiz ve arkada ortak bir cam kesim atölyemiz var. Reçeteleri klasörde tutuyoz, çerçeve stokunu Excel'de takip ediyoz. Bir şubede satılan çerçeveyi öbür şube stokta sanıp müşteriye söz veriyo, çok sıkıntı çıkıyo."},
+    {"no": 3, "rol": "bot", "metin": "Sistemi şubelerinizde ve atölyede kimler kullanacak?"},
+    {"no": 4, "rol": "musteri", "metin": "Her şubede 2 optisyen yani satış danışmanı var, atölyede 2 cam kesim teknisyeni, bi de merkezde mağaza müdürü olarak ben ve muhasebeci."},
+    {"no": 5, "rol": "bot", "metin": "Müşteri gözlük reçetesiyle geldiğinde teslimata kadar adımlar nasıl ilerliyor?"},
+    {"no": 6, "rol": "musteri", "metin": "Optisyen müşterinin reçetesini sisteme girip SGK provizyonunu sorguluyo, çerçeve ve cam seçip siparişi atölyeye düşürüyo. Atölyedeki teknisyen camı kesip çerçeveye takınca 'hazır' işaretliyo, müşteriye SMS gidiyo, gelip kalan ödemeyi yapıp gözlüğü teslim alıyo."},
+    {"no": 7, "rol": "bot", "metin": "Müşteri ve gözlük reçetesiyle ilgili hangi verilerin tutulması gerekiyor?"},
+    {"no": 8, "rol": "musteri", "metin": "Müşteri adı soyadı, TC kimlik no, telefon, doktor adı ve reçete tarihi. Sağ ve sol göz için ayrı ayrı sferik, silindirik, aks ve odak mesafesi (PD) değerleri. Seçilen çerçeve kodu, cam markası/kaplaması ve ödeme tutarı."},
+    {"no": 9, "rol": "bot", "metin": "Teslimat süresi, indirim veya reçete kurallarıyla ilgili kısıtlarınız var mı?"},
+    {"no": 10, "rol": "musteri", "metin": "Standart teslim süremiz 3 iş günü. Reçete tarihi 10 günü geçmişse SGK kabul etmediği için sistem optisyeni uyarsın. Çerçevede optisyen en fazla yüzde 10 indirim yapabilir, üstü için müdür onayı lazım."},
+    {"no": 11, "rol": "bot", "metin": "Bağlanılması gereken harici yazılım veya servisler neler?"},
+    {"no": 12, "rol": "musteri", "metin": "SGK Medula optik ekranıyla reçete/provizyon bağlantısı ya da veri aktarımı şart. Barkod okuyucuyla çerçeve okutacaz. Gözlük hazır olunca otomatik SMS gitsin, faturalar da e-Arşiv kesilip Mikro'ya aktarılsın."},
+    {"no": 13, "rol": "bot", "metin": "Teslimat süresi veya atölye sürecinde eklemek ya da değiştirmek istediğiniz bir nokta var mı?"},
+    {"no": 14, "rol": "musteri", "metin": "Bak demin 3 iş günü dedim ama o karışık oluyo: standart stok camlar 2 iş günü, özel üretim progresif camlar 7 iş günü teslim olsun. Bir de kanunen gözlük reçetelerini 5 yıl saklamak zorundayız, kesin silinmesin."},
+    {"no": 15, "rol": "bot", "metin": "Yetkiler, stok kontrolü veya çalışma hızı açısından başka bir beklentiniz var mı?"},
+    {"no": 16, "rol": "musteri", "metin": "Ya aynı şeyleri sorup durma iki şube stoğu anlık düşsün dedim ya baştan! Atölye teknisyeni sadece cam ölçülerini ve çerçeve kodunu görsün, müşterinin TC nosunu ve satış fiyatını görmesin. Cumartesi günleri iki şubede birden yoğunluk oluyo, kasa ekranı takılmasın."}
+  ],
+  "kontrol_listesi": {
+    "aktorler": ["optisyen", "cam kesim teknisyeni", "mağaza müdürü", "muhasebeci"],
+    "is_akislari": [
+      "optisyenin reçete girip SGK Medula provizyonu sorgulaması ve barkodla çerçeve seçip atölyeye sipariş düşürmesi",
+      "iki şube arasında anlık ortak çerçeve stok düşümü",
+      "atölye teknisyeninin camı kesip montaj sonrası siparişi hazır işaretlemesi",
+      "gözlük hazır olunca müşteriye otomatik SMS gönderilmesi",
+      "müşterinin kalan ödemeyi yaparak gözlüğü teslim alması",
+      "e-Arşiv fatura kesimi ve Mikro muhasebe aktarımı"
+    ],
+    "veriler": [
+      "müşteri ad soyad, TC kimlik no, telefon, doktor adı, reçete tarihi",
+      "sağ/sol göz sferik, silindirik, aks ve odak mesafesi (PD) ölçümleri",
+      "çerçeve barkod/kodu, cam markası/kaplaması, ödeme ve stok kayıtları"
+    ],
+    "is_kurallari": [
+      "standart stok camlarda teslim süresi 2 iş günü, özel üretim progresif camlarda 7 iş günüdür",
+      "reçete tarihi 10 günü geçmişse sistem optisyeni SGK geçersizliği konusunda uyarır",
+      "optisyen çerçevede en fazla yüzde 10 indirim yapabilir; üzeri için mağaza müdürü onayı gerekir",
+      "gözlük reçeteleri yasal zorunluluk gereği 5 yıl boyunca silinmeden saklanır",
+      "atölye teknisyeni yalnızca cam ölçülerini ve çerçeve kodunu görür; müşteri TC no ve satış fiyatını göremez"
+    ],
+    "entegrasyonlar": [
+      "SGK Medula optik provizyon/aktarım",
+      "barkod okuyucu",
+      "SMS servisi",
+      "e-Arşiv fatura",
+      "Mikro muhasebe"
+    ],
+    "fonksiyonel_olmayan": [
+      "cumartesi yoğunluğunda iki şubede eşzamanlı kasa ve stok işlemlerinin takılmadan çalışması",
+      "reçete kayıtlarının 5 yıl boyunca veri kaybı olmadan saklanması"
+    ]
+  },
+  "acik_gereksinimler": [
+    {"id": "H05-A01", "kategori": "aktorler", "metin": "Optisyen (satış danışmanı)", "kanit_tur": [4, 6, 10]},
+    {"id": "H05-A02", "kategori": "aktorler", "metin": "Cam kesim teknisyeni", "kanit_tur": [4, 6, 16]},
+    {"id": "H05-A03", "kategori": "aktorler", "metin": "Mağaza müdürü", "kanit_tur": [4, 10]},
+    {"id": "H05-A04", "kategori": "aktorler", "metin": "Muhasebeci", "kanit_tur": [4, 12]},
+    {"id": "H05-A05", "kategori": "is_akislari", "metin": "Optisyen reçeteyi girer, SGK provizyonu sorgular, çerçeve ve cam seçip siparişi atölyeye iletir", "kanit_tur": [6]},
+    {"id": "H05-A06", "kategori": "is_akislari", "metin": "Atölye teknisyeni camı kesip çerçeveye taktıktan sonra siparişi hazır işaretler", "kanit_tur": [6]},
+    {"id": "H05-A07", "kategori": "is_akislari", "metin": "Gözlük hazır olunca müşteriye otomatik SMS gider; müşteri kalan ödemeyi yapıp teslim alır", "kanit_tur": [6, 12]},
+    {"id": "H05-A08", "kategori": "is_akislari", "metin": "İki şube arasında çerçeve stoku satış anında anlık olarak düşer", "kanit_tur": [2, 16]},
+    {"id": "H05-A09", "kategori": "veriler", "metin": "Müşteri ad soyad, TC kimlik no, telefon, doktor adı ve reçete tarihi", "kanit_tur": [8]},
+    {"id": "H05-A10", "kategori": "veriler", "metin": "Sağ ve sol göz için ayrı ayrı sferik, silindirik, aks ve odak mesafesi (PD) değerleri", "kanit_tur": [8]},
+    {"id": "H05-A11", "kategori": "veriler", "metin": "Seçilen çerçeve kodu, cam markası/kaplaması ve ödeme tutarı", "kanit_tur": [8]},
+    {"id": "H05-A12", "kategori": "is_kurallari", "metin": "Standart stok camlar 2 iş günü, özel üretim progresif camlar 7 iş günü teslim süresine tabidir (eski 3 iş günü güncellendi)", "kanit_tur": [10, 14]},
+    {"id": "H05-A13", "kategori": "is_kurallari", "metin": "Reçete tarihi 10 günü geçmişse sistem SGK geçersizliği konusunda optisyeni uyarır", "kanit_tur": [10]},
+    {"id": "H05-A14", "kategori": "is_kurallari", "metin": "Optisyen en fazla %10 indirim yapabilir; üstü için mağaza müdürü onayı gerekir", "kanit_tur": [10]},
+    {"id": "H05-A15", "kategori": "is_kurallari", "metin": "Gözlük reçeteleri yasal zorunluluk nedeniyle 5 yıl boyunca silinmeden saklanır", "kanit_tur": [14]},
+    {"id": "H05-A16", "kategori": "is_kurallari", "metin": "Atölye teknisyeni sadece cam ölçülerini ve çerçeve kodunu görür; müşteri TC no ve satış fiyatını görmez", "kanit_tur": [16]},
+    {"id": "H05-A17", "kategori": "entegrasyonlar", "metin": "SGK Medula optik reçete/provizyon bağlantısı veya aktarımı", "kanit_tur": [6, 12]},
+    {"id": "H05-A18", "kategori": "entegrasyonlar", "metin": "Barkod okuyucu", "kanit_tur": [12]},
+    {"id": "H05-A19", "kategori": "entegrasyonlar", "metin": "SMS servisi", "kanit_tur": [6, 12]},
+    {"id": "H05-A20", "kategori": "entegrasyonlar", "metin": "e-Arşiv fatura ve Mikro muhasebe aktarımı", "kanit_tur": [12]},
+    {"id": "H05-A21", "kategori": "fonksiyonel_olmayan", "metin": "Cumartesi yoğunluğunda iki şubede eşzamanlı kasa ve stok işlemleri takılmadan çalışmalıdır", "kanit_tur": [16]}
+  ],
+  "gizli_gereksinimler": [
+    {"id": "H05-G01", "kategori": "fonksiyonel_olmayan", "metin": "KVKK ve özel nitelikli sağlık verisi koruması: gözlük reçetesi, doktor bilgisi ve TC kimlik no şifreli saklanmalı, açık rıza ve sıkı erişim kontrolü uygulanmalıdır", "gerekce": "Tur 8'de tıbbi reçete ve TC kimlik no saklanıyor; KVKK açıkça konuşulmadı.", "ilgili_tur": [8]},
+    {"id": "H05-G02", "kategori": "fonksiyonel_olmayan", "metin": "Eşzamanlı stok kilitleme (concurrency control): iki şubedeki optisyenler son 1 adet çerçeveyi aynı anda satmaya çalışırsa veri tabanı düzeyinde çakışma önlenmelidir", "gerekce": "Tur 2 ve 16'da iki şube ortak çerçeve stoğunu anlık kullanıyor; eşzamanlı satış çakışması riski var.", "ilgili_tur": [2, 16]},
+    {"id": "H05-G03", "kategori": "fonksiyonel_olmayan", "metin": "Denetim kaydı (audit log): %10 üstü müdür indirim onayı, reçete değişiklikleri ve SGK provizyon işlemlerinin kim/ne zaman bazında loglanması", "gerekce": "Tur 8, 10 ve 12'de tıbbi ölçü hatası, SGK denetimi ve yetkili indirim onayı izlenebilirlik gerektirir.", "ilgili_tur": [8, 10, 12]},
+    {"id": "H05-G04", "kategori": "fonksiyonel_olmayan", "metin": "Düzenli yedekleme ve felaket kurtarma: 5 yıllık yasal reçete arşivi ve mali kayıtlar donanım arızasına karşı otomatik yedeklenmelidir", "gerekce": "Tur 14'te 5 yıl saklama zorunluluğu belirtiliyor ancak yedekleme mimarisi konuşulmadı.", "ilgili_tur": [12, 14]},
+    {"id": "H05-G05", "kategori": "aktorler", "metin": "Rol bazlı yetkilendirme (RBAC): optisyen, teknisyen, mağaza müdürü ve muhasebeci yetki ayrımı", "gerekce": "Tur 4, 10 ve 16'da 4 rol ve teknisyen veri gizliliği var; tam rol modeli açıkça tanımlanmadı.", "ilgili_tur": [4, 10, 16]},
+    {"id": "H05-G06", "kategori": "is_kurallari", "metin": "Reçete sayısal alan doğrulaması: sferik, silindirik, aks (0-180°) ve PD değerlerinin geçerli tıbbi aralıklarda girilmesinin zorunlu kılınması", "gerekce": "Tur 8'de optik ölçümler manuel giriliyor; hatalı yazım yanlış cam kesimine ve maddi/sağlık zararına yol açar.", "ilgili_tur": [8]}
+  ],
+  "tuzaklar": {
+    "eski_gecersiz": ["3 iş günü"],
+    "eski_manuel_araclar": ["klasör", "Excel"],
+    "meta_daginik_turlar": [16]
+  }
+}

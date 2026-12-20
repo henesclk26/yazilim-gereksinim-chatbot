@@ -1,0 +1,219 @@
+model,bolum,n,dogru,dogruluk,ayristirilamayan,ayristirilamayan_oran,ayristirilanlar_uzerinden_dogruluk
+gemma4_12b,AUZEF,1,1,1.0,0,0.0,1.0
+gemma4_12b,DHBT,4,3,0.75,0,0.0,0.75
+gemma4_12b,Dini Bilgiler,2,2,1.0,0,0.0,1.0
+gemma4_12b,Dış Ticaret,14,7,0.5,0,0.0,0.5
+gemma4_12b,Ehliyet,3,2,0.6667,0,0.0,0.6667
+gemma4_12b,Felsefe,6,4,0.6667,0,0.0,0.6667
+gemma4_12b,Futbol,3,2,0.6667,0,0.0,0.6667
+gemma4_12b,Genel Kültür,1,1,1.0,0,0.0,1.0
+gemma4_12b,Halkla İlişkiler ve Reklamcılık,2,2,1.0,0,0.0,1.0
+gemma4_12b,KPSS,4,0,0.0,0,0.0,0.0
+gemma4_12b,KPSS Denemeleri,33,20,0.6061,1,0.0303,0.625
+gemma4_12b,Kamu Yönetimi,1,0,0.0,0,0.0,0.0
+gemma4_12b,Kim 500 Milyar İster,158,102,0.6456,0,0.0,0.6456
+gemma4_12b,Kültürel Miras ve Turizm,11,6,0.5455,0,0.0,0.5455
+gemma4_12b,Laborant ve Veteriner Sağlık,18,11,0.6111,0,0.0,0.6111
+gemma4_12b,Lojistik,6,5,0.8333,0,0.0,0.8333
+gemma4_12b,Marka İletişimi,2,2,1.0,0,0.0,1.0
+gemma4_12b,Medya ve İletişim,11,3,0.2727,0,0.0,0.2727
+gemma4_12b,Menkul Kıymetler ve Sermaye Piyasası,5,5,1.0,0,0.0,1.0
+gemma4_12b,Muhasebe ve Vergi Uygulamaları,6,5,0.8333,0,0.0,0.8333
+gemma4_12b,Parakende Satış ve Mağaza Yöneticiliği,3,3,1.0,0,0.0,1.0
+gemma4_12b,Radyo ve Televizyon Programcılığı,7,4,0.5714,0,0.0,0.5714
+gemma4_12b,Sağlık Kurumları İşletmeciliği,7,6,0.8571,0,0.0,0.8571
+gemma4_12b,Sağlık Yönetimi,4,3,0.75,0,0.0,0.75
+gemma4_12b,Siyer,13,8,0.6154,0,0.0,0.6154
+gemma4_12b,Sosyal Hizmet,1,1,1.0,0,0.0,1.0
+gemma4_12b,Sosyal Hizmetler,11,6,0.5455,0,0.0,0.5455
+gemma4_12b,Sosyoloji,5,4,0.8,0,0.0,0.8
+gemma4_12b,Spor Yönetimi,1,1,1.0,0,0.0,1.0
+gemma4_12b,TUS,18,11,0.6111,0,0.0,0.6111
+gemma4_12b,Tarih,7,3,0.4286,0,0.0,0.4286
+gemma4_12b,Tarım,7,5,0.7143,0,0.0,0.7143
+gemma4_12b,Turizm ve Otel İşletmeciliği,2,1,0.5,0,0.0,0.5
+gemma4_12b,Turizm ve Seyehat Hizmetleri,1,1,1.0,0,0.0,1.0
+gemma4_12b,Türk Dili ve Edebiyatı,4,2,0.5,0,0.0,0.5
+gemma4_12b,Tıbbi Dökümantasyon ve Sekreterlik,1,1,1.0,0,0.0,1.0
+gemma4_12b,Uluslar Arası İlişkiler,1,1,1.0,0,0.0,1.0
+gemma4_12b,Uluslararası Ticaret ve Lojistik Yönetimi,1,1,1.0,0,0.0,1.0
+gemma4_12b,YGS Denemeleri,51,35,0.6863,0,0.0,0.6863
+gemma4_12b,Yaşlı Bakımı,3,2,0.6667,0,0.0,0.6667
+gemma4_12b,Yerel Yönetimler,2,2,1.0,0,0.0,1.0
+gemma4_12b,Yönetim Bİlişim Sistemleri,4,3,0.75,0,0.0,0.75
+gemma4_12b,Çalışma Ekonomisi ve Endüstri İlişkileri,1,0,0.0,0,0.0,0.0
+gemma4_12b,Çocuk Gelişimi,32,25,0.7812,0,0.0,0.7812
+gemma4_12b,Özel Koruma ve Güvenlik,9,7,0.7778,0,0.0,0.7778
+gemma4_12b,İktisat,4,2,0.5,0,0.0,0.5
+gemma4_12b,İnsan Kaynakları Yönetimi,3,2,0.6667,0,0.0,0.6667
+gemma4_12b,İşletme Yönetimi,6,2,0.3333,0,0.0,0.3333
+gemma4_e4b,AUZEF,1,1,1.0,0,0.0,1.0
+gemma4_e4b,DHBT,4,3,0.75,0,0.0,0.75
+gemma4_e4b,Dini Bilgiler,2,2,1.0,0,0.0,1.0
+gemma4_e4b,Dış Ticaret,14,9,0.6429,0,0.0,0.6429
+gemma4_e4b,Ehliyet,3,2,0.6667,0,0.0,0.6667
+gemma4_e4b,Felsefe,6,3,0.5,0,0.0,0.5
+gemma4_e4b,Futbol,3,2,0.6667,0,0.0,0.6667
+gemma4_e4b,Genel Kültür,1,0,0.0,0,0.0,0.0
+gemma4_e4b,Halkla İlişkiler ve Reklamcılık,2,2,1.0,0,0.0,1.0
+gemma4_e4b,KPSS,4,0,0.0,0,0.0,0.0
+gemma4_e4b,KPSS Denemeleri,33,13,0.3939,0,0.0,0.3939
+gemma4_e4b,Kamu Yönetimi,1,0,0.0,0,0.0,0.0
+gemma4_e4b,Kim 500 Milyar İster,158,92,0.5823,0,0.0,0.5823
+gemma4_e4b,Kültürel Miras ve Turizm,11,8,0.7273,0,0.0,0.7273
+gemma4_e4b,Laborant ve Veteriner Sağlık,18,11,0.6111,0,0.0,0.6111
+gemma4_e4b,Lojistik,6,5,0.8333,0,0.0,0.8333
+gemma4_e4b,Marka İletişimi,2,2,1.0,0,0.0,1.0
+gemma4_e4b,Medya ve İletişim,11,4,0.3636,0,0.0,0.3636
+gemma4_e4b,Menkul Kıymetler ve Sermaye Piyasası,5,3,0.6,0,0.0,0.6
+gemma4_e4b,Muhasebe ve Vergi Uygulamaları,6,4,0.6667,0,0.0,0.6667
+gemma4_e4b,Parakende Satış ve Mağaza Yöneticiliği,3,2,0.6667,0,0.0,0.6667
+gemma4_e4b,Radyo ve Televizyon Programcılığı,7,3,0.4286,0,0.0,0.4286
+gemma4_e4b,Sağlık Kurumları İşletmeciliği,7,6,0.8571,0,0.0,0.8571
+gemma4_e4b,Sağlık Yönetimi,4,3,0.75,0,0.0,0.75
+gemma4_e4b,Siyer,13,9,0.6923,0,0.0,0.6923
+gemma4_e4b,Sosyal Hizmet,1,0,0.0,0,0.0,0.0
+gemma4_e4b,Sosyal Hizmetler,11,6,0.5455,0,0.0,0.5455
+gemma4_e4b,Sosyoloji,5,3,0.6,0,0.0,0.6
+gemma4_e4b,Spor Yönetimi,1,1,1.0,0,0.0,1.0
+gemma4_e4b,TUS,18,11,0.6111,0,0.0,0.6111
+gemma4_e4b,Tarih,7,2,0.2857,0,0.0,0.2857
+gemma4_e4b,Tarım,7,6,0.8571,0,0.0,0.8571
+gemma4_e4b,Turizm ve Otel İşletmeciliği,2,2,1.0,0,0.0,1.0
+gemma4_e4b,Turizm ve Seyehat Hizmetleri,1,1,1.0,0,0.0,1.0
+gemma4_e4b,Türk Dili ve Edebiyatı,4,2,0.5,0,0.0,0.5
+gemma4_e4b,Tıbbi Dökümantasyon ve Sekreterlik,1,1,1.0,0,0.0,1.0
+gemma4_e4b,Uluslar Arası İlişkiler,1,1,1.0,0,0.0,1.0
+gemma4_e4b,Uluslararası Ticaret ve Lojistik Yönetimi,1,0,0.0,0,0.0,0.0
+gemma4_e4b,YGS Denemeleri,51,29,0.5686,0,0.0,0.5686
+gemma4_e4b,Yaşlı Bakımı,3,2,0.6667,0,0.0,0.6667
+gemma4_e4b,Yerel Yönetimler,2,2,1.0,0,0.0,1.0
+gemma4_e4b,Yönetim Bİlişim Sistemleri,4,1,0.25,0,0.0,0.25
+gemma4_e4b,Çalışma Ekonomisi ve Endüstri İlişkileri,1,0,0.0,0,0.0,0.0
+gemma4_e4b,Çocuk Gelişimi,32,18,0.5625,0,0.0,0.5625
+gemma4_e4b,Özel Koruma ve Güvenlik,9,5,0.5556,0,0.0,0.5556
+gemma4_e4b,İktisat,4,0,0.0,0,0.0,0.0
+gemma4_e4b,İnsan Kaynakları Yönetimi,3,2,0.6667,0,0.0,0.6667
+gemma4_e4b,İşletme Yönetimi,6,3,0.5,0,0.0,0.5
+nemotron_e4b,AUZEF,1,1,1.0,0,0.0,1.0
+nemotron_e4b,DHBT,4,3,0.75,0,0.0,0.75
+nemotron_e4b,Dini Bilgiler,2,2,1.0,0,0.0,1.0
+nemotron_e4b,Dış Ticaret,14,9,0.6429,0,0.0,0.6429
+nemotron_e4b,Ehliyet,3,2,0.6667,0,0.0,0.6667
+nemotron_e4b,Felsefe,6,3,0.5,0,0.0,0.5
+nemotron_e4b,Futbol,3,3,1.0,0,0.0,1.0
+nemotron_e4b,Genel Kültür,1,0,0.0,0,0.0,0.0
+nemotron_e4b,Halkla İlişkiler ve Reklamcılık,2,2,1.0,0,0.0,1.0
+nemotron_e4b,KPSS,4,0,0.0,0,0.0,0.0
+nemotron_e4b,KPSS Denemeleri,33,14,0.4242,0,0.0,0.4242
+nemotron_e4b,Kamu Yönetimi,1,0,0.0,0,0.0,0.0
+nemotron_e4b,Kim 500 Milyar İster,158,79,0.5,0,0.0,0.5
+nemotron_e4b,Kültürel Miras ve Turizm,11,8,0.7273,0,0.0,0.7273
+nemotron_e4b,Laborant ve Veteriner Sağlık,18,9,0.5,0,0.0,0.5
+nemotron_e4b,Lojistik,6,6,1.0,0,0.0,1.0
+nemotron_e4b,Marka İletişimi,2,1,0.5,0,0.0,0.5
+nemotron_e4b,Medya ve İletişim,11,5,0.4545,0,0.0,0.4545
+nemotron_e4b,Menkul Kıymetler ve Sermaye Piyasası,5,3,0.6,0,0.0,0.6
+nemotron_e4b,Muhasebe ve Vergi Uygulamaları,6,3,0.5,0,0.0,0.5
+nemotron_e4b,Parakende Satış ve Mağaza Yöneticiliği,3,2,0.6667,0,0.0,0.6667
+nemotron_e4b,Radyo ve Televizyon Programcılığı,7,2,0.2857,0,0.0,0.2857
+nemotron_e4b,Sağlık Kurumları İşletmeciliği,7,6,0.8571,0,0.0,0.8571
+nemotron_e4b,Sağlık Yönetimi,4,2,0.5,0,0.0,0.5
+nemotron_e4b,Siyer,13,9,0.6923,0,0.0,0.6923
+nemotron_e4b,Sosyal Hizmet,1,1,1.0,0,0.0,1.0
+nemotron_e4b,Sosyal Hizmetler,11,6,0.5455,0,0.0,0.5455
+nemotron_e4b,Sosyoloji,5,3,0.6,0,0.0,0.6
+nemotron_e4b,Spor Yönetimi,1,1,1.0,0,0.0,1.0
+nemotron_e4b,TUS,18,10,0.5556,0,0.0,0.5556
+nemotron_e4b,Tarih,7,2,0.2857,0,0.0,0.2857
+nemotron_e4b,Tarım,7,6,0.8571,0,0.0,0.8571
+nemotron_e4b,Turizm ve Otel İşletmeciliği,2,1,0.5,0,0.0,0.5
+nemotron_e4b,Turizm ve Seyehat Hizmetleri,1,1,1.0,0,0.0,1.0
+nemotron_e4b,Türk Dili ve Edebiyatı,4,1,0.25,0,0.0,0.25
+nemotron_e4b,Tıbbi Dökümantasyon ve Sekreterlik,1,1,1.0,0,0.0,1.0
+nemotron_e4b,Uluslar Arası İlişkiler,1,1,1.0,0,0.0,1.0
+nemotron_e4b,Uluslararası Ticaret ve Lojistik Yönetimi,1,0,0.0,0,0.0,0.0
+nemotron_e4b,YGS Denemeleri,51,30,0.5882,0,0.0,0.5882
+nemotron_e4b,Yaşlı Bakımı,3,2,0.6667,0,0.0,0.6667
+nemotron_e4b,Yerel Yönetimler,2,1,0.5,0,0.0,0.5
+nemotron_e4b,Yönetim Bİlişim Sistemleri,4,2,0.5,0,0.0,0.5
+nemotron_e4b,Çalışma Ekonomisi ve Endüstri İlişkileri,1,0,0.0,0,0.0,0.0
+nemotron_e4b,Çocuk Gelişimi,32,22,0.6875,0,0.0,0.6875
+nemotron_e4b,Özel Koruma ve Güvenlik,9,6,0.6667,0,0.0,0.6667
+nemotron_e4b,İktisat,4,1,0.25,0,0.0,0.25
+nemotron_e4b,İnsan Kaynakları Yönetimi,3,2,0.6667,0,0.0,0.6667
+nemotron_e4b,İşletme Yönetimi,6,2,0.3333,0,0.0,0.3333
+qwen35_9b,AUZEF,1,1,1.0,0,0.0,1.0
+qwen35_9b,DHBT,4,2,0.5,0,0.0,0.5
+qwen35_9b,Dini Bilgiler,2,2,1.0,0,0.0,1.0
+qwen35_9b,Dış Ticaret,14,6,0.4286,0,0.0,0.4286
+qwen35_9b,Ehliyet,3,3,1.0,0,0.0,1.0
+qwen35_9b,Felsefe,6,3,0.5,0,0.0,0.5
+qwen35_9b,Futbol,3,2,0.6667,0,0.0,0.6667
+qwen35_9b,Genel Kültür,1,1,1.0,0,0.0,1.0
+qwen35_9b,Halkla İlişkiler ve Reklamcılık,2,2,1.0,0,0.0,1.0
+qwen35_9b,KPSS,4,1,0.25,0,0.0,0.25
+qwen35_9b,KPSS Denemeleri,33,16,0.4848,0,0.0,0.4848
+qwen35_9b,Kamu Yönetimi,1,0,0.0,0,0.0,0.0
+qwen35_9b,Kim 500 Milyar İster,158,89,0.5633,0,0.0,0.5633
+qwen35_9b,Kültürel Miras ve Turizm,11,6,0.5455,0,0.0,0.5455
+qwen35_9b,Laborant ve Veteriner Sağlık,18,11,0.6111,0,0.0,0.6111
+qwen35_9b,Lojistik,6,5,0.8333,0,0.0,0.8333
+qwen35_9b,Marka İletişimi,2,2,1.0,0,0.0,1.0
+qwen35_9b,Medya ve İletişim,11,2,0.1818,0,0.0,0.1818
+qwen35_9b,Menkul Kıymetler ve Sermaye Piyasası,5,3,0.6,0,0.0,0.6
+qwen35_9b,Muhasebe ve Vergi Uygulamaları,6,4,0.6667,0,0.0,0.6667
+qwen35_9b,Parakende Satış ve Mağaza Yöneticiliği,3,1,0.3333,0,0.0,0.3333
+qwen35_9b,Radyo ve Televizyon Programcılığı,7,4,0.5714,0,0.0,0.5714
+qwen35_9b,Sağlık Kurumları İşletmeciliği,7,7,1.0,0,0.0,1.0
+qwen35_9b,Sağlık Yönetimi,4,1,0.25,0,0.0,0.25
+qwen35_9b,Siyer,13,8,0.6154,0,0.0,0.6154
+qwen35_9b,Sosyal Hizmet,1,0,0.0,0,0.0,0.0
+qwen35_9b,Sosyal Hizmetler,11,5,0.4545,0,0.0,0.4545
+qwen35_9b,Sosyoloji,5,2,0.4,0,0.0,0.4
+qwen35_9b,Spor Yönetimi,1,1,1.0,0,0.0,1.0
+qwen35_9b,TUS,18,13,0.7222,0,0.0,0.7222
+qwen35_9b,Tarih,7,4,0.5714,0,0.0,0.5714
+qwen35_9b,Tarım,7,6,0.8571,0,0.0,0.8571
+qwen35_9b,Turizm ve Otel İşletmeciliği,2,2,1.0,0,0.0,1.0
+qwen35_9b,Turizm ve Seyehat Hizmetleri,1,0,0.0,0,0.0,0.0
+qwen35_9b,Türk Dili ve Edebiyatı,4,3,0.75,0,0.0,0.75
+qwen35_9b,Tıbbi Dökümantasyon ve Sekreterlik,1,1,1.0,0,0.0,1.0
+qwen35_9b,Uluslar Arası İlişkiler,1,1,1.0,0,0.0,1.0
+qwen35_9b,Uluslararası Ticaret ve Lojistik Yönetimi,1,1,1.0,0,0.0,1.0
+qwen35_9b,YGS Denemeleri,51,37,0.7255,0,0.0,0.7255
+qwen35_9b,Yaşlı Bakımı,3,2,0.6667,0,0.0,0.6667
+qwen35_9b,Yerel Yönetimler,2,2,1.0,0,0.0,1.0
+qwen35_9b,Yönetim Bİlişim Sistemleri,4,2,0.5,0,0.0,0.5
+qwen35_9b,Çalışma Ekonomisi ve Endüstri İlişkileri,1,1,1.0,0,0.0,1.0
+qwen35_9b,Çocuk Gelişimi,32,21,0.6562,0,0.0,0.6562
+qwen35_9b,Özel Koruma ve Güvenlik,9,7,0.7778,0,0.0,0.7778
+qwen35_9b,İktisat,4,1,0.25,0,0.0,0.25
+qwen35_9b,İnsan Kaynakları Yönetimi,3,2,0.6667,0,0.0,0.6667
+qwen35_9b,İşletme Yönetimi,6,4,0.6667,0,0.0,0.6667
+qwen35_9b_think,DHBT,1,0,0.0,1,1.0,
+qwen35_9b_think,Dış Ticaret,4,3,0.75,1,0.25,1.0
+qwen35_9b_think,Ehliyet,1,1,1.0,0,0.0,1.0
+qwen35_9b_think,Felsefe,1,0,0.0,1,1.0,
+qwen35_9b_think,KPSS,2,2,1.0,0,0.0,1.0
+qwen35_9b_think,KPSS Denemeleri,12,8,0.6667,3,0.25,0.8889
+qwen35_9b_think,Kim 500 Milyar İster,27,20,0.7407,3,0.1111,0.8333
+qwen35_9b_think,Kültürel Miras ve Turizm,4,3,0.75,0,0.0,0.75
+qwen35_9b_think,Laborant ve Veteriner Sağlık,4,1,0.25,0,0.0,0.25
+qwen35_9b_think,Lojistik,1,1,1.0,0,0.0,1.0
+qwen35_9b_think,Marka İletişimi,1,1,1.0,0,0.0,1.0
+qwen35_9b_think,Menkul Kıymetler ve Sermaye Piyasası,1,1,1.0,0,0.0,1.0
+qwen35_9b_think,Muhasebe ve Vergi Uygulamaları,1,0,0.0,1,1.0,
+qwen35_9b_think,Radyo ve Televizyon Programcılığı,2,1,0.5,1,0.5,1.0
+qwen35_9b_think,Sağlık Kurumları İşletmeciliği,2,2,1.0,0,0.0,1.0
+qwen35_9b_think,Siyer,4,3,0.75,1,0.25,1.0
+qwen35_9b_think,Sosyal Hizmetler,2,1,0.5,0,0.0,0.5
+qwen35_9b_think,Sosyoloji,1,1,1.0,0,0.0,1.0
+qwen35_9b_think,TUS,3,3,1.0,0,0.0,1.0
+qwen35_9b_think,Tarih,3,2,0.6667,0,0.0,0.6667
+qwen35_9b_think,Turizm ve Otel İşletmeciliği,1,1,1.0,0,0.0,1.0
+qwen35_9b_think,Tıbbi Dökümantasyon ve Sekreterlik,1,1,1.0,0,0.0,1.0
+qwen35_9b_think,YGS Denemeleri,9,5,0.5556,3,0.3333,0.8333
+qwen35_9b_think,Çocuk Gelişimi,7,5,0.7143,1,0.1429,0.8333
+qwen35_9b_think,İktisat,1,0,0.0,1,1.0,
+qwen35_9b_think,İşletme Yönetimi,4,3,0.75,1,0.25,1.0

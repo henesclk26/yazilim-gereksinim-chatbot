@@ -1,0 +1,54 @@
+{
+  "sealed_at_utc": "2026-12-08T11:13:10.307986+00:00",
+  "status": "SEALED_DO_NOT_TUNE_ON_THIS_SET",
+  "files": {
+    "heldout_01_kres.json": {
+      "id": "H01",
+      "sektor": "özel kreş ve gündüz bakımevi",
+      "n_turns": 16,
+      "n_explicit": 20,
+      "n_hidden": 6,
+      "sha256": "463fda9caa5f93feca6e15c87e67853b2cc0f39b9479812c431f336d48bab363"
+    },
+    "heldout_02_hali.json": {
+      "id": "H02",
+      "sektor": "halı yıkama ve kuru temizleme fabrikası",
+      "n_turns": 16,
+      "n_explicit": 21,
+      "n_hidden": 6,
+      "sha256": "7acbddfab1e2986ffb8e600756fee677da5a3d52564423c386565bd165b79fd1"
+    },
+    "heldout_03_surucu_kursu.json": {
+      "id": "H03",
+      "sektor": "özel sürücü kursu",
+      "n_turns": 16,
+      "n_explicit": 21,
+      "n_hidden": 6,
+      "sha256": "b7dc3dcd75c85842443dec87eb5b08bdcbb535e6ce3fc4545360ad0437bfb4ee"
+    },
+    "heldout_04_nakliyat.json": {
+      "id": "H04",
+      "sektor": "evden eve nakliyat ve eşya depolama",
+      "n_turns": 16,
+      "n_explicit": 21,
+      "n_hidden": 6,
+      "sha256": "a8e42057087087324014042114d10ba0bb460a015fa5212602deed26fc240fbb"
+    },
+    "heldout_05_optik.json": {
+      "id": "H05",
+      "sektor": "optik ve gözlük mağazası (2 şubeli + ortak atölye)",
+      "n_turns": 16,
+      "n_explicit": 21,
+      "n_hidden": 6,
+      "sha256": "4cbb9abb2d84d65c948635e65825f140ed22f759ef463b72271059b600c3d58b"
+    },
+    "heldout_06_matbaa.json": {
+      "id": "H06",
+      "sektor": "dijital baskı ve matbaa atölyesi",
+      "n_turns": 16,
+      "n_explicit": 21,
+      "n_hidden": 6,
+      "sha256": "24add6c6f2a54e3feb5e53923767fe64d1cd75d0a72c07da3cc1726e184c67df"
+    }
+  }
+}

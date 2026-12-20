@@ -1,0 +1,25 @@
+{
+  "_aciklama": "3d prompt'una konan 2 Turkce ornek. Sektorler (kutuphane, otel) hicbir test transkriptinde veya musteri cevabinda gecmez: ornek sizintisi olmasin.",
+  "ornekler": [
+    {
+      "sektor": "kütüphane",
+      "story": "Bir üye olarak, ödünç aldığım kitabın iade tarihini unutmamak için iade tarihi yaklaşınca SMS ile hatırlatma almak istiyorum.",
+      "kabul_kriterleri": [
+        "İade tarihinden 2 gün önce üyeye SMS gönderilir.",
+        "Üye, hatırlatma tercihini profilinden kapatabilir."
+      ]
+    },
+    {
+      "sektor": "otel",
+      "story": "Bir resepsiyon görevlisi olarak, misafir giriş yaparken zaman kaybetmemek için rezervasyonu kimlik numarasıyla bulup tek ekrandan onaylamak istiyorum.",
+      "kabul_kriterleri": [
+        "Rezervasyon, kimlik numarası veya rezervasyon koduyla aranabilir.",
+        "Giriş onaylandığında oda durumu otomatik olarak 'dolu' olur."
+      ]
+    }
+  ],
+  "gizli_gereksinimler_ornegi": [
+    "Kişisel veriler (kimlik numarası, telefon) KVKK'ya uygun şekilde saklanmalı ve yalnızca yetkili kullanıcılar görmelidir.",
+    "Sistem rezervasyon/ödünç verilerini düzenli yedeklemelidir."
+  ]
+}

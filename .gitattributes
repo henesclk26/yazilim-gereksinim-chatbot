@@ -1,0 +1,4 @@
+# Muhurlu held-out seti ve dondurulmus rapor motoru her platformda depodaki baytlarla birebir acilsin;
+# boylece Windows'taki satir sonu donusumu SHA-256 dogrulamalarini bozmaz.
+model_test/testset_heldout/** -text
+app/core/report_pipeline.py -text

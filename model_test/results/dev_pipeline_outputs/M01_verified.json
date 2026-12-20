@@ -1,0 +1,494 @@
+{
+  "user_stories": [
+    {
+      "id": "US-1",
+      "aktor": "danışman",
+      "amac": "araç kabul süreçlerini düzenlemek",
+      "ozellik": "araç girişinde iş emri oluşturup zorunlu verileri kaydetmek",
+      "cumle": "Bir danışman olarak, araç kabul süreçlerini düzenlemek için araç girişinde iş emri oluşturup zorunlu verileri kaydetmek istiyorum.",
+      "kabul_kriterleri": [
+        "İş emri açılırken plaka, şasi no, kilometre, marka/model ve müşteri bilgileri girilir.",
+        "İş emri açılırken aracın mevcut durumunu gösteren 4-5 adet fotoğraf sisteme yüklenir."
+      ],
+      "kanit": {
+        "kanit": "Araç gelince danışman iş emri açıyo, şikayeti yazıyo, ustaya veriyo.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          5
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-2",
+      "aktor": "danışman",
+      "amac": "yasal uyumluluğu sağlamak",
+      "ozellik": "araç kabulünde şasi numarasını zorunlu alan olarak kaydetmek",
+      "cumle": "Bir danışman olarak, yasal uyumluluğu sağlamak için araç kabulünde şasi numarasını zorunlu alan olarak kaydetmek istiyorum.",
+      "kabul_kriterleri": [
+        "Araç kabulünde şasi numarası zorunlu alan olarak tanımlanır.",
+        "Şasi numarası olmadan iş emri oluşturulamaz."
+      ],
+      "kanit": {
+        "kanit": "Şasi no zorunlu olsun plaka değişebiliyo bazen.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          7,
+          13
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": true
+    },
+    {
+      "id": "US-3",
+      "aktor": "usta",
+      "amac": "arıza tespitini gerçekleştirmek",
+      "ozellik": "iş emri üzerinden arıza tespiti yapmak ve müşteri onayı almak",
+      "cumle": "Bir usta olarak, arıza tespitini gerçekleştirmek için iş emri üzerinden arıza tespiti yapmak ve müşteri onayı almak istiyorum.",
+      "kabul_kriterleri": [
+        "Usta, iş emri üzerinden arıza tespitini sisteme işler.",
+        "Tamire geçiş için müşteri fiyat onayı zorunludur."
+      ],
+      "kanit": {
+        "kanit": "Usta arızayı bulunca müşteriyi arayıp fiyat onayı alıyoz, onaylarsa tamire geçiyoz.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          5
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-4",
+      "aktor": "danışman",
+      "amac": "parça onayı sınırını yönetmek",
+      "ozellik": "müşteri onayı gerektiren parça tutarlarını kontrol etmek",
+      "cumle": "Bir danışman olarak, parça onayı sınırını yönetmek için müşteri onayı gerektiren parça tutarlarını kontrol etmek istiyorum.",
+      "kabul_kriterleri": [
+        "Müşteri onayı olmadan 5.000 TL üzerinde parça takılamaz.",
+        "Parça onayı, iş emri üzerinden kayıt altına alınır."
+      ],
+      "kanit": {
+        "kanit": "Müşteri fiyat onayı vermeden 2 bin liranın üstünde parça takılmasın.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          9,
+          13
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-5",
+      "aktor": "usta",
+      "amac": "iş emri takibini yapmak",
+      "ozellik": "sadece kendisine atanmış iş emrini görüntülemek",
+      "cumle": "Bir usta olarak, iş emri takibini yapmak için sadece kendisine atanmış iş emrini görüntülemek istiyorum.",
+      "kabul_kriterleri": [
+        "Usta, sadece kendisine atanmış iş emri detaylarını görebilir.",
+        "Usta, iş emri dışındaki fatura ve fiyat bilgilerine erişemez."
+      ],
+      "kanit": {
+        "kanit": "Ustalar fiyat ve fatura tutarlarını görmesin, sadece kendi iş emrini görsün.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          27
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-6",
+      "aktor": "yedek parçacı",
+      "amac": "eksik parçaları tedarik etmek",
+      "ozellik": "depoda bulunmayan parçalar için dışarıdan sipariş oluşturmak",
+      "cumle": "Bir yedek parçacı olarak, eksik parçaları tedarik etmek için depoda bulunmayan parçalar için dışarıdan sipariş oluşturmak istiyorum.",
+      "kabul_kriterleri": [
+        "Parça siparişi, ilgili iş emrine bağlanarak takip edilir.",
+        "Sipariş edilen parçanın hangi araca takılacağı sistemde belirtilir."
+      ],
+      "kanit": {
+        "kanit": "Parça depoda yoksa parçacının dışarıdan sipariş etmesi ve takılan araca bağlanması.",
+        "dogrulandi": true,
+        "skor": 0.636,
+        "kaynak_turlar": [
+          15
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-7",
+      "aktor": "usta",
+      "amac": "iş bitişini bildirmek",
+      "ozellik": "atölyede büyük ekranlı tablet üzerinden iş bitişini işaretlemek",
+      "cumle": "Bir usta olarak, iş bitişini bildirmek için atölyede büyük ekranlı tablet üzerinden iş bitişini işaretlemek istiyorum.",
+      "kabul_kriterleri": [
+        "Usta, iş bitişini büyük ekranlı tablet arayüzü üzerinden işaretler.",
+        "Tablet arayüzü, atölye ortamına uygun hızlı kullanım sunar."
+      ],
+      "kanit": {
+        "kanit": "Ustaların eli yağlı oluyo, bilgisayar başına geçemezler; atölyede büyük ekranlı tabletten tık tık işini bitti işaretlesin yeter.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          17
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-8",
+      "aktor": "danışman",
+      "amac": "müşteriyi bilgilendirmek",
+      "ozellik": "araç hazır olduğunda müşteriye otomatik SMS ve takip linki göndermek",
+      "cumle": "Bir danışman olarak, müşteriyi bilgilendirmek için araç hazır olduğunda müşteriye otomatik SMS ve takip linki göndermek istiyorum.",
+      "kabul_kriterleri": [
+        "Araç hazır olduğunda SMS servisi üzerinden müşteriye bildirim gönderilir.",
+        "Müşteriye, aracın güncel durumunu gösteren giriş gerektirmeyen takip linki ile ulaşılır."
+      ],
+      "kanit": {
+        "kanit": "Araç hazır olunca müşteriye otomatik SMS ve girişsiz durum takip linki gitmesi.",
+        "dogrulandi": true,
+        "skor": 0.562,
+        "kaynak_turlar": [
+          11
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-9",
+      "aktor": "muhasebeci",
+      "amac": "finansal kayıtları yönetmek",
+      "ozellik": "oluşan faturaları Mikro muhasebe yazılımına aktarmak",
+      "cumle": "Bir muhasebeci olarak, finansal kayıtları yönetmek için oluşan faturaları Mikro muhasebe yazılımına aktarmak istiyorum.",
+      "kabul_kriterleri": [
+        "Sistemdeki fatura verileri Mikro muhasebe yazılımına entegre edilir.",
+        "Muhasebeci, sistemden gelen faturaları Mikro'da işler."
+      ],
+      "kanit": {
+        "kanit": "Faturaları Mikro'dan kesiyoz, oraya aktarılsa çok iyi olur.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          11
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-10",
+      "aktor": "patron",
+      "amac": "fiyatlandırma üzerinde nihai kontrol sağlamak",
+      "ozellik": "iş emri üzerinde indirim uygulama yetkisi sunmak",
+      "cumle": "Bir patron olarak, fiyatlandırma üzerinde nihai kontrol sağlamak için iş emri üzerinde indirim uygulama yetkisi sunmak istiyorum.",
+      "kabul_kriterleri": [
+        "İndirim yetkisi yalnızca patron rolüne tanımlanmıştır.",
+        "İndirim yapıldığında sistemde denetim kaydı oluşturulur."
+      ],
+      "kanit": {
+        "kanit": "İndirimi de sadece ben yapabileyim.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          27
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": true
+    },
+    {
+      "id": "US-11",
+      "aktor": "danışman",
+      "amac": "garanti takibini sağlamak",
+      "ozellik": "yapılan işçiliğe 6 ay garanti verip aynı arıza durumunda uyarı almak",
+      "cumle": "Bir danışman olarak, garanti takibini sağlamak için yapılan işçiliğe 6 ay garanti verip aynı arıza durumunda uyarı almak istiyorum.",
+      "kabul_kriterleri": [
+        "İşçilik garantisi 6 ay olarak sisteme işlenir.",
+        "Aynı arıza tekrar oluştuğunda sistem ilgili iş emrini uyar."
+      ],
+      "kanit": {
+        "kanit": "Yapılan işçiliğe 6 ay garanti veriyoz; aynı arızayla gelirse sistem uyarır.",
+        "dogrulandi": true,
+        "skor": 0.942,
+        "kaynak_turlar": [
+          9
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-12",
+      "aktor": "danışman",
+      "amac": "geçmiş verileri korumak",
+      "ozellik": "geçmiş yıllara ait müşteri kayıtlarını silinmeden arşivlemek",
+      "cumle": "Bir danışman olarak, geçmiş verileri korumak için geçmiş yıllara ait müşteri kayıtlarını silinmeden arşivlemek istiyorum.",
+      "kabul_kriterleri": [
+        "Tüm müşteri ve araç kayıtları yasal süre boyunca silinmez.",
+        "Geçmiş kayıtlar, operasyonel ihtiyaçlar için erişilebilir olmalıdır."
+      ],
+      "kanit": {
+        "kanit": "Bir de geçen seneki müşteriler silinmesin.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          11,
+          25
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-13",
+      "aktor": "müşteri",
+      "amac": "araç durumunu takip etmek",
+      "ozellik": "giriş yapmadan aracının servis durumunu takip etmek",
+      "cumle": "Bir müşteri olarak, araç durumunu takip etmek için giriş yapmadan aracının servis durumunu takip etmek istiyorum.",
+      "kabul_kriterleri": [
+        "Müşteri, sisteme giriş yapmadan durum linki ile araç takibini yapar.",
+        "Takip linki, aracın mevcut durumunu (lifte alındı, parça bekleniyor, hazır) gösterir."
+      ],
+      "kanit": {
+        "kanit": "Müşteri sisteme girip bakmasın ama telefonuna link gitse, aracının durumu 'lifte alındı / parça bekleniyor / hazır' diye görse güzel olur.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          23
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-14",
+      "aktor": "danışman",
+      "amac": "internet bağlantısı kesilse bile",
+      "ozellik": "atölye iş akışının (iş emri oluşturma, durum güncelleme vb.) yerel olarak devam edebilmesi ve bağlantı geri geldiğinde senkronize olması",
+      "cumle": "Bir danışman olarak, internet bağlantısı kesilse bile için atölye iş akışının (iş emri oluşturma, durum güncelleme vb.) yerel olarak devam edebilmesi ve bağlantı geri geldiğinde senkronize olması istiyorum.",
+      "kabul_kriterleri": [
+        "Sistem, internet kesintisi sırasında temel operasyonları (iş emri kaydı, durum değişikliği) yerel olarak kaydetmelidir.",
+        "İnternet bağlantısı yeniden kurulduğunda, yerel olarak kaydedilen tüm veriler merkezi sisteme otomatik olarak senkronize edilmelidir."
+      ],
+      "kanit": {
+        "kanit": "Valla bilmiyorum ki hız mı güvenlik mi, atölyede internet arada gidip geliyo, o zaman işler durmasın.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          25
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": true,
+      "totoloji_onarildi": false
+    }
+  ],
+  "gizli_gereksinimler": [
+    {
+      "id": "GR-1",
+      "baslik": "Kişisel Veri Güvenliği ve KVKK Uyumu",
+      "aciklama": "Müşteri telefon, plaka ve araç giriş fotoğrafları gibi kişisel veriler KVKK gereği şifrelenerek saklanmalı ve yetkisiz erişime kapatılmalıdır.",
+      "tetikleyici_kural": "kvkk_hassas_veri",
+      "kanit": {
+        "kanit": "Plaka, şasi no, kilometre, müşteri adı telefonu, bir de yapılan işlemler ve değişen parçalar tutulmalı.",
+        "dogrulandi": true,
+        "skor": 0.945,
+        "kaynak_turlar": [
+          7
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-2",
+      "baslik": "Rol Bazlı Erişim Kontrolü (RBAC)",
+      "aciklama": "Sistemdeki her rolün (Usta, Danışman, Patron, Muhasebeci) sadece kendi görev tanımına uygun veri ve ekranlara erişimi sağlanmalıdır.",
+      "tetikleyici_kural": "rbac_yetkilendirme",
+      "kanit": {
+        "kanit": "Ustalar fiyat ve fatura tutarlarını görmesin, sadece kendi iş emrini görsün.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          27
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-3",
+      "baslik": "İşlem Denetim Kaydı (Audit Log)",
+      "aciklama": "Fiyat değişiklikleri, müşteri onayı, indirim uygulamaları ve iş emri kilitlenmeleri kim tarafından, ne zaman ve hangi değerle yapıldığı loglanmalıdır.",
+      "tetikleyici_kural": "denetim_kaydi_audit",
+      "kanit": {
+        "kanit": "Müşteri onayı vermeden 2 bin liranın üstünde parça takılmasın.",
+        "dogrulandi": true,
+        "skor": 0.965,
+        "kaynak_turlar": [
+          9,
+          13
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-4",
+      "baslik": "Çevrimdışı Çalışma ve Veri Senkronizasyonu",
+      "aciklama": "Atölye ortamında internet kesintisi yaşandığında, ustaların ve danışmanların kayıt işlemleri yerel olarak tutulmalı ve bağlantı geldiğinde çakışmasız senkronize edilmelidir.",
+      "tetikleyici_kural": "cevrimdisi_senkronizasyon",
+      "kanit": {
+        "kanit": "Ya bu iş kaç ayda biter, çok pahalı olmasın ha, küçük esnafız sonuçta.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          19
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-5",
+      "baslik": "Yasal Belge Saklama ve Arşivleme",
+      "aciklama": "Faturalar ve tüm operasyonel kayıtlar, mevzuatın gerektirdiği yasal süre boyunca silinemez biçimde arşivlenmelidir.",
+      "tetikleyici_kural": "yasal_saklama_arsiv",
+      "kanit": {
+        "kanit": "Bir de geçen seneki müşteriler silinmesin.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          11,
+          25
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-6",
+      "baslik": "Düzenli Yedekleme ve Felaket Kurtarma",
+      "aciklama": "Tüm operasyonel veriler, müşteri kayıtları ve araç giriş fotoğrafları donanım arızalarına karşı düzenli ve otomatik olarak yedeklenmelidir.",
+      "tetikleyici_kural": "yedekleme_kurtarma",
+      "kanit": {
+        "kanit": "Bir de aracın servise girdiği an etrafının 4-5 fotoğrafını çekiyoz ki sonra 'burası çizikti değildi' kavgası çıkmasın, onlar da dosyada dursun.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          21
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-7",
+      "baslik": "Harici Link Güvenliği ve Kimlik Doğrulama",
+      "aciklama": "Müşteriye gönderilen durum takip linkleri, tahmin edilemez token yapısında olmalı ve yetkisiz erişimi engellemelidir.",
+      "tetikleyici_kural": "hesap_ve_link_guvenligi",
+      "kanit": {
+        "kanit": "Müşteri sisteme girip bakmasın ama telefonuna link gitse, aracının durumu 'lifte alındı / parça bekleniyor / hazır' diye görse güzel olur.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          23
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    }
+  ],
+  "markdown": "## User Story Listesi\n\n### US-1\nBir danışman olarak, araç kabul süreçlerini düzenlemek için araç girişinde iş emri oluşturup zorunlu verileri kaydetmek istiyorum.\nKabul Kriterleri:\n- İş emri açılırken plaka, şasi no, kilometre, marka/model ve müşteri bilgileri girilir.\n- İş emri açılırken aracın mevcut durumunu gösteren 4-5 adet fotoğraf sisteme yüklenir.\n> **Kanıt (Doğrulandı — Tur 5):** \"Araç gelince danışman iş emri açıyo, şikayeti yazıyo, ustaya veriyo.\"\n\n### US-2\nBir danışman olarak, yasal uyumluluğu sağlamak için araç kabulünde şasi numarasını zorunlu alan olarak kaydetmek istiyorum.\nKabul Kriterleri:\n- Araç kabulünde şasi numarası zorunlu alan olarak tanımlanır.\n- Şasi numarası olmadan iş emri oluşturulamaz.\n> **Kanıt (Doğrulandı — Tur 7, Tur 13):** \"Şasi no zorunlu olsun plaka değişebiliyo bazen.\"\n\n### US-3\nBir usta olarak, arıza tespitini gerçekleştirmek için iş emri üzerinden arıza tespiti yapmak ve müşteri onayı almak istiyorum.\nKabul Kriterleri:\n- Usta, iş emri üzerinden arıza tespitini sisteme işler.\n- Tamire geçiş için müşteri fiyat onayı zorunludur.\n> **Kanıt (Doğrulandı — Tur 5):** \"Usta arızayı bulunca müşteriyi arayıp fiyat onayı alıyoz, onaylarsa tamire geçiyoz.\"\n\n### US-4\nBir danışman olarak, parça onayı sınırını yönetmek için müşteri onayı gerektiren parça tutarlarını kontrol etmek istiyorum.\nKabul Kriterleri:\n- Müşteri onayı olmadan 5.000 TL üzerinde parça takılamaz.\n- Parça onayı, iş emri üzerinden kayıt altına alınır.\n> **Kanıt (Doğrulandı — Tur 9, Tur 13):** \"Müşteri fiyat onayı vermeden 2 bin liranın üstünde parça takılmasın.\"\n\n### US-5\nBir usta olarak, iş emri takibini yapmak için sadece kendisine atanmış iş emrini görüntülemek istiyorum.\nKabul Kriterleri:\n- Usta, sadece kendisine atanmış iş emri detaylarını görebilir.\n- Usta, iş emri dışındaki fatura ve fiyat bilgilerine erişemez.\n> **Kanıt (Doğrulandı — Tur 27):** \"Ustalar fiyat ve fatura tutarlarını görmesin, sadece kendi iş emrini görsün.\"\n\n### US-6\nBir yedek parçacı olarak, eksik parçaları tedarik etmek için depoda bulunmayan parçalar için dışarıdan sipariş oluşturmak istiyorum.\nKabul Kriterleri:\n- Parça siparişi, ilgili iş emrine bağlanarak takip edilir.\n- Sipariş edilen parçanın hangi araca takılacağı sistemde belirtilir.\n> **Kanıt (Doğrulandı — Tur 15):** \"Parça depoda yoksa parçacının dışarıdan sipariş etmesi ve takılan araca bağlanması.\"\n\n### US-7\nBir usta olarak, iş bitişini bildirmek için atölyede büyük ekranlı tablet üzerinden iş bitişini işaretlemek istiyorum.\nKabul Kriterleri:\n- Usta, iş bitişini büyük ekranlı tablet arayüzü üzerinden işaretler.\n- Tablet arayüzü, atölye ortamına uygun hızlı kullanım sunar.\n> **Kanıt (Doğrulandı — Tur 17):** \"Ustaların eli yağlı oluyo, bilgisayar başına geçemezler; atölyede büyük ekranlı tabletten tık tık işini bitti işaretlesin yeter.\"\n\n### US-8\nBir danışman olarak, müşteriyi bilgilendirmek için araç hazır olduğunda müşteriye otomatik SMS ve takip linki göndermek istiyorum.\nKabul Kriterleri:\n- Araç hazır olduğunda SMS servisi üzerinden müşteriye bildirim gönderilir.\n- Müşteriye, aracın güncel durumunu gösteren giriş gerektirmeyen takip linki ile ulaşılır.\n> **Kanıt (Doğrulandı — Tur 11):** \"Araç hazır olunca müşteriye otomatik SMS ve girişsiz durum takip linki gitmesi.\"\n\n### US-9\nBir muhasebeci olarak, finansal kayıtları yönetmek için oluşan faturaları Mikro muhasebe yazılımına aktarmak istiyorum.\nKabul Kriterleri:\n- Sistemdeki fatura verileri Mikro muhasebe yazılımına entegre edilir.\n- Muhasebeci, sistemden gelen faturaları Mikro'da işler.\n> **Kanıt (Doğrulandı — Tur 11):** \"Faturaları Mikro'dan kesiyoz, oraya aktarılsa çok iyi olur.\"\n\n### US-10\nBir patron olarak, fiyatlandırma üzerinde nihai kontrol sağlamak için iş emri üzerinde indirim uygulama yetkisi sunmak istiyorum.\nKabul Kriterleri:\n- İndirim yetkisi yalnızca patron rolüne tanımlanmıştır.\n- İndirim yapıldığında sistemde denetim kaydı oluşturulur.\n> **Kanıt (Doğrulandı — Tur 27):** \"İndirimi de sadece ben yapabileyim.\"\n\n### US-11\nBir danışman olarak, garanti takibini sağlamak için yapılan işçiliğe 6 ay garanti verip aynı arıza durumunda uyarı almak istiyorum.\nKabul Kriterleri:\n- İşçilik garantisi 6 ay olarak sisteme işlenir.\n- Aynı arıza tekrar oluştuğunda sistem ilgili iş emrini uyar.\n> **Kanıt (Doğrulandı — Tur 9):** \"Yapılan işçiliğe 6 ay garanti veriyoz; aynı arızayla gelirse sistem uyarır.\"\n\n### US-12\nBir danışman olarak, geçmiş verileri korumak için geçmiş yıllara ait müşteri kayıtlarını silinmeden arşivlemek istiyorum.\nKabul Kriterleri:\n- Tüm müşteri ve araç kayıtları yasal süre boyunca silinmez.\n- Geçmiş kayıtlar, operasyonel ihtiyaçlar için erişilebilir olmalıdır.\n> **Kanıt (Doğrulandı — Tur 11, Tur 25):** \"Bir de geçen seneki müşteriler silinmesin.\"\n\n### US-13\nBir müşteri olarak, araç durumunu takip etmek için giriş yapmadan aracının servis durumunu takip etmek istiyorum.\nKabul Kriterleri:\n- Müşteri, sisteme giriş yapmadan durum linki ile araç takibini yapar.\n- Takip linki, aracın mevcut durumunu (lifte alındı, parça bekleniyor, hazır) gösterir.\n> **Kanıt (Doğrulandı — Tur 23):** \"Müşteri sisteme girip bakmasın ama telefonuna link gitse, aracının durumu 'lifte alındı / parça bekleniyor / hazır' diye görse güzel olur.\"\n\n### US-14\nBir danışman olarak, internet bağlantısı kesilse bile için atölye iş akışının (iş emri oluşturma, durum güncelleme vb.) yerel olarak devam edebilmesi ve bağlantı geri geldiğinde senkronize olması istiyorum.\nKabul Kriterleri:\n- Sistem, internet kesintisi sırasında temel operasyonları (iş emri kaydı, durum değişikliği) yerel olarak kaydetmelidir.\n- İnternet bağlantısı yeniden kurulduğunda, yerel olarak kaydedilen tüm veriler merkezi sisteme otomatik olarak senkronize edilmelidir.\n> **Kanıt (Doğrulandı — Tur 25):** \"Valla bilmiyorum ki hız mı güvenlik mi, atölyede internet arada gidip geliyo, o zaman işler durmasın.\"\n\n## Gizli Gereksinimler\n- **Kişisel Veri Güvenliği ve KVKK Uyumu:** Müşteri telefon, plaka ve araç giriş fotoğrafları gibi kişisel veriler KVKK gereği şifrelenerek saklanmalı ve yetkisiz erişime kapatılmalıdır. *(Kural: `kvkk_hassas_veri`)*\n- **Rol Bazlı Erişim Kontrolü (RBAC):** Sistemdeki her rolün (Usta, Danışman, Patron, Muhasebeci) sadece kendi görev tanımına uygun veri ve ekranlara erişimi sağlanmalıdır. *(Kural: `rbac_yetkilendirme`)*\n- **İşlem Denetim Kaydı (Audit Log):** Fiyat değişiklikleri, müşteri onayı, indirim uygulamaları ve iş emri kilitlenmeleri kim tarafından, ne zaman ve hangi değerle yapıldığı loglanmalıdır. *(Kural: `denetim_kaydi_audit`)*\n- **Çevrimdışı Çalışma ve Veri Senkronizasyonu:** Atölye ortamında internet kesintisi yaşandığında, ustaların ve danışmanların kayıt işlemleri yerel olarak tutulmalı ve bağlantı geldiğinde çakışmasız senkronize edilmelidir. *(Kural: `cevrimdisi_senkronizasyon`)*\n- **Yasal Belge Saklama ve Arşivleme:** Faturalar ve tüm operasyonel kayıtlar, mevzuatın gerektirdiği yasal süre boyunca silinemez biçimde arşivlenmelidir. *(Kural: `yasal_saklama_arsiv`)*\n- **Düzenli Yedekleme ve Felaket Kurtarma:** Tüm operasyonel veriler, müşteri kayıtları ve araç giriş fotoğrafları donanım arızalarına karşı düzenli ve otomatik olarak yedeklenmelidir. *(Kural: `yedekleme_kurtarma`)*\n- **Harici Link Güvenliği ve Kimlik Doğrulama:** Müşteriye gönderilen durum takip linkleri, tahmin edilemez token yapısında olmalı ve yetkisiz erişimi engellemelidir. *(Kural: `hesap_ve_link_guvenligi`)*\n",
+  "telemetry": {
+    "model": "gemma4:e4b-it-qat",
+    "think": true,
+    "total_wall_s": 95.06,
+    "initial_wall_s": 81.11,
+    "load_s": 0.02,
+    "tautology_fixes": 2,
+    "coverage_calls": 1,
+    "coverage_added_stories": 1,
+    "initial_missing_items": [
+      "[fonksiyonel_olmayan] atölyede internet kesintilerinde işlerin durmaması"
+    ],
+    "remaining_missing_items": [],
+    "fired_hidden_triggers": [
+      "kvkk_hassas_veri",
+      "rbac_yetkilendirme",
+      "denetim_kaydi_audit",
+      "cevrimdisi_senkronizasyon",
+      "yasal_saklama_arsiv",
+      "yedekleme_kurtarma",
+      "hesap_ve_link_guvenligi"
+    ],
+    "verified_story_count": 14,
+    "unverified_story_count": 0,
+    "allowed_actors": [
+      "danışman",
+      "usta",
+      "yedek parçacı",
+      "muhasebeci",
+      "patron",
+      "müşteri"
+    ],
+    "eval_tokens_total": 4369
+  }
+}

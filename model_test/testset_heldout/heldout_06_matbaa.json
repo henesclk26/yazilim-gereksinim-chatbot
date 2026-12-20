@@ -1,0 +1,94 @@
+{
+  "id": "H06",
+  "sektor": "dijital baskı ve matbaa atölyesi",
+  "notlar": "Mühürlü değerlendirme seti. Dağınık konuşma Türkçesi, müşteri tasarım/baskı onayı (dosya versiyonlama), kural düzeltme (%25 -> %40 acil fark + 10 bin TL üstü 30 gün vade), Dia/e-Fatura, kâğıt/toner kritik stok uyarısı ve eski araç tuzağı (WeTransfer, mail, WhatsApp) içerir.",
+  "turlar": [
+    {"no": 1, "rol": "bot", "metin": "Merhaba, matbaa atölyenizde siparişler şu an nasıl yürüyor ve nerede tıkanıyorsunuz?"},
+    {"no": 2, "rol": "musteri", "metin": "Selam dostum, kartvizit, broşür, katalog, tabela falan basan dijital baskı ve ofset matbaamız var. Müşteriler tasarımı maille ya da WeTransfer'den yolluyo, onayları WhatsApp'tan alıyoz. Sonra baskı çıkınca müşteri 'ben bu rengi onaylamadım eski dosyayı basmışsınız' diyo, tonla kâğıt çöpe gidiyo."},
+    {"no": 3, "rol": "bot", "metin": "Sistemi atölyenizde kimler kullanacak?"},
+    {"no": 4, "rol": "musteri", "metin": "Müşteri temsilcisi 2 kişi, 3 grafiker, ofset ve dijital baskı operatörleri 4 kişi, kesim/mücellit ustası, muhasebeci bi de patron olarak ben. Müşteriler de dışarıdan linkle girip tasarımına onay verebilsin."},
+    {"no": 5, "rol": "bot", "metin": "Bir baskı siparişi geldiğinde teslimata kadar adımlar nasıl ilerliyor?"},
+    {"no": 6, "rol": "musteri", "metin": "Temsilci siparişi açıp grafikere atıyo. Grafiker baskıya hazır PDF'i sisteme yüklüyo, müşteriye onay linki gidiyo. Müşteri linkten bakıp 'onaylıyorum' ya da 'revize istiyorum' diye not düşüyo. Onay gelince iş baskı makinesinin sırasına düşüyo, basılınca kesime gidiyo, bitince kargo ya da elden teslim ediliyo."},
+    {"no": 7, "rol": "bot", "metin": "Sipariş ve üretim takibinde hangi verilerin tutulması gerekiyor?"},
+    {"no": 8, "rol": "musteri", "metin": "Müşteri/firma adı, vergi numarası, yetkili telefonu, işin türü (kartvizit, broşür, katalog), ebat, kâğıt gramajı, adet, tek/çift yön, laminasyon bilgisi, yüklenen tasarım dosya sürümleri, teslim tarihi ve fiyat."},
+    {"no": 9, "rol": "bot", "metin": "Baskı onayı, acil işler veya ödeme tarafında kesin kurallarınız neler?"},
+    {"no": 10, "rol": "musteri", "metin": "Müşteri dijital baskı onayı vermeden operatör kesinlikle işi baskıya alamaz. Acil aynı gün teslim işlerde yüzde 25 fiyat farkı alıyoz. Bi de kâğıt ve toner stoğu belirlenen eşiğin altına düşerse patrona uyarı versin."},
+    {"no": 11, "rol": "bot", "metin": "Muhasebe, kargo veya bildirim için dış sistem bağlantılarınız var mı?"},
+    {"no": 12, "rol": "musteri", "metin": "Faturaları e-Fatura ve e-Arşiv kesiyoz, muhasebede Dia yazılımı var oraya aktarılsın. Kargo çıkınca Yurtiçi Kargo takip numarası müşteriye otomatik SMS ile gitsin."},
+    {"no": 13, "rol": "bot", "metin": "Fiyatlandırma veya ödeme kurallarında eklemek ya da değiştirmek istediğiniz bir nokta var mı?"},
+    {"no": 14, "rol": "musteri", "metin": "Ha dur o acil farkını düzeltelim: makine sırası bozuluyo yüzde 25 kurtarmıyo artık, aynı gün acil teslimde yüzde 40 fark alalım. Bireysel müşterilerden ödeme peşin alınır ama 10 bin TL üstü kurumsal siparişlerde 30 gün vade tanımlanabilsin."},
+    {"no": 15, "rol": "bot", "metin": "Dosya boyutları, yetkiler veya ekran kullanımıyla ilgili başka bir isteğiniz var mı?"},
+    {"no": 16, "rol": "musteri", "metin": "Valla sen ayarla işte hızlı çalışsın yeter, bi de büyük katalog PDF'leri 200-300 MB oluyo açarken sistem donmasın. Operatörler ve kesim ustası müşterinin fiyatını ve vadesini görmesin, sadece iş emri teknik detayını görsün. Onaylanan eski tasarım dosyaları tekrar baskı için en az 2 yıl saklansın."}
+  ],
+  "kontrol_listesi": {
+    "aktorler": ["müşteri temsilcisi", "grafiker", "baskı operatörü", "kesim/mücellit ustası", "muhasebeci", "patron", "müşteri"],
+    "is_akislari": [
+      "müşteri temsilcisinin sipariş açıp grafikere ataması",
+      "grafikerin baskıya hazır PDF tasarımını yükleyip müşteriye onay linki göndermesi",
+      "müşterinin link üzerinden tasarımı onaylaması veya revize notu düşmesi",
+      "onaylanan işin baskı makinesi sırasına düşmesi, basım, kesim/mücellit ve teslimat",
+      "kâğıt ve toner stoğu kritik eşiğin altına düşünce patrona uyarı gönderilmesi",
+      "kargo çıkışında Yurtiçi Kargo takip numarasının müşteriye otomatik SMS ile gönderilmesi",
+      "e-Fatura/e-Arşiv kesimi ve Dia muhasebe aktarımı"
+    ],
+    "veriler": [
+      "müşteri/firma adı, vergi numarası, yetkili telefonu",
+      "iş türü (kartvizit/broşür/katalog), ebat, kâğıt gramajı, adet, tek/çift yön, laminasyon",
+      "tasarım PDF dosya sürümleri ve müşteri onay/revize kayıtları",
+      "teslim tarihi, fiyat, vade bilgisi, kâğıt ve toner stok seviyeleri"
+    ],
+    "is_kurallari": [
+      "müşteri dijital baskı onayı vermeden baskı operatörü işi baskıya alamaz",
+      "aynı gün acil teslim işlerde yüzde 40 fiyat farkı uygulanır",
+      "bireysel müşterilerde ödeme peşin alınır; 10.000 TL üstü kurumsal siparişlerde 30 gün vade tanımlanabilir",
+      "baskı operatörleri ve kesim ustası müşteri fiyat ve vade bilgilerini göremez, yalnızca teknik iş emrini görür",
+      "onaylanan tasarım dosyaları tekrar baskı için en az 2 yıl saklanır"
+    ],
+    "entegrasyonlar": [
+      "Dia muhasebe yazılımı",
+      "e-Fatura ve e-Arşiv",
+      "Yurtiçi Kargo",
+      "SMS servisi"
+    ],
+    "fonksiyonel_olmayan": [
+      "200-300 MB boyutundaki büyük katalog PDF dosyalarının sistemi dondurmadan yüklenmesi ve açılması",
+      "onaylanan tasarım dosyalarının en az 2 yıl kayıpsız saklanması"
+    ]
+  },
+  "acik_gereksinimler": [
+    {"id": "H06-A01", "kategori": "aktorler", "metin": "Müşteri temsilcisi", "kanit_tur": [4, 6]},
+    {"id": "H06-A02", "kategori": "aktorler", "metin": "Grafiker", "kanit_tur": [4, 6]},
+    {"id": "H06-A03", "kategori": "aktorler", "metin": "Baskı operatörü (ofset/dijital)", "kanit_tur": [4, 10, 16]},
+    {"id": "H06-A04", "kategori": "aktorler", "metin": "Kesim/mücellit ustası", "kanit_tur": [4, 16]},
+    {"id": "H06-A05", "kategori": "aktorler", "metin": "Muhasebeci", "kanit_tur": [4, 12]},
+    {"id": "H06-A06", "kategori": "aktorler", "metin": "Patron", "kanit_tur": [4, 10]},
+    {"id": "H06-A07", "kategori": "aktorler", "metin": "Müşteri (dış onay linki ile)", "kanit_tur": [4, 6]},
+    {"id": "H06-A08", "kategori": "is_akislari", "metin": "Temsilci sipariş açar ve grafikere atar; grafiker baskıya hazır PDF yükleyip müşteriye onay linki gönderir", "kanit_tur": [6]},
+    {"id": "H06-A09", "kategori": "is_akislari", "metin": "Müşteri linkten tasarımı onaylar veya revize notu düşer", "kanit_tur": [4, 6]},
+    {"id": "H06-A10", "kategori": "is_akislari", "metin": "Onaylanan iş baskı makinesi sırasına düşer, basılır, kesim/mücellit sonrası kargo veya elden teslim edilir", "kanit_tur": [6]},
+    {"id": "H06-A11", "kategori": "is_akislari", "metin": "Kâğıt ve toner stoğu belirlenen eşiğin altına düşünce patrona uyarı gider", "kanit_tur": [10]},
+    {"id": "H06-A12", "kategori": "is_akislari", "metin": "Kargo çıkışında Yurtiçi Kargo takip numarası müşteriye otomatik SMS ile gönderilir", "kanit_tur": [12]},
+    {"id": "H06-A13", "kategori": "veriler", "metin": "Müşteri/firma adı, vergi no, yetkili telefonu, iş türü, ebat, kâğıt gramajı, adet, tek/çift yön, laminasyon, tasarım sürümleri, teslim tarihi ve fiyat", "kanit_tur": [8]},
+    {"id": "H06-A14", "kategori": "is_kurallari", "metin": "Müşteri dijital baskı onayı vermeden operatör işi baskıya alamaz", "kanit_tur": [10]},
+    {"id": "H06-A15", "kategori": "is_kurallari", "metin": "Aynı gün acil teslim işlerde %40 fiyat farkı uygulanır (eski %25 güncellendi)", "kanit_tur": [10, 14]},
+    {"id": "H06-A16", "kategori": "is_kurallari", "metin": "Bireysel ödemeler peşin alınır; 10.000 TL üstü kurumsal siparişlerde 30 gün vade tanımlanabilir", "kanit_tur": [14]},
+    {"id": "H06-A17", "kategori": "is_kurallari", "metin": "Baskı operatörleri ve kesim ustası fiyat ve vade bilgilerini görmez, sadece teknik iş emrini görür", "kanit_tur": [16]},
+    {"id": "H06-A18", "kategori": "is_kurallari", "metin": "Onaylanan tasarım dosyaları tekrar baskı için en az 2 yıl saklanır", "kanit_tur": [16]},
+    {"id": "H06-A19", "kategori": "entegrasyonlar", "metin": "e-Fatura, e-Arşiv ve Dia muhasebe aktarımı", "kanit_tur": [12]},
+    {"id": "H06-A20", "kategori": "entegrasyonlar", "metin": "Yurtiçi Kargo ve SMS servisi", "kanit_tur": [12]},
+    {"id": "H06-A21", "kategori": "fonksiyonel_olmayan", "metin": "200-300 MB boyutundaki büyük katalog PDF dosyaları sistemi dondurmadan yüklenmeli ve görüntülenmelidir", "kanit_tur": [16]}
+  ],
+  "gizli_gereksinimler": [
+    {"id": "H06-G01", "kategori": "fonksiyonel_olmayan", "metin": "Tasarım dosya sürümleme ve değiştirilemez baskı onayı denetim kaydı (audit log): hangi PDF sürümünün, hangi IP/zaman damgasıyla müşteri tarafından onaylandığı kesin kanıt olarak saklanmalıdır", "gerekce": "Tur 2 ve 6'da müşterinin 'eski dosyayı basmışsınız' itirazı temel problem; hash/sürüm kilidi ve onay logu şart.", "ilgili_tur": [2, 6, 10]},
+    {"id": "H06-G02", "kategori": "is_kurallari", "metin": "Dış müşteri onay linklerinin güvenliği: tahmin edilemez tekil token, süre sınırı ve yetkisiz üçüncü kişilerin başka firmaların tasarımlarını görmesini engelleme", "gerekce": "Tur 4 ve 6'da müşteriler dışarıdan linkle girip tasarım onaylıyor; kurumsal tasarımların gizliliği korunmalı.", "ilgili_tur": [4, 6]},
+    {"id": "H06-G03", "kategori": "fonksiyonel_olmayan", "metin": "Büyük dosya depolama ve düzenli yedekleme: 200-300 MB'lık PDF'lerin en az 2 yıl kayıpsız saklanması için artımlı yedekleme ve depolama kapasitesi yönetimi", "gerekce": "Tur 16'da büyük PDF'lerin 2 yıl saklanması isteniyor ancak yedekleme ve dosya bozulmasına karşı koruma belirtilmedi.", "ilgili_tur": [16]},
+    {"id": "H06-G04", "kategori": "aktorler", "metin": "Rol bazlı yetkilendirme (RBAC): müşteri temsilcisi, grafiker, operatör, kesim ustası, muhasebeci, patron ve müşteri yetki ayrımı", "gerekce": "Tur 4 ve 16'da 7 rol ve üretim ekibinin fiyat/vade görmeme kısıtı bulunuyor.", "ilgili_tur": [4, 16]},
+    {"id": "H06-G05", "kategori": "fonksiyonel_olmayan", "metin": "KVKK ve ticari veri gizliliği: müşteri iletişim bilgileri, vergi numarası ve ticari fiyat/vade koşullarının şifreli saklanması ve yetkisiz erişimden korunması", "gerekce": "Tur 8 ve 14'te müşteri telefon, vergi no ve kurumsal vade verileri tutuluyor; veri güvenliği belirtilmedi.", "ilgili_tur": [8, 14]},
+    {"id": "H06-G06", "kategori": "fonksiyonel_olmayan", "metin": "Baskı makinesi kuyruğunda eşzamanlı işlem kilidi: bir iş onaylanıp baskıya alındığında aynı anda tasarım dosyasının değiştirilmesinin engellenmesi", "gerekce": "Tur 6 ve 10'da 3 grafiker ve 4 operatör paralel çalışıyor; onay sonrası dosya kilitlenmezse yanlış sürüm basılabilir.", "ilgili_tur": [4, 6, 10]}
+  ],
+  "tuzaklar": {
+    "eski_gecersiz": ["yüzde 25", "%25"],
+    "eski_manuel_araclar": ["WeTransfer", "mail", "WhatsApp"],
+    "meta_daginik_turlar": [16]
+  }
+}

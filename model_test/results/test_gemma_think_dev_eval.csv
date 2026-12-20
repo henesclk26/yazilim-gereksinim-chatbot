@@ -1,0 +1,6 @@
+id,grup,think_false_warm_s,think_true_warm_s,think_false_acik,think_true_acik,acik_toplam,think_false_gizli,think_true_gizli,gizli_toplam,bir_sistem_olarak_think,ozet_fark
+T01,temiz_dev,45.2,46.94,17,18,21,4,5,6,0,"+1 acik (A07/A09/A14 yakalandi, A10 60dk ve A06 1-gun-once dustu); +1 gizli (G04 yedekleme eklendi); US-3 AC2 few-shot sizintisi."
+T02,temiz_dev,56.51,49.09,22,22,24,4,3,6,1,"Acik esit (A20 yakalandi, A24 15/60 Android dustu); -1 gizli (G03 fiyat versiyonlama dustu); 1 kez Bir Sistem olarak (US-11)."
+T03,temiz_dev,48.57,58.83,19,20,23,2,4,6,0,"+1 acik (A07 20-gun mudur, A11 2-sinav, A15 mesai disi duzeldi; SMS dustu); +2 gizli (G04 yedekleme ve G05 hesap guvenligi yakalandi); US-5 kardesler rol kaymasi."
+M01,daginik_dev,28.86,48.5,null,null,null,null,null,null,2,"Test 5'teki giris fotografi carpitmasi tamamen duzeldi (US-10), girissiz durum bildirimi yakalandi; atolye tableti ve parcaci dustu, 2 kez Bir Sistem olarak."
+M02,daginik_dev,24.6,47.48,null,null,null,null,null,null,0,"Test 5'te dusen banka otomatik eslestirme (US-10), SMS (US-8) ve kiraci borc devri (US-7) yakalandi, 24 saat uyarisi carpitmasi duzeldi; analist sorularindan teyitsiz detaylar (e-posta, onay) sizdi."

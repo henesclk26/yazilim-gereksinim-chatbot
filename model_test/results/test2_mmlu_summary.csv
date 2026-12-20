@@ -1,0 +1,6 @@
+model,n,dogru,dogruluk,ayristirilamayan,ayristirilamayan_oran,ayristirilanlar_uzerinden_dogruluk,toplam_sure_s
+gemma4_12b,500,325,0.65,1,0.002,0.6513,1388.0
+gemma4_e4b,500,287,0.574,0,0.0,0.574,1201.8
+nemotron_e4b,500,276,0.552,0,0.0,0.552,1213.3
+qwen35_9b,500,300,0.6,0,0.0,0.6,1304.0
+qwen35_9b_think,100,69,0.69,18,0.18,0.8415,5664.1

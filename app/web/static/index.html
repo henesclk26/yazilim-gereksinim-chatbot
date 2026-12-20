@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gereksinim Görüşmecisi — Lokal LLM Analiz Platformu</title>
+  <link rel="stylesheet" href="/static/styles.css?v=7" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sol Kenar Çubuğu: Oturumlar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-title">Gereksinim Görüşmecisi</div>
+      </div>
+
+      <div class="sidebar-actions">
+        <button id="btnNewSession" class="btn btn-primary btn-block">+ Yeni Görüşme</button>
+        <button id="btnLoadDemo" class="btn btn-secondary btn-block">Hazır Demo Yükle (Oto Servis)</button>
+      </div>
+
+      <div class="sidebar-section-label">Kayıtlı Görüşmeler</div>
+      <div id="sessionList" class="session-list"></div>
+
+      <!-- Yalnizca bir sorun varsa (Ollama kapali, model eksik, sunucuya ulasilamiyor) gorunur -->
+      <div id="sidebarFooter" class="sidebar-footer hidden">
+        <div id="ollamaStatus" class="status-pill status-err"></div>
+      </div>
+    </aside>
+
+    <!-- Ana Çalışma Alanı -->
+    <main class="main-area">
+      <!-- Üst Çubuk -->
+      <header class="topbar">
+        <div class="topbar-info">
+          <h1 id="activeProjectTitle">Hoş Geldiniz</h1>
+          <span id="activeSectorBadge" class="sector-badge hidden"></span>
+        </div>
+        <nav id="viewTabs" class="view-tabs hidden">
+          <button class="tab-btn active" data-view="chat">1. Canlı Görüşme</button>
+          <button class="tab-btn" data-view="confirm">2. Özet Teyit</button>
+          <button class="tab-btn" data-view="report">
+            3. Teknik Rapor <span id="reportTabBadge" class="mini-badge hidden"></span>
+          </button>
+        </nav>
+      </header>
+
+      <!-- Boş Başlangıç Ekranı -->
+      <section id="emptyState" class="empty-state">
+        <div class="empty-card">
+          <h2>Türkçe Yazılım Gereksinim Görüşmesi</h2>
+          <p>
+            Müşterilerinizle doğal Türkçe görüşme yürütün; sistem konuşma sırasında 6 kategorili
+            gereksinim kontrol listesini canlı doldursun ve görüşme bitiminde <strong>kanıt doğrulamalı
+            User Story'ler ile gizli gereksinimleri</strong> otomatik çıkarsın.
+          </p>
+          <div class="empty-buttons">
+            <button id="btnEmptyNew" class="btn btn-primary btn-lg">+ Yeni Görüşme Başlat</button>
+            <button id="btnEmptyDemo" class="btn btn-secondary btn-lg">15 Turluk Demo İncele</button>
+          </div>
+          <div class="feature-grid">
+            <div class="feature-item">
+              <strong>Canlı 6 Kategorili Liste</strong>
+              <span>Aktörler, iş akışları, veriler, kurallar, entegrasyonlar ve performans.</span>
+            </div>
+            <div class="feature-item">
+              <strong>Sıfır Bekleme Akışı</strong>
+              <span>Müşteri özeti teyit ederken teknik rapor arka planda otomatik hazırlanır.</span>
+            </div>
+            <div class="feature-item">
+              <strong>4 Katmanlı Doğrulama</strong>
+              <span>Müşteri sözünden kanıt alıntısı, dinamik aktör şeması ve kural tetikleyicileri.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GÖRÜNÜM 1: CANLI GÖRÜŞME + SAĞ KONTROL LİSTESİ -->
+      <section id="viewChat" class="workspace-chat hidden">
+        <div class="chat-column">
+          <div id="chatMessages" class="chat-messages"></div>
+          <form id="chatForm" class="chat-composer">
+            <textarea
+              id="chatInput"
+              rows="2"
+              placeholder="Müşteri cevabını yazın... (Göndermek için Enter, yeni satır için Shift+Enter)"
+            ></textarea>
+            <button id="btnSend" type="submit" class="btn btn-primary">Gönder</button>
+          </form>
+        </div>
+
+        <aside class="checklist-panel">
+          <div class="panel-header">
+            <div>
+              <h3>Kontrol Listesi</h3>
+              <span id="checklistMeta" class="muted">0 / 6 kategori dolu</span>
+            </div>
+            <span id="checklistUpdating" class="updating-chip hidden">Güncelleniyor...</span>
+          </div>
+
+          <div class="progress-track">
+            <div id="checklistProgress" class="progress-fill" style="width: 0%"></div>
+          </div>
+
+          <div id="checklistCards" class="checklist-cards"></div>
+
+          <div class="panel-footer">
+            <button id="btnGoConfirm" class="btn btn-success btn-block">
+              Görüşmeyi Bitir &amp; Özeti Teyit Et →
+            </button>
+          </div>
+        </aside>
+      </section>
+
+      <!-- GÖRÜNÜM 2: ÖZET TEYİT EKRANI (ARKA PLANDA ERKEN RAPOR BAŞLATMA) -->
+      <section id="viewConfirm" class="view-scroll hidden">
+        <div class="confirm-container">
+          <div id="bgReportBanner" class="bg-banner bg-banner-running">
+            <div class="spinner-sm" id="bgSpinner"></div>
+            <div class="bg-banner-text">
+              <strong id="bgBannerTitle">Arka planda teknik analiz hazırlanıyor...</strong>
+              <span id="bgBannerStage">Siz özeti kontrol ederken User Story ve gizli gereksinimler arka planda üretiliyor.</span>
+            </div>
+            <span id="bgElapsed" class="elapsed-pill">0 sn</span>
+          </div>
+
+          <div class="section-header">
+            <div>
+              <h2>Görüşme Özeti — Müşteri Teyidi</h2>
+              <p class="muted">
+                Anlattıklarınızdan yola çıkarak hazırlayacağımız sistemi aşağıda sade bir dille özetledik.
+                Yanlış veya eksik bir şey varsa ayrıntılı listeden düzeltebilir, ardından onaylayabilirsiniz.
+              </p>
+            </div>
+          </div>
+
+          <!-- Musteriye sade dilli sistem ozeti (kontrol listesindeki maddelere bagli, rapordan once uretilir) -->
+          <div id="customerSummaryCard" class="summary-card">
+            <div class="summary-head">
+              <h3>Anlattıklarınıza göre hazırlayacağımız sistem</h3>
+              <span id="summaryStatus" class="summary-status"></span>
+            </div>
+            <p id="summaryIntro" class="summary-intro"></p>
+            <div id="summarySections" class="summary-sections"></div>
+            <div id="summaryAskBox" class="summary-ask hidden">
+              <h4>Her şeyi doğru anlamış mıyız?</h4>
+              <p id="summaryAskText" class="muted"></p>
+              <div id="summaryAskActions" class="summary-ask-actions">
+                <button id="btnSummaryYes" class="btn btn-primary btn-sm">Evet, hepsi doğru</button>
+                <button id="btnSummaryFix" class="btn btn-secondary btn-sm">Düzeltmem gereken yer var</button>
+              </div>
+              <p id="summaryAskDone" class="summary-ask-done hidden">
+                ✓ Teşekkürler! Aşağıdan onaylayarak görüşmeyi tamamlayabilirsiniz.
+              </p>
+            </div>
+            <div id="summaryStaleBar" class="summary-stale hidden">
+              <span id="summaryStaleText">Listede değişiklik yaptınız; özet eski listeye göre.</span>
+              <button id="btnRefreshSummary" class="btn btn-secondary btn-sm">Özeti Güncelle</button>
+            </div>
+          </div>
+
+          <details class="confirm-details">
+            <summary>Ayrıntılı liste (düzeltmek veya eklemek için)</summary>
+            <div id="confirmChecklistGrid" class="confirm-grid"></div>
+          </details>
+
+          <div class="confirm-form-card">
+            <h3>Teyit ve İletişim Bilgileri (İsteğe Bağlı)</h3>
+            <div class="form-row">
+              <label>
+                <span>Görüşülen Kişi / Firma Yetkilisi</span>
+                <input id="confName" type="text" placeholder="Örn. Ahmet Yılmaz" />
+              </label>
+              <label>
+                <span>Proje Önceliği</span>
+                <select id="confPriority">
+                  <option value="Normal">Normal</option>
+                  <option value="Acil">Acil (Öncelikli)</option>
+                  <option value="Uzun Vadeli">Uzun Vadeli Planlama</option>
+                </select>
+              </label>
+            </div>
+            <label class="full-width">
+              <span>Analist Ekibine Eklemek İstediğiniz Kısa Not</span>
+              <textarea id="confNote" rows="2" placeholder="Örn. İlk fazda mobil takip ve fatura aktarımı öncelikli olsun..."></textarea>
+            </label>
+            <div class="confirm-actions">
+              <button id="btnConfirmFinishCustomer" class="btn btn-secondary">
+                Onayla ve Görüşmeyi Tamamla (Müşteri Çıkışı)
+              </button>
+              <button id="btnConfirmViewReport" class="btn btn-primary btn-lg">
+                Onayla ve Teknik Raporu Gör →
+              </button>
+            </div>
+          </div>
+
+          <div id="customerThankYou" class="thank-you-card hidden">
+            <div class="check-circle">✓</div>
+            <h3>Teşekkürler, gereksinimleriniz kaydedildi.</h3>
+            <p>
+              Analist ekibimiz teknik User Story ve gizli gereksinim dokümanını otomatik olarak hazırlıyor.
+              Görüşmeyi kapatabilirsiniz.
+            </p>
+            <button id="btnAnalystPeek" class="btn btn-secondary">Analist Görünümü: Teknik Raporu Aç</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- GÖRÜNÜM 3: TEKNİK RAPOR (USER STORIES + KANIT + GİZLİ GEREKSİNİMLER) -->
+      <section id="viewReport" class="view-scroll hidden">
+        <div class="report-container">
+          <div class="report-toolbar no-print">
+            <div class="mode-controls">
+              <label for="reportModeSelect" class="muted">Rapor Modu:</label>
+              <select id="reportModeSelect">
+                <option value="verified_fast">4 Katmanlı Doğrulamalı — Dengeli (~55-70 sn, Önerilen)</option>
+                <option value="verified_deep">4 Katmanlı Doğrulamalı — Derin Düşünme (~75-95 sn)</option>
+                <option value="quick">Temel Hızlı Önizleme (~25-35 sn)</option>
+              </select>
+              <button id="btnRegenReport" class="btn btn-secondary">Yeniden Üret</button>
+            </div>
+            <div class="export-controls">
+              <button id="btnDownloadMd" class="btn btn-secondary" disabled>Markdown (.md)</button>
+              <button id="btnDownloadJson" class="btn btn-secondary" disabled>JSON (.json)</button>
+              <button id="btnPrintPdf" class="btn btn-primary" disabled>PDF / Yazdır</button>
+            </div>
+          </div>
+
+          <!-- Rapor Yükleniyor Stepper -->
+          <div id="reportLoadingCard" class="loading-card hidden">
+            <div class="spinner-lg"></div>
+            <h3 id="reportLoadingTitle">Teknik rapor hazırlanıyor...</h3>
+            <p id="reportLoadingStage" class="muted">Model çalışıyor...</p>
+            <div class="stepper">
+              <div class="step" data-step="1">1. Dinamik Şema &amp; Üretim</div>
+              <div class="step" data-step="2">2. Kanıt &amp; Totoloji Doğrulama</div>
+              <div class="step" data-step="3">3. Liste Kapsama Kontrolü</div>
+              <div class="step" data-step="4">4. Gizli Risk Kuralları</div>
+            </div>
+          </div>
+
+          <div id="reportErrorCard" class="error-card hidden"></div>
+          <div id="reportStaleBanner" class="stale-banner hidden no-print">
+            <span>⚠ Kontrol listesi bu rapor üretildikten sonra düzenlendi. Güncel listenin rapora yansıması için raporu yenileyin.</span>
+            <button id="btnRefreshStaleReport" class="btn btn-primary btn-sm">Güncel Listeyle Yeniden Üret</button>
+          </div>
+
+          <!-- Hazır Rapor İçeriği -->
+          <div id="reportContent" class="hidden">
+            <div id="reportTelemetry" class="telemetry-strip"></div>
+
+            <div class="report-section">
+              <div class="report-section-head">
+                <h2>User Story Listesi</h2>
+                <span id="storyCountPill" class="pill pill-indigo"></span>
+              </div>
+              <div id="storyList" class="story-list"></div>
+            </div>
+
+            <div class="report-section">
+              <div class="report-section-head">
+                <h2>Gizli Gereksinimler</h2>
+                <span id="hiddenCountPill" class="pill pill-amber"></span>
+              </div>
+              <p class="muted section-sub">
+                Müşterinin görüşmede açıkça söylemediği ancak sistemin güvenli, yasal ve kesintisiz çalışması için kritik bulunan teknik gereksinimler.
+              </p>
+              <div id="hiddenList" class="hidden-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Yeni Görüşme Modalı -->
+  <div id="newSessionModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Yeni Gereksinim Görüşmesi</h3>
+        <button id="btnCloseModal" class="icon-btn">✕</button>
+      </div>
+      <form id="newSessionForm">
+        <label class="full-width">
+          <span>Proje Adı</span>
+          <input id="modalProjectName" type="text" placeholder="Örn. Diş Kliniği Randevu Sistemi" required />
+        </label>
+        <label class="full-width">
+          <span>Sektör / İş Alanı</span>
+          <input id="modalSector" type="text" placeholder="Örn. diş kliniği, oto servis, site yönetimi..." required />
+        </label>
+        <div class="preset-chips">
+          <button type="button" class="chip" data-sector="özel oto servis" data-name="Oto Servis Takip Sistemi">Oto Servis</button>
+          <button type="button" class="chip" data-sector="diş kliniği" data-name="Klinik Randevu Sistemi">Diş Kliniği</button>
+          <button type="button" class="chip" data-sector="site ve apartman yönetimi" data-name="Site Yönetim Otomasyonu">Site Yönetimi</button>
+          <button type="button" class="chip" data-sector="özel kreş ve gündüz bakımevi" data-name="Kreş Veli Takip Uygulaması">Özel Kreş</button>
+          <button type="button" class="chip" data-sector="kafe ve restoran" data-name="Restoran Sipariş Sistemi">Kafe / Restoran</button>
+        </div>
+        <div class="modal-actions">
+          <button type="button" id="btnCancelModal" class="btn btn-secondary">İptal</button>
+          <button type="submit" class="btn btn-primary">Görüşmeyi Başlat</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=8"></script>
+</body>
+</html>

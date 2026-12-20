@@ -1,0 +1,3 @@
+arm,n_transkript,toplam_story,toplam_gizli,acik_eslesen,acik_toplam,acik_recall,gizli_eslesen,gizli_toplam,gizli_recall,bir_sistem_olarak,kalan_totoloji,onarilan_totoloji,eski_kural_temiz_oran,ciddi_carpitma,kanit_dogrulanan_story,kanit_dogrulama_oran,ort_sure_s,min_sure_s,max_sure_s
+baseline_gemma4_nothink,6,60,36,104,125,0.832,16,36,0.4444,5,11,0,0.8333,3,0,0.0,29.73,26.29,35.14
+verified_pipeline_4layer,6,68,42,119,125,0.952,30,36,0.8333,0,0,8,1.0,0,68,1.0,85.93,67.97,117.75

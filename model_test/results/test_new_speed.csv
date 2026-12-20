@@ -1,0 +1,10 @@
+﻿model,tag,num_ctx,run,load_s,prompt_tokens,prompt_tps,gen_tokens,gen_tps,wall_s,size_gb,vram_gb,gpu_pct
+nemotron_e4b,nemotron-3.5-bolt:e4b-q4_K_M,8192,0,51.15,97,1.8,151,14.3,117.11,1.05,1.05,100.0
+nemotron_e4b,nemotron-3.5-bolt:e4b-q4_K_M,8192,1,0.01,97,10.7,149,94.7,12.74,1.05,1.05,100.0
+nemotron_e4b,nemotron-3.5-bolt:e4b-q4_K_M,8192,2,0.01,97,248.9,149,88.1,4.14,1.05,1.05,100.0
+qwen35_4b,qwen3.5:4b-q4_K_M,8192,0,5.38,113,18.0,200,41.7,18.54,3.25,3.25,100.0
+qwen35_4b,qwen3.5:4b-q4_K_M,8192,1,0.01,113,398.3,200,65.5,5.42,3.25,3.25,100.0
+qwen35_4b,qwen3.5:4b-q4_K_M,8192,2,0.01,113,283.4,200,64.7,5.54,3.25,3.25,100.0
+turkish_gemma9b,hf.co/ytu-ce-cosmos/Turkish-Gemma-9b-T1-GGUF:IQ4_NL,8192,0,6.65,105,3.9,256,23.3,46.72,6.85,5.54,80.9
+turkish_gemma9b,hf.co/ytu-ce-cosmos/Turkish-Gemma-9b-T1-GGUF:IQ4_NL,8192,1,0.01,105,282.2,256,23.3,13.45,6.85,5.54,80.9
+turkish_gemma9b,hf.co/ytu-ce-cosmos/Turkish-Gemma-9b-T1-GGUF:IQ4_NL,8192,2,0.0,105,332.9,256,23.5,13.24,6.85,5.54,80.9

@@ -1,0 +1,16 @@
+﻿arch,model,mode,think,transcript_id,n_stories,strict_template_rate,n_hidden,total_wall_s,load_s,warm_wall_s,eval_tokens,thinking_chars,done_reason
+nemotron_e4b_json,nemotron_e4b,json,False,T01,11,1.0,6,30.44,11.08,19.36,1544,0,stop
+nemotron_e4b_json,nemotron_e4b,json,False,T02,9,1.0,6,15.56,0.01,15.55,1316,0,stop
+nemotron_e4b_json,nemotron_e4b,json,False,T03,10,1.0,6,17.88,0.01,17.87,1473,0,stop
+qwen35_4b_json,qwen35_4b,json,False,T01,10,1.0,6,34.69,4.37,30.32,1751,0,stop
+qwen35_4b_json,qwen35_4b,json,False,T02,8,1.0,6,26.58,0.0,26.58,1531,0,stop
+qwen35_4b_json,qwen35_4b,json,False,T03,11,1.0,6,37.07,0.01,37.06,2184,0,stop
+qwen35_4b_think,qwen35_4b,free,True,T01,8,1.0,5,65.16,3.13,62.03,3750,10682,stop
+qwen35_4b_think,qwen35_4b,free,True,T02,8,0.5,5,62.36,0.01,62.35,3837,10953,stop
+qwen35_4b_think,qwen35_4b,free,True,T03,6,0.6667,1,66.52,0.01,66.51,4096,13085,length
+turkish_gemma9b_json,turkish_gemma9b,json,False,T01,10,1.0,6,75.05,6.38,68.67,1367,0,stop
+turkish_gemma9b_json,turkish_gemma9b,json,False,T02,10,1.0,6,55.41,0.01,55.4,1105,0,stop
+turkish_gemma9b_json,turkish_gemma9b,json,False,T03,8,1.0,6,63.32,0.01,63.31,1264,0,stop
+nemotron_e4b_think,nemotron_e4b,free,True,T01,9,0.5556,7,20.46,0.01,20.45,1359,1003,stop
+nemotron_e4b_think,nemotron_e4b,free,True,T02,12,0.3333,6,22.36,0.01,22.35,1551,1086,stop
+nemotron_e4b_think,nemotron_e4b,free,True,T03,12,0.3333,6,22.57,0.01,22.56,1680,1387,stop

@@ -1,0 +1,5 @@
+﻿model,n,dogru,dogruluk,ayristirilamayan,ayristirilanlar_dogruluk,sure_s,ort_sure_s
+gemma4_e4b,100,53,0.53,0,0.53,252.6,2.53
+qwen35_9b,100,58,0.58,0,0.58,264.8,2.65
+gemma4_12b,100,57,0.57,1,0.5758,286.4,2.86
+qwen35_9b_think,100,69,0.69,18,0.8415,5664.1,56.64

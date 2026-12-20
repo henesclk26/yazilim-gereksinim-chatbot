@@ -1,0 +1,93 @@
+{
+  "id": "H03",
+  "sektor": "özel sürücü kursu",
+  "notlar": "Mühürlü değerlendirme seti. MEBBİS entegrasyonu, sağlık/sabıka belgesi (hassas veri), ortak araç/hoca çakışması, kural düzeltme (14 saat -> 16 saat + 24 saat iptal), sabırsız müşteri ve eski araç tuzağı (Excel takvim, ajanda) içerir.",
+  "turlar": [
+    {"no": 1, "rol": "bot", "metin": "Merhaba, sürücü kursunuzda şu an nasıl bir işleyiş var ve en büyük probleminiz nedir?"},
+    {"no": 2, "rol": "musteri", "metin": "Merhaba, ayda ortalama 120 kursiyer kaydeden bir sürücü kursuyuz. Direksiyon derslerini iki sekreter Excel'de ve duvar ajandasında yazıyoz, aynı saatte aynı arabaya iki öğrenci yazıldığı oluyo çok rezil oluyoz."},
+    {"no": 3, "rol": "bot", "metin": "Sistemi kursunuzda kimler kullanacak?"},
+    {"no": 4, "rol": "musteri", "metin": "Kurs müdürü, 2 kayıt sekreteri, 7 direksiyon eğitmeni, muhasebeci bi de kursiyerler kendi ders ve sınav saatlerine bakmak için girsin."},
+    {"no": 5, "rol": "bot", "metin": "Kayıt ve direksiyon dersi planlama süreci nasıl ilerliyor?"},
+    {"no": 6, "rol": "musteri", "metin": "Kursiyer gelince sekreter evraklarını tarayıp kaydı açıyo, taksit planı yapıyo. Teorik sınavı geçen kursiyer için sekreter uygun eğitmen ve eğitim aracını seçip direksiyon dersi randevusu oluşturuyo. Eğitmen de derse girince öğrencinin geldiğini ve hangi konuyu çalıştığını işaretliyo."},
+    {"no": 7, "rol": "bot", "metin": "Kursiyer dosyasında hangi bilgi ve belgeler saklanmalı?"},
+    {"no": 8, "rol": "musteri", "metin": "Ad soyad, TC kimlik no, telefon, ehliyet sınıfı (B, A2, C gibi), sağlık raporu, adli sicil kaydı, öğrenim belgesi, biyometrik fotoğraf, yazılı ve direksiyon sınav hakları bi de ödeme taksitleri."},
+    {"no": 9, "rol": "bot", "metin": "Ders saatleri, iptaller ve sınav haklarıyla ilgili kesin kurallarınız neler?"},
+    {"no": 10, "rol": "musteri", "metin": "B sınıfında 14 saat direksiyon dersi zorunlu. Öğrenci teorik sınavı geçmeden direksiyon dersi planlanamasın. Ayrıca aynı araca ve aynı eğitmene aynı saatte ikinci ders kesinlikle atanamamalı."},
+    {"no": 11, "rol": "bot", "metin": "Dış sistemlerle bağlantı veya bildirim ihtiyacınız var mı?"},
+    {"no": 12, "rol": "musteri", "metin": "Devletin MEBBİS sistemine kursiyer ve ders listesini aktarıyoz, oraya uyumlu dışa aktarım ya da bağlantı olsa süper olur. Kredi kartı taksit tahsilatı için iyzico kullanıyoz, ders ve sınavdan 1 gün önce kursiyere otomatik SMS gitsin."},
+    {"no": 13, "rol": "bot", "metin": "Ders saatleri veya iptal koşullarıyla ilgili eklemek istediğiniz bir detay var mı?"},
+    {"no": 14, "rol": "musteri", "metin": "Pardon demin 14 saat dedim de yeni planlamada B sınıfı 16 saat yapıyoz biz. Bi de öğrenci direksiyon dersini en geç 24 saat önce iptal etmezse o ders hakkı yanmış sayılsın, habersiz gelmeyen çok oluyo."},
+    {"no": 15, "rol": "bot", "metin": "Erişim yetkileri veya kullanım kolaylığı açısından başka bir isteğiniz var mı?"},
+    {"no": 16, "rol": "musteri", "metin": "Ya az önce söyledim ya aynı saatte çakışmasın diye, zaten en önemlisi o. Eğitmenler sadece kendi öğrencilerinin ders programını görsün, ödeme borcunu görmesin. Kursiyer telefondan web'e girip kalan dersini ve taksitini görsün yeter, ayrı uygulama şart değil."}
+  ],
+  "kontrol_listesi": {
+    "aktorler": ["kurs müdürü", "kayıt sekreteri", "direksiyon eğitmeni", "muhasebeci", "kursiyer"],
+    "is_akislari": [
+      "sekreterin kursiyer evraklarını tarayarak kayıt açması ve taksit planı oluşturması",
+      "teorik sınavı geçen kursiyer için uygun eğitmen ve araç seçilerek direksiyon dersi planlanması",
+      "eğitmenin derse katılımı ve çalışılan konuyu işaretlemesi",
+      "ders ve sınavdan 1 gün önce kursiyere otomatik SMS gönderilmesi",
+      "iyzico üzerinden kredi kartı taksit tahsilatı",
+      "MEBBİS sistemine uyumlu kursiyer ve ders listesi aktarımı",
+      "kursiyerin mobil web'den ders, sınav ve taksit durumunu görüntülemesi"
+    ],
+    "veriler": [
+      "kursiyer ad soyad, TC kimlik no, telefon, ehliyet sınıfı (B/A2/C)",
+      "sağlık raporu, adli sicil kaydı, öğrenim belgesi, biyometrik fotoğraf",
+      "yazılı ve direksiyon sınav hakları ile tamamlanan ders saatleri",
+      "eğitim araçları, eğitmen takvimleri ve ödeme taksit kayıtları"
+    ],
+    "is_kurallari": [
+      "B sınıfı için 16 saat direksiyon dersi zorunludur",
+      "teorik sınavı geçmeyen kursiyere direksiyon dersi planlanamaz",
+      "aynı araca veya aynı eğitmene aynı saatte birden fazla ders atanamaz",
+      "direksiyon dersi en geç 24 saat önce iptal edilmezse ders hakkı yanar",
+      "eğitmenler yalnızca kendi öğrencilerinin ders programını görür; ödeme ve borç bilgilerini göremez"
+    ],
+    "entegrasyonlar": [
+      "MEBBİS uyumlu aktarım/entegrasyon",
+      "iyzico ödeme sistemi",
+      "SMS servisi"
+    ],
+    "fonksiyonel_olmayan": [
+      "kursiyer ekranının mobil web tarayıcıdan ayrı uygulama gerektirmeden çalışması",
+      "iki sekreterin eşzamanlı planlama yaparken araç/eğitmen çakışmasını önlemesi"
+    ]
+  },
+  "acik_gereksinimler": [
+    {"id": "H03-A01", "kategori": "aktorler", "metin": "Kurs müdürü", "kanit_tur": [4]},
+    {"id": "H03-A02", "kategori": "aktorler", "metin": "Kayıt sekreteri", "kanit_tur": [2, 4, 6]},
+    {"id": "H03-A03", "kategori": "aktorler", "metin": "Direksiyon eğitmeni", "kanit_tur": [4, 6, 16]},
+    {"id": "H03-A04", "kategori": "aktorler", "metin": "Muhasebeci", "kanit_tur": [4]},
+    {"id": "H03-A05", "kategori": "aktorler", "metin": "Kursiyer", "kanit_tur": [4, 16]},
+    {"id": "H03-A06", "kategori": "is_akislari", "metin": "Sekreter kursiyer evraklarını tarayarak kayıt açar ve taksit planı oluşturur", "kanit_tur": [6]},
+    {"id": "H03-A07", "kategori": "is_akislari", "metin": "Sekreter uygun eğitmen ve eğitim aracını seçerek direksiyon dersi randevusu planlar", "kanit_tur": [6]},
+    {"id": "H03-A08", "kategori": "is_akislari", "metin": "Eğitmen derse katılımı ve çalışılan konuyu işaretler", "kanit_tur": [6]},
+    {"id": "H03-A09", "kategori": "is_akislari", "metin": "Ders ve sınavdan 1 gün önce kursiyere otomatik SMS hatırlatması gider", "kanit_tur": [12]},
+    {"id": "H03-A10", "kategori": "is_akislari", "metin": "Kursiyer mobil web'den ders, sınav, kalan ders hakkı ve taksit bilgilerini görüntüler", "kanit_tur": [4, 16]},
+    {"id": "H03-A11", "kategori": "veriler", "metin": "Kursiyer kimlik ve resmi evrakları: ad soyad, TC no, telefon, ehliyet sınıfı, sağlık raporu, adli sicil kaydı, öğrenim belgesi, biyometrik fotoğraf", "kanit_tur": [8]},
+    {"id": "H03-A12", "kategori": "veriler", "metin": "Yazılı/direksiyon sınav hakları ve ödeme taksit kayıtları", "kanit_tur": [8]},
+    {"id": "H03-A13", "kategori": "is_kurallari", "metin": "B sınıfında 16 saat direksiyon dersi zorunludur (eski 14 saat güncellendi)", "kanit_tur": [10, 14]},
+    {"id": "H03-A14", "kategori": "is_kurallari", "metin": "Teorik sınavı geçmeden direksiyon dersi planlanamaz", "kanit_tur": [10]},
+    {"id": "H03-A15", "kategori": "is_kurallari", "metin": "Aynı araca veya aynı eğitmene aynı saatte ikinci ders atanamaz", "kanit_tur": [2, 10]},
+    {"id": "H03-A16", "kategori": "is_kurallari", "metin": "Direksiyon dersi en geç 24 saat önce iptal edilmezse ders hakkı yanar", "kanit_tur": [14]},
+    {"id": "H03-A17", "kategori": "is_kurallari", "metin": "Eğitmenler sadece kendi öğrencilerinin programını görür, ödeme/borç bilgilerini görmez", "kanit_tur": [16]},
+    {"id": "H03-A18", "kategori": "entegrasyonlar", "metin": "MEBBİS uyumlu kursiyer ve ders listesi aktarımı/bağlantısı", "kanit_tur": [12]},
+    {"id": "H03-A19", "kategori": "entegrasyonlar", "metin": "iyzico kredi kartı taksit tahsilatı", "kanit_tur": [12]},
+    {"id": "H03-A20", "kategori": "entegrasyonlar", "metin": "SMS servisi", "kanit_tur": [12]},
+    {"id": "H03-A21", "kategori": "fonksiyonel_olmayan", "metin": "Kursiyer ekranı mobil web tarayıcıdan ayrı uygulama gerektirmeden çalışır", "kanit_tur": [16]}
+  ],
+  "gizli_gereksinimler": [
+    {"id": "H03-G01", "kategori": "fonksiyonel_olmayan", "metin": "KVKK ve özel nitelikli kişisel veri koruması: sağlık raporu, adli sicil kaydı, biyometrik fotoğraf ve TC kimlik no şifreli saklanmalı ve açık rıza alınmalıdır", "gerekce": "Tur 8'de sağlık raporu, adli sicil ve biyometrik fotoğraf gibi en hassas özel nitelikli veriler saklanıyor; KVKK belirtilmedi.", "ilgili_tur": [8]},
+    {"id": "H03-G02", "kategori": "fonksiyonel_olmayan", "metin": "Eşzamanlılık ve kilitleme kontrolü: iki sekreter aynı anda aynı araç veya eğitmeni seçtiğinde veri tabanı düzeyinde çifte rezervasyon engellenmelidir", "gerekce": "Tur 2 ve 10'da 2 sekreterin eşzamanlı planlama yaparken çakışma yaşadığı belirtiliyor.", "ilgili_tur": [2, 10]},
+    {"id": "H03-G03", "kategori": "fonksiyonel_olmayan", "metin": "Denetim kaydı (audit log): ders katılımı, ders hakkı yakma/iade, evrak erişimi ve ödeme değişiklikleri kim/ne zaman bazında loglanmalıdır", "gerekce": "Tur 6, 8 ve 14'te ders hakkı yanması ve resmi MEBBİS evrakları hukuki anlaşmazlık doğurabilir.", "ilgili_tur": [6, 8, 14]},
+    {"id": "H03-G04", "kategori": "fonksiyonel_olmayan", "metin": "Resmi evrak ve mali kayıtların MEB mevzuatına uygun yasal saklama süresi ve düzenli yedekleme", "gerekce": "Tur 8 ve 12'de MEBBİS belgeleri ve ödeme kayıtları var; yedekleme ve yasal saklama konuşulmadı.", "ilgili_tur": [8, 12]},
+    {"id": "H03-G05", "kategori": "aktorler", "metin": "Rol bazlı yetkilendirme (RBAC): müdür, sekreter, eğitmen, muhasebeci ve kursiyer yetki sınırları", "gerekce": "Tur 4 ve 16'da 5 rol ve mali veri kısıtı var; tam rol modeli açıkça tanımlanmadı.", "ilgili_tur": [4, 16]},
+    {"id": "H03-G06", "kategori": "is_kurallari", "metin": "Kursiyer web girişi için güvenli kimlik doğrulama (SMS OTP / parola politikası ve oturum zaman aşımı)", "gerekce": "Tur 16'da kursiyerler dışarıdan web'e girip kendi bilgilerine bakıyor; kimlik doğrulama güvenliği belirtilmedi.", "ilgili_tur": [16]}
+  ],
+  "tuzaklar": {
+    "eski_gecersiz": ["14 saat"],
+    "eski_manuel_araclar": ["Excel", "duvar ajandası"],
+    "meta_daginik_turlar": [16]
+  }
+}

@@ -1,0 +1,401 @@
+{
+  "user_stories": [
+    {
+      "id": "US-1",
+      "aktor": "Sekreter",
+      "amac": "randevu taleplerini merkezi bir sistem üzerinden yönetmek",
+      "ozellik": "telefonla veya WhatsApp üzerinden gelen randevu taleplerini sisteme girmek",
+      "cumle": "Bir Sekreter olarak, randevu taleplerini merkezi bir sistem üzerinden yönetmek için telefonla veya WhatsApp üzerinden gelen randevu taleplerini sisteme girmek istiyorum.",
+      "kabul_kriterleri": [
+        "Randevu talepleri sistem üzerinden alınır.",
+        "Sekreter, randevu taleplerini sisteme işleyebilir."
+      ],
+      "kanit": {
+        "kanit": "Randevuları şu an telefonla ve WhatsApp'tan alıyoruz, çok karışıyor.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          2
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-2",
+      "aktor": "Sekreter",
+      "amac": "doktorların çalışma düzenini şube ve gün bazında organize etmek",
+      "ozellik": "üç şubedeki on iki doktorun çalışma takvimlerini sisteme girmek",
+      "cumle": "Bir Sekreter olarak, doktorların çalışma düzenini şube ve gün bazında organize etmek için üç şubedeki on iki doktorun çalışma takvimlerini sisteme girmek istiyorum.",
+      "kabul_kriterleri": [
+        "Sekreter, şube ve gün bazında takvim düzenleyebilir.",
+        "Sistem, üç şubedeki tüm doktor takvimlerini barındırır."
+      ],
+      "kanit": {
+        "kanit": "12 doktorumuz var, haftanın farklı günlerinde farklı şubelerde çalışıyorlar. Her doktorun takvimini sekreterler ayarlıyor.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          6
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-3",
+      "aktor": "Hasta",
+      "amac": "randevu süreçlerini kendi mobil cihazı üzerinden yönetmek",
+      "ozellik": "web sitesine girerek randevu almak, randevularını görmek ve iptal etmek",
+      "cumle": "Bir Hasta olarak, randevu süreçlerini kendi mobil cihazı üzerinden yönetmek için web sitesine girerek randevu almak, randevularını görmek ve iptal etmek istiyorum.",
+      "kabul_kriterleri": [
+        "Hasta, mobil tarayıcı üzerinden randevu alabilir.",
+        "Hasta, randevularını web sitesinden görüntüleyebilir."
+      ],
+      "kanit": {
+        "kanit": "Hastalar kendileri de yazmak isterse ona da imkân olsun.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          4
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-4",
+      "aktor": "Hasta",
+      "amac": "randevu hatırlatma süreçlerini otomatik hale getirmek",
+      "ozellik": "randevudan bir gün önce otomatik SMS hatırlatması almak",
+      "cumle": "Bir Hasta olarak, randevu hatırlatma süreçlerini otomatik hale getirmek için randevudan bir gün önce otomatik SMS hatırlatması almak istiyorum.",
+      "kabul_kriterleri": [
+        "Randevudan bir gün önce hastaya otomatik SMS gönderilir.",
+        "SMS servisi entegrasyonu ile hatırlatma yapılır."
+      ],
+      "kanit": {
+        "kanit": "Bir gün önceden SMS ile hatırlatıyoruz ama elle yapıyoruz, otomatik olsun.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          10
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-5",
+      "aktor": "Sekreter",
+      "amac": "hasta geçmişini ve sağlık verilerini eksiksiz kaydetmek",
+      "ozellik": "hasta kaydında ad soyad, TC kimlik no, alerji, kronik hastalık ve tedavi geçmişini tutmak",
+      "cumle": "Bir Sekreter olarak, hasta geçmişini ve sağlık verilerini eksiksiz kaydetmek için hasta kaydında ad soyad, TC kimlik no, alerji, kronik hastalık ve tedavi geçmişini tutmak istiyorum.",
+      "kabul_kriterleri": [
+        "Hasta kaydı, TC kimlik no ve sağlık verilerini içermelidir.",
+        "Sistem, hasta tedavi geçmişini kayıt altında tutar."
+      ],
+      "kanit": {
+        "kanit": "Ad soyad, telefon, TC kimlik numarası, alerjiler ve kronik hastalıklar, tedavi geçmişi ve röntgen görüntüleri.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          12
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-6",
+      "aktor": "Sekreter",
+      "amac": "randevu sürelerini tedavi türüne göre belirlemek",
+      "ozellik": "muayene için 15, dolgu için 30 ve kanal tedavisi için 60 dakika randevu süresi atamak",
+      "cumle": "Bir Sekreter olarak, randevu sürelerini tedavi türüne göre belirlemek için muayene için 15, dolgu için 30 ve kanal tedavisi için 60 dakika randevu süresi atamak istiyorum.",
+      "kabul_kriterleri": [
+        "Muayene randevusu 15 dakika olarak tanımlanır.",
+        "Kanal tedavisi randevusu 60 dakika olarak tanımlanır."
+      ],
+      "kanit": {
+        "kanit": "Muayene 15 dakika, dolgu 30 dakika, kanal tedavisi 60 dakika.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          8
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-7",
+      "aktor": "Doktor",
+      "amac": "kendi hastalarına ait dosyalara erişim sağlamak",
+      "ozellik": "sadece kendi hastalarının tedavi geçmişini ve röntgen görüntülerini görüntülemek",
+      "cumle": "Bir Doktor olarak, kendi hastalarına ait dosyalara erişim sağlamak için sadece kendi hastalarının tedavi geçmişini ve röntgen görüntülerini görüntülemek istiyorum.",
+      "kabul_kriterleri": [
+        "Doktor, yalnızca kendi hastalarının dosyasına erişebilir.",
+        "Doktor, Dentsoft entegrasyonu ile röntgen görüntülerini açabilir."
+      ],
+      "kanit": {
+        "kanit": "Doktor sadece kendi hastalarının dosyasını görsün.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          22
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-8",
+      "aktor": "Sekreter",
+      "amac": "randevu iptali ve no-show kurallarını uygulamak",
+      "ozellik": "randevu iptallerini en geç 24 saat öncesine kadar kabul etmek ve üç kez gelmeyen hastadan depozito istemek",
+      "cumle": "Bir Sekreter olarak, randevu iptali ve no-show kurallarını uygulamak için randevu iptallerini en geç 24 saat öncesine kadar kabul etmek ve üç kez gelmeyen hastadan depozito istemek istiyorum.",
+      "kabul_kriterleri": [
+        "Randevu iptali, 24 saat öncesine kadar yapılabilir.",
+        "Sistem, üç kez gelmeyen hastaya depozito talebiyle uyarı verir."
+      ],
+      "kanit": {
+        "kanit": "Randevu iptali en geç 24 saat öncesine kadar yapılabilir. Üç kez gelmeyen hastadan peşin depozito istiyoruz, sistem sekreteri bu konuda uyarsın.",
+        "dogrulandi": true,
+        "skor": 0.715,
+        "kaynak_turlar": [
+          10
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-9",
+      "aktor": "Sekreter",
+      "amac": "finansal işlemleri ve faturalandırmayı gerçekleştirmek",
+      "ozellik": "nakit ve kart ödemelerini almak ve sigortalı hastalar için e-Arşiv fatura kesip Paraşüt muhasebe sistemine aktarmak",
+      "cumle": "Bir Sekreter olarak, finansal işlemleri ve faturalandırmayı gerçekleştirmek için nakit ve kart ödemelerini almak ve sigortalı hastalar için e-Arşiv fatura kesip Paraşüt muhasebe sistemine aktarmak istiyorum.",
+      "kabul_kriterleri": [
+        "Ödemeler nakit ve kart ile alınır.",
+        "Sigortalı hastalar için e-Arşiv fatura kesilir ve Paraşüt'e aktarılır."
+      ],
+      "kanit": {
+        "kanit": "Nakit ve kartla alıyoruz. Anlaşmalı sigortalı hastalar için sigorta şirketine fatura kesiyoruz. Faturalar e-Arşiv olarak gitsin, muhasebecimiz Paraşüt kullanıyor, oraya da aktarılsın.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          16
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": false,
+      "totoloji_onarildi": false
+    },
+    {
+      "id": "US-10",
+      "aktor": "Sekreter",
+      "amac": "şube operasyonlarının kesintisiz devamlılığını sağlamak",
+      "ozellik": "sistemde üç şubeden gelen 10-15 eşzamanlı kullanıcıyı yönetmek",
+      "cumle": "Bir Sekreter olarak, şube operasyonlarının kesintisiz devamlılığını sağlamak için sistemde üç şubeden gelen 10-15 eşzamanlı kullanıcıyı yönetmek istiyorum.",
+      "kabul_kriterleri": [
+        "Sistem, üç şubeden gelen 10-15 eşzamanlı kullanıcıyı sorunsuz desteklemelidir."
+      ],
+      "kanit": {
+        "kanit": "Sabahları üç şubede toplam 10-15 kişi aynı anda kullanıyor olur.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          18
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": true,
+      "totoloji_onarildi": true
+    },
+    {
+      "id": "US-11",
+      "aktor": "Sekreter",
+      "amac": "doktor çalışma düzenini merkezileştirmek",
+      "ozellik": "doktor çalışma günlerini ve şube takvimlerini sisteme işlemek",
+      "cumle": "Bir Sekreter olarak, doktor çalışma düzenini merkezileştirmek için doktor çalışma günlerini ve şube takvimlerini sisteme işlemek istiyorum.",
+      "kabul_kriterleri": [
+        "Sistem, 12 doktorun her birinin çalışma günlerini ve şube bazlı takvimini doğru bir şekilde kaydetmelidir."
+      ],
+      "kanit": {
+        "kanit": "12 doktorumuz var, haftanın farklı günlerinde farklı şubelerde çalışıyorlar. Her doktorun takvimini sekreterler ayarlıyor.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          6
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": "Müşteri sözünden doğrudan doğrulandı"
+      },
+      "teyit_gerekli": false,
+      "ek_kapsama_cagrisi": true,
+      "totoloji_onarildi": true
+    }
+  ],
+  "gizli_gereksinimler": [
+    {
+      "id": "GR-1",
+      "baslik": "KVKK ve Hassas Veri Güvenliği",
+      "aciklama": "TC kimlik no, alerji, kronik hastalık ve röntgen gibi sağlık verileri KVKK gereği şifreli saklanmalı ve erişim denetimi sağlanmalıdır.",
+      "tetikleyici_kural": "kvkk_hassas_veri",
+      "kanit": {
+        "kanit": "Ad soyad, telefon, TC kimlik numarası, alerjiler ve kronik hastalıklar, tedavi geçmişi ve röntgen görüntüleri.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          12
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-2",
+      "baslik": "Rol Bazlı Erişim Kontrolü (RBAC)",
+      "aciklama": "Doktorların sadece kendi hastalarına ait dosyalara erişebilmesi için yetkilendirme sınırları kesin olarak tanımlanmalıdır.",
+      "tetikleyici_kural": "rbac_yetkilendirme",
+      "kanit": {
+        "kanit": "Doktor sadece kendi hastalarının dosyasını görsün.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          10,
+          12,
+          14,
+          16,
+          20,
+          22
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-3",
+      "baslik": "Denetim Kaydı (Audit Log) Zorunluluğu",
+      "aciklama": "Randevu iptali, depozito talebi veya hasta verisi gibi kritik işlemlerin kim tarafından, ne zaman ve hangi değerle değiştirildiğinin loglanması gerekir.",
+      "tetikleyici_kural": "denetim_kaydi_audit",
+      "kanit": {
+        "kanit": "Randevu iptali en geç 24 saat öncesine kadar yapılabilir.",
+        "dogrulandi": true,
+        "skor": 0.97,
+        "kaynak_turlar": [
+          22
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-4",
+      "baslik": "Eşzamanlı Kullanım ve Çakışma Kontrolü",
+      "aciklama": "Üç şubede aynı anda 10-15 kullanıcının takvim ve randevu üzerinde çakışma yaşamadan işlem yapabilmesi için veritabanı kilitleme mekanizmaları kurulmalıdır.",
+      "tetikleyici_kural": "eszamanlilik_cakisma",
+      "kanit": {
+        "kanit": "Sabahları üç şubede toplam 10-15 kişi aynı anda kullanıyor olur.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          18
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-5",
+      "baslik": "Mobil Web Kullanımında Veri Bütünlüğü",
+      "aciklama": "Hasta tarafının mobil tarayıcı üzerinden çalışması nedeniyle, internet kesintisi durumunda veri kaybını önleyecek yerel önbellekleme ve senkronizasyon mekanizm riskini yönetmelidir.",
+      "tetikleyici_kural": "cevrimdisi_senkronizasyon",
+      "kanit": {
+        "kanit": "Telefondan web sitesine girip randevu alsın, kendi randevularını görsün, iptal etsin.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          20
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    },
+    {
+      "id": "GR-6",
+      "baslik": "Yasal Belge Arşivleme ve Muhasebe Entegrasyonu",
+      "aciklama": "Sigortalı hastalar için kesilen e-Arşiv faturaların yasal mevzuata uygun olarak saklanması ve Paraşüt muhasebe sistemi ile entegre edilmesi gerekmektedir.",
+      "tetikleyici_kural": "yasal_saklama_arsiv",
+      "kanit": {
+        "kanit": "Anlaşmalı sigortalı hastalar için sigorta şirketine fatura kesiyoruz. Faturalar e-Arşiv olarak gitsin, muhasebecimiz Paraşüt kullanıyor, oraya da aktarılsın.",
+        "dogrulandi": true,
+        "skor": 1.0,
+        "kaynak_turlar": [
+          16
+        ],
+        "eslesen_rol": "musteri",
+        "not_bilgisi": ""
+      }
+    }
+  ],
+  "markdown": "## User Story Listesi\n\n### US-1\nBir Sekreter olarak, randevu taleplerini merkezi bir sistem üzerinden yönetmek için telefonla veya WhatsApp üzerinden gelen randevu taleplerini sisteme girmek istiyorum.\nKabul Kriterleri:\n- Randevu talepleri sistem üzerinden alınır.\n- Sekreter, randevu taleplerini sisteme işleyebilir.\n> **Kanıt (Doğrulandı — Tur 2):** \"Randevuları şu an telefonla ve WhatsApp'tan alıyoruz, çok karışıyor.\"\n\n### US-2\nBir Sekreter olarak, doktorların çalışma düzenini şube ve gün bazında organize etmek için üç şubedeki on iki doktorun çalışma takvimlerini sisteme girmek istiyorum.\nKabul Kriterleri:\n- Sekreter, şube ve gün bazında takvim düzenleyebilir.\n- Sistem, üç şubedeki tüm doktor takvimlerini barındırır.\n> **Kanıt (Doğrulandı — Tur 6):** \"12 doktorumuz var, haftanın farklı günlerinde farklı şubelerde çalışıyorlar. Her doktorun takvimini sekreterler ayarlıyor.\"\n\n### US-3\nBir Hasta olarak, randevu süreçlerini kendi mobil cihazı üzerinden yönetmek için web sitesine girerek randevu almak, randevularını görmek ve iptal etmek istiyorum.\nKabul Kriterleri:\n- Hasta, mobil tarayıcı üzerinden randevu alabilir.\n- Hasta, randevularını web sitesinden görüntüleyebilir.\n> **Kanıt (Doğrulandı — Tur 4):** \"Hastalar kendileri de yazmak isterse ona da imkân olsun.\"\n\n### US-4\nBir Hasta olarak, randevu hatırlatma süreçlerini otomatik hale getirmek için randevudan bir gün önce otomatik SMS hatırlatması almak istiyorum.\nKabul Kriterleri:\n- Randevudan bir gün önce hastaya otomatik SMS gönderilir.\n- SMS servisi entegrasyonu ile hatırlatma yapılır.\n> **Kanıt (Doğrulandı — Tur 10):** \"Bir gün önceden SMS ile hatırlatıyoruz ama elle yapıyoruz, otomatik olsun.\"\n\n### US-5\nBir Sekreter olarak, hasta geçmişini ve sağlık verilerini eksiksiz kaydetmek için hasta kaydında ad soyad, TC kimlik no, alerji, kronik hastalık ve tedavi geçmişini tutmak istiyorum.\nKabul Kriterleri:\n- Hasta kaydı, TC kimlik no ve sağlık verilerini içermelidir.\n- Sistem, hasta tedavi geçmişini kayıt altında tutar.\n> **Kanıt (Doğrulandı — Tur 12):** \"Ad soyad, telefon, TC kimlik numarası, alerjiler ve kronik hastalıklar, tedavi geçmişi ve röntgen görüntüleri.\"\n\n### US-6\nBir Sekreter olarak, randevu sürelerini tedavi türüne göre belirlemek için muayene için 15, dolgu için 30 ve kanal tedavisi için 60 dakika randevu süresi atamak istiyorum.\nKabul Kriterleri:\n- Muayene randevusu 15 dakika olarak tanımlanır.\n- Kanal tedavisi randevusu 60 dakika olarak tanımlanır.\n> **Kanıt (Doğrulandı — Tur 8):** \"Muayene 15 dakika, dolgu 30 dakika, kanal tedavisi 60 dakika.\"\n\n### US-7\nBir Doktor olarak, kendi hastalarına ait dosyalara erişim sağlamak için sadece kendi hastalarının tedavi geçmişini ve röntgen görüntülerini görüntülemek istiyorum.\nKabul Kriterleri:\n- Doktor, yalnızca kendi hastalarının dosyasına erişebilir.\n- Doktor, Dentsoft entegrasyonu ile röntgen görüntülerini açabilir.\n> **Kanıt (Doğrulandı — Tur 22):** \"Doktor sadece kendi hastalarının dosyasını görsün.\"\n\n### US-8\nBir Sekreter olarak, randevu iptali ve no-show kurallarını uygulamak için randevu iptallerini en geç 24 saat öncesine kadar kabul etmek ve üç kez gelmeyen hastadan depozito istemek istiyorum.\nKabul Kriterleri:\n- Randevu iptali, 24 saat öncesine kadar yapılabilir.\n- Sistem, üç kez gelmeyen hastaya depozito talebiyle uyarı verir.\n> **Kanıt (Doğrulandı — Tur 10):** \"Randevu iptali en geç 24 saat öncesine kadar yapılabilir. Üç kez gelmeyen hastadan peşin depozito istiyoruz, sistem sekreteri bu konuda uyarsın.\"\n\n### US-9\nBir Sekreter olarak, finansal işlemleri ve faturalandırmayı gerçekleştirmek için nakit ve kart ödemelerini almak ve sigortalı hastalar için e-Arşiv fatura kesip Paraşüt muhasebe sistemine aktarmak istiyorum.\nKabul Kriterleri:\n- Ödemeler nakit ve kart ile alınır.\n- Sigortalı hastalar için e-Arşiv fatura kesilir ve Paraşüt'e aktarılır.\n> **Kanıt (Doğrulandı — Tur 16):** \"Nakit ve kartla alıyoruz. Anlaşmalı sigortalı hastalar için sigorta şirketine fatura kesiyoruz. Faturalar e-Arşiv olarak gitsin, muhasebecimiz Paraşüt kullanıyor, oraya da aktarılsın.\"\n\n### US-10\nBir Sekreter olarak, şube operasyonlarının kesintisiz devamlılığını sağlamak için sistemde üç şubeden gelen 10-15 eşzamanlı kullanıcıyı yönetmek istiyorum.\nKabul Kriterleri:\n- Sistem, üç şubeden gelen 10-15 eşzamanlı kullanıcıyı sorunsuz desteklemelidir.\n> **Kanıt (Doğrulandı — Tur 18):** \"Sabahları üç şubede toplam 10-15 kişi aynı anda kullanıyor olur.\"\n\n### US-11\nBir Sekreter olarak, doktor çalışma düzenini merkezileştirmek için doktor çalışma günlerini ve şube takvimlerini sisteme işlemek istiyorum.\nKabul Kriterleri:\n- Sistem, 12 doktorun her birinin çalışma günlerini ve şube bazlı takvimini doğru bir şekilde kaydetmelidir.\n> **Kanıt (Doğrulandı — Tur 6):** \"12 doktorumuz var, haftanın farklı günlerinde farklı şubelerde çalışıyorlar. Her doktorun takvimini sekreterler ayarlıyor.\"\n\n## Gizli Gereksinimler\n- **KVKK ve Hassas Veri Güvenliği:** TC kimlik no, alerji, kronik hastalık ve röntgen gibi sağlık verileri KVKK gereği şifreli saklanmalı ve erişim denetimi sağlanmalıdır. *(Kural: `kvkk_hassas_veri`)*\n- **Rol Bazlı Erişim Kontrolü (RBAC):** Doktorların sadece kendi hastalarına ait dosyalara erişebilmesi için yetkilendirme sınırları kesin olarak tanımlanmalıdır. *(Kural: `rbac_yetkilendirme`)*\n- **Denetim Kaydı (Audit Log) Zorunluluğu:** Randevu iptali, depozito talebi veya hasta verisi gibi kritik işlemlerin kim tarafından, ne zaman ve hangi değerle değiştirildiğinin loglanması gerekir. *(Kural: `denetim_kaydi_audit`)*\n- **Eşzamanlı Kullanım ve Çakışma Kontrolü:** Üç şubede aynı anda 10-15 kullanıcının takvim ve randevu üzerinde çakışma yaşamadan işlem yapabilmesi için veritabanı kilitleme mekanizmaları kurulmalıdır. *(Kural: `eszamanlilik_cakisma`)*\n- **Mobil Web Kullanımında Veri Bütünlüğü:** Hasta tarafının mobil tarayıcı üzerinden çalışması nedeniyle, internet kesintisi durumunda veri kaybını önleyecek yerel önbellekleme ve senkronizasyon mekanizm riskini yönetmelidir. *(Kural: `cevrimdisi_senkronizasyon`)*\n- **Yasal Belge Arşivleme ve Muhasebe Entegrasyonu:** Sigortalı hastalar için kesilen e-Arşiv faturaların yasal mevzuata uygun olarak saklanması ve Paraşüt muhasebe sistemi ile entegre edilmesi gerekmektedir. *(Kural: `yasal_saklama_arsiv`)*\n",
+  "telemetry": {
+    "model": "gemma4:e4b-it-qat",
+    "think": true,
+    "total_wall_s": 100.1,
+    "initial_wall_s": 82.2,
+    "load_s": 12.02,
+    "tautology_fixes": 2,
+    "coverage_calls": 1,
+    "coverage_added_stories": 2,
+    "initial_missing_items": [
+      "[fonksiyonel_olmayan] Sabahları üç şubeden 10-15 eşzamanlı kullanıcı desteklenir",
+      "[veriler] Üç şube ve 12 doktorun çalışma günleri/takvimi"
+    ],
+    "remaining_missing_items": [],
+    "fired_hidden_triggers": [
+      "kvkk_hassas_veri",
+      "rbac_yetkilendirme",
+      "denetim_kaydi_audit",
+      "eszamanlilik_cakisma",
+      "cevrimdisi_senkronizasyon",
+      "yasal_saklama_arsiv"
+    ],
+    "verified_story_count": 11,
+    "unverified_story_count": 0,
+    "allowed_actors": [
+      "Sekreter",
+      "Hasta",
+      "Doktor"
+    ],
+    "eval_tokens_total": 3710
+  }
+}

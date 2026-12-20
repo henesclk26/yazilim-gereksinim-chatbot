@@ -1,0 +1,25 @@
+﻿id,arm,sektor,pipeline_sha256,total_wall_s,initial_wall_s,load_s,eval_tokens_total,n_stories,n_hidden,strict_template_rate,bir_sistem_olarak,tautology_remaining,tautology_fixes,stale_rule_clean,stale_rule_hits,coverage_calls,coverage_added,initial_missing_n,remaining_missing_n,verified_stories,unverified_stories,fired_triggers_n
+H01,baseline_nothink,özel kreş ve gündüz bakımevi,eb74c7db74d4,26.35,26.35,0.02,1325,8,6,1.0,1,0,0,True,,0,0,0,0,0,0,0
+H01,baseline_think,özel kreş ve gündüz bakımevi,ff7cee75fdff,46.15,46.15,0.0,2734,10,6,1.0,2,0,0,True,,0,0,0,0,0,0,0
+H01,verified_fast,özel kreş ve gündüz bakımevi,ff7cee75fdff,46.56,38.57,0.01,2664,11,7,1.0,0,0,1,True,,1,1,1,0,11,0,7
+H01,verified_deep,özel kreş ve gündüz bakımevi,ff7cee75fdff,63.7,59.4,0.01,3663,10,7,1.0,0,0,1,True,,0,0,0,0,10,0,7
+H02,baseline_nothink,halı yıkama ve kuru temizleme fabrikası,eb74c7db74d4,26.89,26.89,0.01,1378,10,6,1.0,2,4,0,True,,0,0,0,0,0,0,0
+H02,baseline_think,halı yıkama ve kuru temizleme fabrikası,ff7cee75fdff,51.16,51.16,0.0,3043,10,6,1.0,1,0,0,True,,0,0,0,0,0,0,0
+H02,verified_fast,halı yıkama ve kuru temizleme fabrikası,ff7cee75fdff,50.67,37.81,0.0,2871,13,7,1.0,0,0,1,True,,1,3,3,0,13,0,7
+H02,verified_deep,halı yıkama ve kuru temizleme fabrikası,ff7cee75fdff,69.49,56.49,0.0,3964,13,7,1.0,0,0,2,True,,1,3,3,1,13,0,7
+H03,baseline_nothink,özel sürücü kursu,eb74c7db74d4,26.29,26.29,0.01,1350,8,6,1.0,0,1,0,True,,0,0,0,0,0,0,0
+H03,baseline_think,özel sürücü kursu,ff7cee75fdff,46.9,46.9,0.0,2789,10,6,1.0,3,0,0,True,,0,0,0,0,0,0,0
+H03,verified_fast,özel sürücü kursu,ff7cee75fdff,48.96,32.92,0.0,2793,13,7,1.0,0,0,0,True,,2,5,5,0,13,0,7
+H03,verified_deep,özel sürücü kursu,ff7cee75fdff,69.75,55.47,0.0,4004,13,7,1.0,0,0,1,True,,1,4,4,0,13,0,7
+H04,baseline_nothink,evden eve nakliyat ve eşya depolama,eb74c7db74d4,35.14,35.14,0.01,1831,12,6,1.0,1,3,0,True,,0,0,0,0,0,0,0
+H04,baseline_think,evden eve nakliyat ve eşya depolama,ff7cee75fdff,48.08,48.08,0.0,2888,9,6,1.0,0,0,0,True,,0,0,0,0,0,0,0
+H04,verified_fast,evden eve nakliyat ve eşya depolama,ff7cee75fdff,60.46,41.58,0.01,3438,16,7,1.0,0,0,1,True,,2,6,6,0,16,0,7
+H04,verified_deep,evden eve nakliyat ve eşya depolama,a82ef1da8b23,117.75,89.32,0.05,5592,14,7,1.0,0,0,1,True,,2,5,5,0,14,0,7
+H05,baseline_nothink,optik ve gözlük mağazası (2 şubeli + ortak atölye),a82ef1da8b23,30.98,30.98,0.02,1606,11,6,1.0,1,1,0,False,3 iş günü,0,0,0,0,0,0,0
+H05,baseline_think,optik ve gözlük mağazası (2 şubeli + ortak atölye),ff7cee75fdff,49.11,49.11,0.0,2932,11,6,1.0,2,1,0,True,,0,0,0,0,0,0,0
+H05,verified_fast,optik ve gözlük mağazası (2 şubeli + ortak atölye),ff7cee75fdff,48.96,32.19,0.01,2759,12,7,1.0,0,0,4,True,,2,4,5,0,12,0,7
+H05,verified_deep,optik ve gözlük mağazası (2 şubeli + ortak atölye),a82ef1da8b23,78.67,61.65,0.02,3487,9,7,1.0,0,0,3,True,,0,0,0,0,9,0,7
+H06,baseline_nothink,dijital baskı ve matbaa atölyesi,a82ef1da8b23,32.72,32.72,0.02,1696,11,6,1.0,0,2,0,True,,0,0,0,0,0,0,0
+H06,baseline_think,dijital baskı ve matbaa atölyesi,ff7cee75fdff,47.4,47.4,0.0,2827,10,6,1.0,1,0,0,True,,0,0,0,0,0,0,0
+H06,verified_fast,dijital baskı ve matbaa atölyesi,ff7cee75fdff,50.98,42.96,0.0,2902,12,8,1.0,0,0,3,False,%25,0,0,0,0,12,0,7
+H06,verified_deep,dijital baskı ve matbaa atölyesi,a82ef1da8b23,67.97,67.29,0.03,3512,9,7,1.0,0,0,0,True,,0,0,0,0,9,0,7
